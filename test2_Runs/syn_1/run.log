@@ -1,0 +1,1383 @@
+============================================================
+   Tang Dynasty, V6.2.168116
+   Copyright (c) 2012-2025 Anlogic Inc.
+   Executable = D:/Anlogic/TD_6.2.1_Engineer/bin/run.exe
+   Built at =   16:32:07 Jun 12 2025
+   Run by =     nnnaaawww
+   Run Date =   Sun May 17 23:00:47 2026
+
+   Run on =     DESKTOPNNNAAAWW
+============================================================
+RUN-1002 : start command "import_device eagle_s20.db -package EG4S20BG256"
+RUN-1001 : Using default speed grade: NA
+ARC-1001 : Device Initialization.
+ARC-1001 : ------------------------------------------------------------------
+ARC-1001 :            OPTION            |          IO          |   SETTING   
+ARC-1001 : ------------------------------------------------------------------
+ARC-1001 :   cso_b/cclk/mosi/miso/dout  |  T3/R11/T10/P10/S11  |    gpio    
+ARC-1001 :             done             |         P13          |    gpio    
+ARC-1001 :           program_b          |          T2          |  dedicate  
+ARC-1001 :        tdi/tms/tck/tdo       |   C12/A15/C14/E14    |  dedicate  
+ARC-1001 : ------------------------------------------------------------------
+ARC-1004 : Device setting, marked 5 dedicate IOs in total.
+RUN-1002 : start command "open_project test2.prj"
+PRJ-7002 CRITICAL-WARNING: Load IPC file . error, the IP's generated file D doesn't exist.
+RUN-1002 : start command "commit_param -step design"
+RUN-1001 : Print Global Property
+RUN-1001 : --------------------------------------------------------
+RUN-1001 :   Parameters   |  Settings  |  Default Values  |  Note  
+RUN-1001 : --------------------------------------------------------
+RUN-1001 :   enable_seed  |    off     |       off        |        
+RUN-1001 :     message    |  standard  |     standard     |        
+RUN-1001 :   qor_monitor  |     on     |        on        |        
+RUN-1001 :   syn_ip_flow  |    off     |       off        |        
+RUN-1001 :     thread     |    auto    |       auto       |        
+RUN-1001 : --------------------------------------------------------
+RUN-1001 : Print Design Property
+RUN-1001 : ----------------------------------------------------------------
+RUN-1001 :       Parameters       |  Settings  |  Default Values  |  Note  
+RUN-1001 : ----------------------------------------------------------------
+RUN-1001 :   default_reg_initial  |    auto    |       auto       |        
+RUN-1001 :    hdl_warning_level   |   normal   |      normal      |        
+RUN-1001 : ----------------------------------------------------------------
+HDL-1007 : analyze verilog file ../../al_ip/TEMAC_CORE/RTL/mac_core_aead6cd6dadd.v
+HDL-1007 : analyze verilog file ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v
+Copyright (c) 1998-2019 The OpenSSL Project.  All rights reserved.
+This product includes software developed by the OpenSSL Project
+for use in the OpenSSL Toolkit (http://www.openssl.org/)
+Copyright (C) 1995-1998 Eric Young (eay@cryptsoft.com)
+All rights reserved.
+This product includes cryptographic software written by Eric Young (eay@cryptsoft.com)
+HDL-5007 WARNING: column 1032 exceeds maximum value 1023 in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(30)
+HDL-1007 : back to file '../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v' in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(86)
+HDL-5007 WARNING: event expressions must result in a singular type in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(3001)
+HDL-1007 : undeclared symbol '**', assumed default net type '**' in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(5050)
+HDL-1007 : undeclared symbol '**', assumed default net type '**' in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(5458)
+HDL-5007 WARNING: column 1035 exceeds maximum value 1023 in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(6001)
+HDL-1007 : back to file '../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v' in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(260)
+HDL-1007 : analyze verilog file ../../al_ip/TEMAC_CORE/TEMAC_CORE.v
+HDL-1007 : analyze verilog file ../../al_ip/clk_pll.v
+HDL-1007 : undeclared symbol 'open', assumed default net type 'wire' in ../../al_ip/clk_pll.v(85)
+HDL-1007 : analyze verilog file ../../al_ip/clk_wize.v
+HDL-1007 : undeclared symbol 'open', assumed default net type 'wire' in ../../al_ip/clk_wize.v(70)
+HDL-1007 : analyze verilog file ../../al_ip/fifo_sdr_data.v
+HDL-1007 : analyze verilog file ../../al_ip/fifo_sdr_data_2.v
+HDL-1007 : analyze verilog file ../../al_ip/pll_50.v
+HDL-1007 : undeclared symbol 'open', assumed default net type 'wire' in ../../al_ip/pll_50.v(85)
+HDL-1007 : analyze verilog file ../../al_ip/pll_gen.v
+HDL-1007 : undeclared symbol 'pll_gen_open0', assumed default net type 'wire' in ../../al_ip/pll_gen.v(99)
+HDL-1007 : undeclared symbol 'pll_gen_open8', assumed default net type 'wire' in ../../al_ip/pll_gen.v(105)
+HDL-1007 : undeclared symbol 'pll_gen_open7', assumed default net type 'wire' in ../../al_ip/pll_gen.v(105)
+HDL-1007 : undeclared symbol 'pll_gen_open6', assumed default net type 'wire' in ../../al_ip/pll_gen.v(105)
+HDL-1007 : undeclared symbol 'pll_gen_open5', assumed default net type 'wire' in ../../al_ip/pll_gen.v(105)
+HDL-1007 : undeclared symbol 'pll_gen_open4', assumed default net type 'wire' in ../../al_ip/pll_gen.v(105)
+HDL-1007 : undeclared symbol 'pll_gen_open3', assumed default net type 'wire' in ../../al_ip/pll_gen.v(105)
+HDL-1007 : undeclared symbol 'pll_gen_open2', assumed default net type 'wire' in ../../al_ip/pll_gen.v(105)
+HDL-1007 : undeclared symbol 'pll_gen_open1', assumed default net type 'wire' in ../../al_ip/pll_gen.v(105)
+HDL-1007 : analyze verilog file ../../al_ip/ram.v
+HDL-1007 : analyze verilog file ../../al_ip/rx_pll.v
+HDL-1007 : undeclared symbol 'open', assumed default net type 'wire' in ../../al_ip/rx_pll.v(78)
+HDL-1007 : analyze verilog file ../../src/clk_gen_rst_gen.v
+HDL-1007 : analyze verilog file ../../src/div_clk_gen.v
+HDL-1007 : analyze verilog file ../../src/IDDR.v
+HDL-1007 : analyze verilog file ../../src/led.v
+HDL-1007 : analyze verilog file ../../src/ODDR.v
+HDL-1007 : analyze verilog file ../../src/RAMB16_S9_S9.v
+HDL-1007 : undeclared symbol 'open', assumed default net type 'wire' in ../../src/RAMB16_S9_S9.v(109)
+HDL-1007 : analyze verilog file ../../src/rgmii_interface.v
+HDL-1007 : analyze verilog file ../../src/rx_client_fifo.v
+HDL-5370 WARNING: parameter 'WAIT_s' becomes localparam in 'rx_client_fifo' with formal parameter declaration list in ../../src/rx_client_fifo.v(49)
+HDL-5370 WARNING: parameter 'QUEUE1_s' becomes localparam in 'rx_client_fifo' with formal parameter declaration list in ../../src/rx_client_fifo.v(50)
+HDL-5370 WARNING: parameter 'QUEUE2_s' becomes localparam in 'rx_client_fifo' with formal parameter declaration list in ../../src/rx_client_fifo.v(51)
+HDL-5370 WARNING: parameter 'QUEUE3_s' becomes localparam in 'rx_client_fifo' with formal parameter declaration list in ../../src/rx_client_fifo.v(52)
+HDL-5370 WARNING: parameter 'QUEUE_SOF_s' becomes localparam in 'rx_client_fifo' with formal parameter declaration list in ../../src/rx_client_fifo.v(53)
+HDL-5370 WARNING: parameter 'SOF_s' becomes localparam in 'rx_client_fifo' with formal parameter declaration list in ../../src/rx_client_fifo.v(54)
+HDL-5370 WARNING: parameter 'DATA_s' becomes localparam in 'rx_client_fifo' with formal parameter declaration list in ../../src/rx_client_fifo.v(55)
+HDL-5370 WARNING: parameter 'EOF_s' becomes localparam in 'rx_client_fifo' with formal parameter declaration list in ../../src/rx_client_fifo.v(56)
+HDL-5370 WARNING: parameter 'IDLE_s' becomes localparam in 'rx_client_fifo' with formal parameter declaration list in ../../src/rx_client_fifo.v(62)
+HDL-5370 WARNING: parameter 'FRAME_s' becomes localparam in 'rx_client_fifo' with formal parameter declaration list in ../../src/rx_client_fifo.v(63)
+HDL-5370 Similar messages will be suppressed.
+HDL-1007 : analyze verilog file ../../src/temac_block.v
+HDL-1007 : analyze verilog file ../../src/temac_clk_gen.v
+HDL-1007 : analyze verilog file ../../src/tx_client_fifo.v
+HDL-5370 WARNING: parameter 'IDLE_s' becomes localparam in 'tx_client_fifo' with formal parameter declaration list in ../../src/tx_client_fifo.v(53)
+HDL-5370 WARNING: parameter 'QUEUE1_s' becomes localparam in 'tx_client_fifo' with formal parameter declaration list in ../../src/tx_client_fifo.v(54)
+HDL-5370 WARNING: parameter 'QUEUE2_s' becomes localparam in 'tx_client_fifo' with formal parameter declaration list in ../../src/tx_client_fifo.v(55)
+HDL-5370 WARNING: parameter 'QUEUE3_s' becomes localparam in 'tx_client_fifo' with formal parameter declaration list in ../../src/tx_client_fifo.v(56)
+HDL-5370 WARNING: parameter 'QUEUE_ACK_s' becomes localparam in 'tx_client_fifo' with formal parameter declaration list in ../../src/tx_client_fifo.v(57)
+HDL-5370 WARNING: parameter 'WAIT_ACK_s' becomes localparam in 'tx_client_fifo' with formal parameter declaration list in ../../src/tx_client_fifo.v(58)
+HDL-5370 WARNING: parameter 'FRAME_s' becomes localparam in 'tx_client_fifo' with formal parameter declaration list in ../../src/tx_client_fifo.v(59)
+HDL-5370 WARNING: parameter 'DROP_s' becomes localparam in 'tx_client_fifo' with formal parameter declaration list in ../../src/tx_client_fifo.v(60)
+HDL-5370 WARNING: parameter 'RETRANSMIT_s' becomes localparam in 'tx_client_fifo' with formal parameter declaration list in ../../src/tx_client_fifo.v(61)
+HDL-5370 WARNING: parameter 'WAIT_s' becomes localparam in 'tx_client_fifo' with formal parameter declaration list in ../../src/tx_client_fifo.v(67)
+HDL-5370 Similar messages will be suppressed.
+HDL-1007 : analyze verilog file ../../src/tx_clk_en_gen.v
+HDL-1007 : analyze verilog file ../../src/udp_data_tpg.v
+HDL-1007 : analyze verilog file ../../src/UDP_Example_Top.v
+HDL-1007 : undeclared symbol 'full_flag', assumed default net type 'wire' in ../../src/UDP_Example_Top.v(263)
+HDL-1007 : undeclared symbol 'phy_reset', assumed default net type 'wire' in ../../src/UDP_Example_Top.v(283)
+HDL-5333 WARNING: data object 'rst_n' is already declared in ../../src/UDP_Example_Top.v(603)
+HDL-1007 : previous declaration of 'rst_n' is from here in ../../src/UDP_Example_Top.v(174)
+HDL-5007 WARNING: second declaration of 'rst_n' is ignored in ../../src/UDP_Example_Top.v(603)
+HDL-1007 : undeclared symbol 'pixel_clk_5x', assumed default net type 'wire' in ../../src/UDP_Example_Top.v(696)
+HDL-1007 : undeclared symbol 'pixel_clk', assumed default net type 'wire' in ../../src/UDP_Example_Top.v(697)
+HDL-1007 : undeclared symbol 'VGA_HSYNC', assumed default net type 'wire' in ../../src/UDP_Example_Top.v(713)
+HDL-1007 : undeclared symbol 'VGA_VSYNC', assumed default net type 'wire' in ../../src/UDP_Example_Top.v(714)
+HDL-1007 : undeclared symbol 'rd_en', assumed default net type 'wire' in ../../src/UDP_Example_Top.v(716)
+HDL-1007 : undeclared symbol 'tpg_data_done', assumed default net type 'wire' in ../../src/UDP_Example_Top.v(767)
+HDL-1007 : analyze verilog file ../../src/udp_ip_protocol_stack_merge.enc.v
+HDL-1007 : back to file '../../src/udp_ip_protocol_stack_merge.enc.v' in ../../src/udp_ip_protocol_stack_merge.enc.v(56)
+HDL-1007 : undeclared symbol '**', assumed default net type '**' in ../../src/udp_ip_protocol_stack_merge.enc.v(2638)
+HDL-1007 : back to file '../../src/udp_ip_protocol_stack_merge.enc.v' in ../../src/udp_ip_protocol_stack_merge.enc.v(420)
+HDL-1007 : analyze verilog file ../../src/udp_loopback.v
+HDL-1007 : analyze VHDL file ../../src/hdmi_rtl/hdmi_tx.vhd
+HDL-1007 : analyze entity hdmi_tx in ../../src/hdmi_rtl/hdmi_tx.vhd(11)
+HDL-1007 : analyze architecture behavioral in ../../src/hdmi_rtl/hdmi_tx.vhd(33)
+HDL-1007 : analyze verilog file ../../src/hdmi_rtl/vga_disp_rtl.v
+HDL-1007 : analyze VHDL file ../../src/hdmi_rtl/enc_file/DVITransmitter.enc.vhd
+HDL-1007 : analyze entity dvitransmitter in ../../src/hdmi_rtl/enc_file/DVITransmitter.enc.vhd(13)
+HDL-1007 : analyze architecture ** in ../../src/hdmi_rtl/enc_file/DVITransmitter.enc.vhd(2)
+HDL-1007 : analyze VHDL file ../../src/hdmi_rtl/enc_file/SerializerN_1_lvds.enc.vhd
+HDL-1007 : analyze entity ** in ../../src/hdmi_rtl/enc_file/SerializerN_1_lvds.enc.vhd(12)
+HDL-1007 : analyze architecture ** in ../../src/hdmi_rtl/enc_file/SerializerN_1_lvds.enc.vhd(25)
+HDL-1007 : analyze VHDL file ../../src/hdmi_rtl/enc_file/SerializerN_1_lvds_dat.enc.vhd
+HDL-1007 : analyze entity ** in ../../src/hdmi_rtl/enc_file/SerializerN_1_lvds_dat.enc.vhd(14)
+HDL-1007 : analyze architecture ** in ../../src/hdmi_rtl/enc_file/SerializerN_1_lvds_dat.enc.vhd(28)
+HDL-1007 : analyze VHDL file ../../src/hdmi_rtl/enc_file/TMDSEncoder.enc.vhd
+HDL-1007 : analyze entity ** in ../../src/hdmi_rtl/enc_file/TMDSEncoder.enc.vhd(13)
+HDL-1007 : analyze architecture ** in ../../src/hdmi_rtl/enc_file/TMDSEncoder.enc.vhd(24)
+HDL-1007 : analyze verilog file ../../src/app/addr_crt.v
+HDL-1007 : analyze verilog file ../../src/app/app.v
+HDL-1007 : analyze verilog file ../../src/sd/sd_ctrl_top.v
+HDL-1007 : analyze verilog file ../../src/sd/sd_init.v
+HDL-1007 : analyze verilog file ../../src/sd/sd_read.v
+HDL-1007 : analyze verilog file ../../src/sd/sd_read_photo.v
+HDL-1007 : analyze verilog file ../../src/sdr/rtl/app_wrrd.v
+HDL-1007 : analyze included file ../../src/sdr/rtl/../include/global_def.v in ../../src/sdr/rtl/app_wrrd.v(10)
+HDL-1007 : back to file '../../src/sdr/rtl/app_wrrd.v' in ../../src/sdr/rtl/app_wrrd.v(10)
+HDL-5372 WARNING: redeclaration of ANSI port 'full_flag' is not allowed in ../../src/sdr/rtl/app_wrrd.v(55)
+HDL-1007 : undeclared symbol 'afull', assumed default net type 'wire' in ../../src/sdr/rtl/app_wrrd.v(68)
+HDL-1007 : undeclared symbol 'aempty', assumed default net type 'wire' in ../../src/sdr/rtl/app_wrrd.v(69)
+HDL-1007 : undeclared symbol 'wrusedw', assumed default net type 'wire' in ../../src/sdr/rtl/app_wrrd.v(70)
+HDL-5333 WARNING: data object 'w_addr_cnt' is already declared in ../../src/sdr/rtl/app_wrrd.v(133)
+HDL-1007 : previous declaration of 'w_addr_cnt' is from here in ../../src/sdr/rtl/app_wrrd.v(37)
+HDL-5007 WARNING: second declaration of 'w_addr_cnt' is ignored in ../../src/sdr/rtl/app_wrrd.v(133)
+HDL-1007 : analyze verilog file ../../src/sdr/rtl/sdram_top.v
+HDL-1007 : analyze included file ../../src/sdr/rtl/../include/global_def.v in ../../src/sdr/rtl/sdram_top.v(10)
+HDL-1007 : back to file '../../src/sdr/rtl/sdram_top.v' in ../../src/sdr/rtl/sdram_top.v(10)
+HDL-1007 : undeclared symbol 'Rst_n', assumed default net type 'wire' in ../../src/sdr/rtl/sdram_top.v(69)
+HDL-5372 WARNING: redeclaration of ANSI port 'wr_done' is not allowed in ../../src/sdr/rtl/sdram_top.v(72)
+HDL-1007 : undeclared symbol 'SDR_CKE', assumed default net type 'wire' in ../../src/sdr/rtl/sdram_top.v(130)
+HDL-1007 : analyze verilog file ../../src/sdr/rtl/enc_file/sdr_as_ram.enc.v
+HDL-1007 : back to file '../../src/sdr/rtl/enc_file/sdr_as_ram.enc.v' in ../../src/sdr/rtl/enc_file/sdr_as_ram.enc.v(45)
+HDL-1007 : analyze verilog file ../../src/sdr/rtl/enc_file/sdr_init_ref.enc.v
+HDL-1007 : undeclared symbol '**', assumed default net type '**' in ../../src/sdr/rtl/enc_file/sdr_init_ref.enc.v(57)
+HDL-1007 : back to file '../../src/sdr/rtl/enc_file/sdr_init_ref.enc.v' in ../../src/sdr/rtl/enc_file/sdr_init_ref.enc.v(148)
+HDL-5007 WARNING: concatenation with an unsized literal will be treated as 32 bits in ../../src/sdr/rtl/enc_file/sdr_init_ref.enc.v(47)
+HDL-1007 : analyze verilog file ../../src/sdr/rtl/enc_file/sdr_wrrd.enc.v
+HDL-5007 WARNING: concatenation with an unsized literal will be treated as 32 bits in ../../src/sdr/rtl/enc_file/sdr_wrrd.enc.v(283)
+HDL-1007 : back to file '../../src/sdr/rtl/enc_file/sdr_wrrd.enc.v' in ../../src/sdr/rtl/enc_file/sdr_wrrd.enc.v(19)
+PRJ-1401 : Successfully analyzed 44 source files.
+RUN-1002 : start command "commit_param -step design"
+RUN-1001 : Print Global Property
+RUN-1001 : --------------------------------------------------------
+RUN-1001 :   Parameters   |  Settings  |  Default Values  |  Note  
+RUN-1001 : --------------------------------------------------------
+RUN-1001 :   enable_seed  |    off     |       off        |        
+RUN-1001 :     message    |  standard  |     standard     |        
+RUN-1001 :   qor_monitor  |     on     |        on        |        
+RUN-1001 :   syn_ip_flow  |    off     |       off        |        
+RUN-1001 :     thread     |    auto    |       auto       |        
+RUN-1001 : --------------------------------------------------------
+RUN-1001 : Print Design Property
+RUN-1001 : ----------------------------------------------------------------
+RUN-1001 :       Parameters       |  Settings  |  Default Values  |  Note  
+RUN-1001 : ----------------------------------------------------------------
+RUN-1001 :   default_reg_initial  |    auto    |       auto       |        
+RUN-1001 :    hdl_warning_level   |   normal   |      normal      |        
+RUN-1001 : ----------------------------------------------------------------
+RUN-1002 : start command "elaborate -top UDP_Example_Top"
+HDL-1007 : port 'wr_busy' remains unconnected for this instance in ../../src/UDP_Example_Top.v(186)
+HDL-1007 : port 'LED' remains unconnected for this instance in ../../src/UDP_Example_Top.v(253)
+HDL-1007 : port 'wr_done' remains unconnected for this instance in ../../src/UDP_Example_Top.v(253)
+HDL-1007 : port 'led' remains unconnected for this instance in ../../src/UDP_Example_Top.v(750)
+HDL-1007 : port 'tri_speed' remains unconnected for this instance in ../../src/UDP_Example_Top.v(879)
+HDL-1007 : port 'mdio_o' remains unconnected for this instance in ../../src/UDP_Example_Top.v(879)
+HDL-1007 : port 'mdio_oen' remains unconnected for this instance in ../../src/UDP_Example_Top.v(879)
+HDL-1007 : port 'mdio_clk' remains unconnected for this instance in ../../src/UDP_Example_Top.v(879)
+HDL-1007 : elaborate module UDP_Example_Top in ../../src/UDP_Example_Top.v(30)
+HDL-1007 : elaborate module pll_50 in ../../al_ip/pll_50.v(24)
+HDL-1007 : elaborate module EG_LOGIC_BUFG in D:\Anlogic\TD_6.2.1_Engineer\arch/eagle_macro.v(5)
+HDL-1007 : elaborate module EG_PHY_PLL(FIN="50.000000",CLKC0_DIV=20,CLKC1_DIV=20,CLKC2_DIV=4,CLKC0_ENABLE="ENABLE",CLKC1_ENABLE="ENABLE",CLKC2_ENABLE="ENABLE",FEEDBK_PATH="CLKC0_EXT",STDBY_ENABLE="DISABLE",CLKC0_CPHASE=19,CLKC1_CPHASE=9,CLKC2_CPHASE=3,GMC_GAIN=4,ICP_CURRENT=13,KVCO=4,LPF_CAPACITOR=1,LPF_RESISTOR=4,SYNC_ENABLE="DISABLE") in D:\Anlogic\TD_6.2.1_Engineer\arch/eagle_macro.v(889)
+HDL-1007 : elaborate module sd_ctrl_top in ../../src/sd/sd_ctrl_top.v(3)
+HDL-1007 : elaborate module sd_init in ../../src/sd/sd_init.v(2)
+HDL-1007 : elaborate module sd_read in ../../src/sd/sd_read.v(3)
+HDL-5314 WARNING: net 'wr_sd_cs' does not have a driver in ../../src/sd/sd_ctrl_top.v(32)
+HDL-5314 WARNING: net 'wr_sd_mosi' does not have a driver in ../../src/sd/sd_ctrl_top.v(33)
+HDL-1007 : elaborate module sd_read_photo in ../../src/sd/sd_read_photo.v(3)
+HDL-5007 WARNING: actual bit length 32 differs from formal bit length 24 for port 'sdr_wr_data' in ../../src/UDP_Example_Top.v(244)
+HDL-1007 : elaborate module sdram_top in ../../src/sdr/rtl/sdram_top.v(12)
+HDL-1007 : elaborate module clk_pll in ../../al_ip/clk_pll.v(24)
+HDL-1007 : elaborate module EG_PHY_PLL(FIN="50.000000",REFCLK_DIV=4,CLKC0_DIV=80,CLKC1_DIV=8,CLKC2_DIV=8,CLKC0_ENABLE="ENABLE",CLKC1_ENABLE="ENABLE",CLKC2_ENABLE="ENABLE",FEEDBK_PATH="CLKC0_EXT",STDBY_ENABLE="DISABLE",CLKC0_CPHASE=79,CLKC1_CPHASE=7,CLKC2_CPHASE=3,GMC_GAIN=0,ICP_CURRENT=9,KVCO=2,LPF_CAPACITOR=2,LPF_RESISTOR=8,SYNC_ENABLE="DISABLE") in D:\Anlogic\TD_6.2.1_Engineer\arch/eagle_macro.v(889)
+HDL-1007 : elaborate module app_wrrd in ../../src/sdr/rtl/app_wrrd.v(12)
+HDL-1007 : port 'doa' remains unconnected for this instance in ../../al_ip/fifo_sdr_data_2.v(226)
+HDL-1007 : port 'dib' remains unconnected for this instance in ../../al_ip/fifo_sdr_data_2.v(226)
+HDL-1007 : elaborate module fifo_sdr_data_2 in ../../al_ip/fifo_sdr_data_2.v(13)
+HDL-1007 : elaborate module fifo_cross_domain_addr_process_al_fifo_sdr_data_2(ADDR_WIDTH=12) in ../../al_ip/fifo_sdr_data_2.v(250)
+HDL-1007 : elaborate module ram_infer_fifo_sdr_data_2(DATAWIDTH_A=24,ADDRWIDTH_A=12,DATAWIDTH_B=24,ADDRWIDTH_B=12) in ../../al_ip/fifo_sdr_data_2.v(333)
+HDL-1007 : extracting RAM for identifier 'memory' in ../../al_ip/fifo_sdr_data_2.v(398)
+HDL-5317 WARNING: input port 'dib[23]' is not connected on this instance in ../../al_ip/fifo_sdr_data_2.v(231)
+HDL-5007 WARNING: actual bit length 32 differs from formal bit length 24 for port 'dout' in ../../src/sdr/rtl/app_wrrd.v(64)
+HDL-5007 WARNING: actual bit length 1 differs from formal bit length 12 for port 'wrusedw' in ../../src/sdr/rtl/app_wrrd.v(70)
+HDL-5007 WARNING: actual bit length 10 differs from formal bit length 12 for port 'rdusedw' in ../../src/sdr/rtl/app_wrrd.v(71)
+HDL-1007 : elaborate module sdr_as_ram(self_refresh_open=1'b1) in ../../src/sdr/rtl/enc_file/sdr_as_ram.enc.v(12)
+HDL-5007 WARNING: concatenation with an unsized literal will be treated as 32 bits in ../../src/sdr/rtl/enc_file/sdr_init_ref.enc.v(47)
+HDL-1007 : elaborate module sdr_init_ref(self_refresh_open=1'b1) in ../../src/sdr/rtl/enc_file/sdr_init_ref.enc.v(12)
+HDL-5007 WARNING: concatenation with an unsized literal will be treated as 32 bits in ../../src/sdr/rtl/enc_file/sdr_wrrd.enc.v(283)
+HDL-1007 : elaborate module ** in ../../src/sdr/rtl/enc_file/sdr_wrrd.enc.v(3)
+HDL-5317 WARNING: input port '**' is not connected on this instance in ../../src/sdr/rtl/enc_file/sdr_as_ram.enc.v(17)
+HDL-1007 : elaborate module EG_PHY_SDRAM_2M_32 in D:\Anlogic\TD_6.2.1_Engineer\arch/eagle_macro.v(683)
+HDL-5314 WARNING: net 'Check_ok' does not have a driver in ../../src/sdr/rtl/sdram_top.v(55)
+HDL-5007 WARNING: actual bit length 32 differs from formal bit length 24 for port 'sdr_data' in ../../src/UDP_Example_Top.v(257)
+HDL-5007 WARNING: actual bit length 24 differs from formal bit length 32 for port 'Sdr_rd_dout' in ../../src/UDP_Example_Top.v(261)
+HDL-1007 : elaborate module clk_gen_rst_gen in ../../src/clk_gen_rst_gen.v(31)
+HDL-1007 : elaborate module pll_gen in ../../al_ip/pll_gen.v(26)
+HDL-1007 : elaborate module EG_PHY_PLL(FIN="50.000000",REFCLK_DIV=2,FBCLK_DIV=5,CLKC0_DIV=8,CLKC1_DIV=8,CLKC2_DIV=80,CLKC3_DIV=40,CLKC4_DIV=8,CLKC0_ENABLE="ENABLE",CLKC1_ENABLE="ENABLE",CLKC2_ENABLE="ENABLE",CLKC3_ENABLE="ENABLE",CLKC4_ENABLE="ENABLE",FEEDBK_PATH="CLKC0_EXT",STDBY_ENABLE="DISABLE",CLKC0_CPHASE=7,CLKC1_CPHASE=7,CLKC2_CPHASE=79,CLKC3_CPHASE=39,GMC_GAIN=2,ICP_CURRENT=9,KVCO=2,LPF_CAPACITOR=1,LPF_RESISTOR=8,SYNC_ENABLE="DISABLE") in D:\Anlogic\TD_6.2.1_Engineer\arch/eagle_macro.v(889)
+HDL-1007 : elaborate module div_clk_gen in ../../src/div_clk_gen.v(31)
+HDL-1007 : elaborate module clk_wize in ../../al_ip/clk_wize.v(23)
+HDL-1007 : elaborate module EG_PHY_PLL(FIN="50.000",REFCLK_DIV=2,FBCLK_DIV=5,CLKC0_DIV=8,CLKC1_DIV=40,CLKC0_ENABLE="ENABLE",CLKC1_ENABLE="ENABLE",FEEDBK_PATH="CLKC0_EXT",STDBY_ENABLE="DISABLE",CLKC0_CPHASE=7,CLKC1_CPHASE=39,GMC_GAIN=2,ICP_CURRENT=9,KVCO=2,LPF_CAPACITOR=1,LPF_RESISTOR=8,SYNC_ENABLE="DISABLE") in D:\Anlogic\TD_6.2.1_Engineer\arch/eagle_macro.v(889)
+HDL-1007 : elaborate module app in ../../src/app/app.v(1)
+HDL-1007 : elaborate module addr_crt in ../../src/app/addr_crt.v(1)
+HDL-5007 WARNING: actual bit length 17 differs from formal bit length 16 for port 'wr_addr' in ../../src/app/app.v(42)
+HDL-1007 : elaborate module ram in ../../al_ip/ram.v(14)
+HDL-1007 : elaborate module EG_LOGIC_BRAM(DATA_WIDTH_A=24,DATA_WIDTH_B=24,ADDR_WIDTH_A=13,ADDR_WIDTH_B=13,DATA_DEPTH_A=8192,DATA_DEPTH_B=8192,MODE="PDPW",FILL_ALL="000000000000000000000000") in D:\Anlogic\TD_6.2.1_Engineer\arch/eagle_macro.v(986)
+HDL-5007 WARNING: actual bit length 2 differs from formal bit length 1 for port 'beb' in ../../al_ip/ram.v(73)
+HDL-5007 WARNING: actual bit length 17 differs from formal bit length 13 for port 'addra' in ../../src/app/app.v(50)
+HDL-5007 WARNING: actual bit length 17 differs from formal bit length 13 for port 'addrb' in ../../src/app/app.v(53)
+HDL-1007 : elaborate module vga_disp_rtl in ../../src/hdmi_rtl/vga_disp_rtl.v(1)
+HDL-5007 WARNING: actual bit length 17 differs from formal bit length 15 for port 'addr' in ../../src/app/app.v(71)
+HDL-1007 : switch to vhdl to elaborate module hdmi_tx in ../../src/UDP_Example_Top.v(727)
+HDL-1007 : elaborate hdmi_tx(1,3)(Behavioral) in ../../src/hdmi_rtl/hdmi_tx.vhd(11)
+HDL-1007 : elaborate DVITransmitter(1,3)(Behavioral) in ../../src/hdmi_rtl/enc_file/DVITransmitter.enc.vhd(13)
+HDL-1007 : elaborate **(**) in ../../src/hdmi_rtl/enc_file/TMDSEncoder.enc.vhd(13)
+HDL-1007 : elaborate **(**) in ../../src/hdmi_rtl/enc_file/SerializerN_1_lvds.enc.vhd(12)
+HDL-1007 : elaborate EG_LOGIC_ODDR(1,6)(rtl) in D:\Anlogic\TD_6.2.1_Engineer\arch/eagle_macro.vhd(1399)
+HDL-1007 : elaborate **(**) in ../../src/hdmi_rtl/enc_file/SerializerN_1_lvds_dat.enc.vhd(14)
+HDL-1007 : back to vlog to elaborate in ../../src/UDP_Example_Top.v(727)
+HDL-1007 : elaborate module led in ../../src/led.v(1)
+HDL-1007 : elaborate module udp_data_tpg in ../../src/udp_data_tpg.v(1)
+HDL-1007 : port 'afull' remains unconnected for this instance in ../../src/udp_loopback.v(98)
+HDL-1007 : port 'aempty' remains unconnected for this instance in ../../src/udp_loopback.v(98)
+HDL-1007 : elaborate module udp_loopback in ../../src/udp_loopback.v(23)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(2405)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(2482)
+HDL-1007 : elaborate module EG_LOGIC_BRAM(DATA_WIDTH_A=24,DATA_WIDTH_B=24,ADDR_WIDTH_A=12,ADDR_WIDTH_B=12,DATA_DEPTH_A=4096,DATA_DEPTH_B=4096,MODE="PDPW",RESETMODE="ASYNC") in D:\Anlogic\TD_6.2.1_Engineer\arch/eagle_macro.v(986)
+HDL-5007 WARNING: actual bit length ** differs from formal bit length *** for port '**' in ../../src/udp_ip_protocol_stack_merge.enc.v(2666)
+HDL-5007 WARNING: actual bit length ** differs from formal bit length *** for port '**' in ../../src/udp_ip_protocol_stack_merge.enc.v(2671)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(3068)
+HDL-5007 WARNING: actual bit length 12 differs from formal bit length 13 for port 'wrusedw' in ../../src/udp_loopback.v(118)
+HDL-5007 WARNING: actual bit length 12 differs from formal bit length 13 for port 'rdusedw' in ../../src/udp_loopback.v(119)
+HDL-5007 WARNING: actual bit length 1 differs from formal bit length 16 for port 'app_rx_data_length' in ../../src/UDP_Example_Top.v(810)
+HDL-1007 : port '**' remains unconnected for this instance in ../../src/udp_ip_protocol_stack_merge.enc.v(284)
+HDL-1007 : port '**' remains unconnected for this instance in ../../src/udp_ip_protocol_stack_merge.enc.v(284)
+HDL-1007 : port '**' remains unconnected for this instance in ../../src/udp_ip_protocol_stack_merge.enc.v(284)
+HDL-1007 : elaborate module udp_ip_protocol_stack(LOCAL_UDP_PORT_NUM=16'b01,LOCAL_IP_ADDRESS=32'b11000000101010001111000000000001) in ../../src/udp_ip_protocol_stack_merge.enc.v(2)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(3861)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(4077)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(3465)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(3963)
+HDL-1007 : port '**' remains unconnected for this instance in ../../src/udp_ip_protocol_stack_merge.enc.v(1251)
+HDL-1007 : port '**' remains unconnected for this instance in ../../src/udp_ip_protocol_stack_merge.enc.v(1251)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(1172)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(2405)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(2482)
+HDL-1007 : elaborate module EG_LOGIC_BRAM(DATA_WIDTH_A=8,DATA_WIDTH_B=8,ADDR_WIDTH_A=11,ADDR_WIDTH_B=11,DATA_DEPTH_A=2048,DATA_DEPTH_B=2048,MODE="PDPW",RESETMODE="ASYNC") in D:\Anlogic\TD_6.2.1_Engineer\arch/eagle_macro.v(986)
+HDL-5007 WARNING: actual bit length ** differs from formal bit length *** for port '**' in ../../src/udp_ip_protocol_stack_merge.enc.v(2666)
+HDL-5007 WARNING: actual bit length ** differs from formal bit length *** for port '**' in ../../src/udp_ip_protocol_stack_merge.enc.v(2671)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(3068)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(1601)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(3465)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(909)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(1374)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(1079)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(713)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(26)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(436)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(223)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(1920)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(3190)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(3113)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(3537)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(3465)
+HDL-1007 : elaborate module ** in ../../src/udp_ip_protocol_stack_merge.enc.v(3465)
+HDL-1007 : elaborate module temac_block in ../../src/temac_block.v(2)
+HDL-1007 : elaborate module tx_clk_en_gen in ../../src/tx_clk_en_gen.v(16)
+HDL-1007 : elaborate module rgmii_interface in ../../src/rgmii_interface.v(14)
+HDL-1007 : elaborate module ODDR in ../../src/ODDR.v(23)
+HDL-1007 : elaborate module EG_LOGIC_ODDR in D:\Anlogic\TD_6.2.1_Engineer\arch/eagle_macro.v(66)
+HDL-1007 : elaborate module IDDR(DEVICE="EG4") in ../../src/IDDR.v(23)
+HDL-1007 : elaborate module EG_LOGIC_IDDR in D:\Anlogic\TD_6.2.1_Engineer\arch/eagle_macro.v(57)
+HDL-1007 : elaborate module TEMAC_CORE in ../../al_ip/TEMAC_CORE/TEMAC_CORE.v(9)
+HDL-1007 : elaborate module mac_core_aead6cd6dadd(P_HOST_EN=1'b0,P_ADD_FILT_LIST=0) in ../../al_ip/TEMAC_CORE/RTL/mac_core_aead6cd6dadd.v(14)
+HDL-1007 : elaborate module TEMAC_CORE_aead6cd6dadd(P_HALF_DUPLEX=1'b1) in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(1)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(9306)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(186)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(5470)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(6852)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(7513)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(3818)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(3754)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(3865)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(3808)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(3829)
+HDL-5007 WARNING: specify block is ignored for synthesis in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(3840)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(7839)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(1251)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(8904)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(6199)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(4813)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(3988)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(225)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(3844)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(4444)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(6947)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(6270)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(8504)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(8272)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(4209)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(4055)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(253)
+HDL-1007 : elaborate module ** in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(4147)
+HDL-5314 WARNING: net '**' does not have a driver in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(353)
+HDL-5314 WARNING: net '**' does not have a driver in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(9517)
+HDL-5314 WARNING: net '**' does not have a driver in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(9520)
+HDL-5314 WARNING: net '**' does not have a driver in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(9525)
+HDL-5314 WARNING: net '**' does not have a driver in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(9526)
+HDL-5314 WARNING: net '**' does not have a driver in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(9527)
+HDL-5314 WARNING: net '**' does not have a driver in ../../al_ip/TEMAC_CORE/RTL/TEMAC_CORE_aead6cd6dadd.v(9528)
+HDL-5007 WARNING: actual bit length 20 differs from formal bit length 85 for port 'mac_cfg_vector' in ../../src/temac_block.v(360)
+HDL-5323 WARNING: input port 'mac_has_sgmii' remains unconnected for this instance in ../../src/temac_block.v(294)
+HDL-1007 : elaborate module udp_clk_gen in ../../src/temac_clk_gen.v(30)
+HDL-1007 : elaborate module tx_client_fifo(DEVICE="EG4") in ../../src/tx_client_fifo.v(14)
+HDL-1007 : elaborate module RAMB16_S9_S9(DEVICE="EG4") in ../../src/RAMB16_S9_S9.v(4)
+HDL-1007 : elaborate module EG_LOGIC_BRAM(DATA_WIDTH_B=9,ADDR_WIDTH_A=11,ADDR_WIDTH_B=11,DATA_DEPTH_A=2048,DATA_DEPTH_B=2048,WRITEMODE_A="WRITETHROUGH",WRITEMODE_B="WRITETHROUGH") in D:\Anlogic\TD_6.2.1_Engineer\arch/eagle_macro.v(986)
+HDL-5007 WARNING: actual bit length 32 differs from formal bit length 1 for port 'cea' in ../../src/tx_client_fifo.v(1293)
+HDL-5007 Similar messages will be suppressed.
+HDL-5323 WARNING: input port 'dib[8]' remains unconnected for this instance in ../../src/tx_client_fifo.v(1291)
+HDL-5323 WARNING: input port 'dib[8]' remains unconnected for this instance in ../../src/tx_client_fifo.v(1312)
+HDL-1007 : elaborate module rx_client_fifo(DEVICE="EG4") in ../../src/rx_client_fifo.v(14)
+HDL-5323 WARNING: input port 'dib[8]' remains unconnected for this instance in ../../src/rx_client_fifo.v(871)
+HDL-5323 WARNING: input port 'dib[8]' remains unconnected for this instance in ../../src/rx_client_fifo.v(892)
+HDL-5317 WARNING: input port 'sd_clk' is not connected on this instance in ../../src/UDP_Example_Top.v(253)
+HDL-5317 WARNING: input port 'led_en' is not connected on this instance in ../../src/UDP_Example_Top.v(750)
+HDL-5323 WARNING: input port 'mdio_i' remains unconnected for this instance in ../../src/UDP_Example_Top.v(881)
+HDL-5001 WARNING: Contains anonymous inst(s) and/or net(s) that have not been renamed
+HDL-5001 WARNING: Contains anonymous inst(s) and/or net(s) that have not been renamed
+HDL-5001 WARNING: Contains anonymous inst(s) and/or net(s) that have not been renamed
+HDL-5001 WARNING: Contains anonymous inst(s) and/or net(s) that have not been renamed
+HDL-5001 WARNING: Contains anonymous inst(s) and/or net(s) that have not been renamed
+HDL-1200 : Current top model is UDP_Example_Top
+HDL-5106 WARNING: Initial value omitted on non-DFF net "cnt_t[4]" in ../../src/hdmi_rtl/enc_file/TMDSEncoder.enc.vhd(0) 
+HDL-5106 WARNING: Initial value omitted on non-DFF net "cnt_t[3]" in ../../src/hdmi_rtl/enc_file/TMDSEncoder.enc.vhd(0) 
+HDL-5106 WARNING: Initial value omitted on non-DFF net "cnt_t[2]" in ../../src/hdmi_rtl/enc_file/TMDSEncoder.enc.vhd(0) 
+HDL-5106 WARNING: Initial value omitted on non-DFF net "cnt_t[1]" in ../../src/hdmi_rtl/enc_file/TMDSEncoder.enc.vhd(0) 
+HDL-5106 WARNING: Initial value omitted on non-DFF net "cnt_t[0]" in ../../src/hdmi_rtl/enc_file/TMDSEncoder.enc.vhd(0) 
+HDL-5106 WARNING: Initial value omitted on non-DFF net "dc_bias[4]" in D:\Anlogic\TD_6.2.1_Engineer\packages/std_logic_arith.vhd(1071) 
+HDL-5106 WARNING: Initial value omitted on non-DFF net "dc_bias[3]" in D:\Anlogic\TD_6.2.1_Engineer\packages/std_logic_arith.vhd(1071) 
+HDL-5106 WARNING: Initial value omitted on non-DFF net "dc_bias[2]" in D:\Anlogic\TD_6.2.1_Engineer\packages/std_logic_arith.vhd(1071) 
+HDL-5106 WARNING: Initial value omitted on non-DFF net "dc_bias[1]" in D:\Anlogic\TD_6.2.1_Engineer\packages/std_logic_arith.vhd(1071) 
+HDL-5106 WARNING: Initial value omitted on non-DFF net "dc_bias[0]" in D:\Anlogic\TD_6.2.1_Engineer\packages/std_logic_arith.vhd(1071) 
+HDL-1100 : Inferred 1 RAMs.
+RUN-1002 : start command "read_adc ../../constraints/UDP.adc"
+RUN-1002 : start command "set_pin_assignment  clk_50   LOCATION = R7; IOSTANDARD = LVCMOS33; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  key1   LOCATION = B2; IOSTANDARD = LVCMOS33; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  phy1_rgmii_rx_clk   LOCATION = T14; IOSTANDARD = LVCMOS33; PULLTYPE = NONE; INDEL = 1; "
+RUN-1002 : start command "set_pin_assignment  phy1_rgmii_rx_ctl   LOCATION = T13; IOSTANDARD = LVCMOS33; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  phy1_rgmii_rx_data[0]   LOCATION = P6; IOSTANDARD = LVCMOS33; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  phy1_rgmii_rx_data[1]   LOCATION = M6; IOSTANDARD = LVCMOS33; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  phy1_rgmii_rx_data[2]   LOCATION = T9; IOSTANDARD = LVCMOS33; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  phy1_rgmii_rx_data[3]   LOCATION = N9; IOSTANDARD = LVCMOS33; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  phy1_rgmii_tx_clk   LOCATION = T12; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 16; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  phy1_rgmii_tx_ctl   LOCATION = T7; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 16; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  phy1_rgmii_tx_data[0]   LOCATION = T4; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 16; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  phy1_rgmii_tx_data[1]   LOCATION = T6; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 16; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  phy1_rgmii_tx_data[2]   LOCATION = M7; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 16; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  phy1_rgmii_tx_data[3]   LOCATION = T8; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 16; PULLTYPE = NONE; SLEWRATE = FAST; "
+RUN-1002 : start command "set_pin_assignment  dled[0]   LOCATION = C15; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  dled[10]   LOCATION = E12; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  dled[11]   LOCATION = E10; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  dled[12]   LOCATION = C13; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  dled[13]   LOCATION = F10; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  dled[14]   LOCATION = E11; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  dled[15]   LOCATION = D11; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  dled[1]   LOCATION = C16; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  dled[2]   LOCATION = B6; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  dled[3]   LOCATION = A5; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  dled[4]   LOCATION = B5; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  dled[5]   LOCATION = A8; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  dled[6]   LOCATION = A7; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  dled[7]   LOCATION = A6; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  dled[8]   LOCATION = F16; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  dled[9]   LOCATION = E16; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  led_data[0]   LOCATION = B12; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  led_data[1]   LOCATION = C10; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  led_data[2]   LOCATION = A3; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  led_data[3]   LOCATION = A4; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  HDMI_CLK_P   LOCATION = K1; IOSTANDARD = LVDS33; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  HDMI_D0_P   LOCATION = F5; IOSTANDARD = LVDS33; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  HDMI_D1_P   LOCATION = E3; IOSTANDARD = LVDS33; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  HDMI_D2_P   LOCATION = B3; IOSTANDARD = LVDS33; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  sd_clk   LOCATION = A14; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  sd_cs   LOCATION = A12; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  sd_miso   LOCATION = B14; IOSTANDARD = LVCMOS33; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  sd_mosi   LOCATION = A13; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1001 : Starting of IO setups legality check.
+RUN-1001 : Starting of IO vref setups legality check.
+RUN-1002 : start command "read_sdc ../../constraints/UDP.sdc"
+RUN-1002 : start command "read_sdc -ip TEMAC_CORE ../../al_ip/TEMAC_CORE/TEMAC_CORE.sdc"
+RUN-1002 : start command "read_sdc -ip fifo_sdr_data_2 ../../al_ip/fifo_sdr_data_2.tcl"
+RUN-1002 : start command "export_db test2_elaborate.db"
+RUN-1001 : Exported flow parameters
+RUN-1001 : Exported /
+RUN-1001 : Exported libs
+RUN-1001 : Exported entities
+RUN-1001 : Exported ports
+RUN-1001 : Exported pins
+RUN-1001 : Exported instances
+RUN-1001 : Exported nets
+RUN-1001 : Exported buses
+RUN-1001 : Exported models
+RUN-1001 : Exported packer
+RUN-1001 : Exported congestions
+RUN-1001 : Exported violations
+RUN-1001 : Exported ATMR Setting
+RUN-1001 : Exported timing constraints
+RUN-1001 : Exported IO constraints
+RUN-1001 : Exported Inst constraints
+RUN-1001 : Exported ChipWatcher
+RUN-1002 : start command "commit_param -step rtl"
+RUN-1001 : Print Global Property
+RUN-1001 : --------------------------------------------------------
+RUN-1001 :   Parameters   |  Settings  |  Default Values  |  Note  
+RUN-1001 : --------------------------------------------------------
+RUN-1001 :   enable_seed  |    off     |       off        |        
+RUN-1001 :     message    |  standard  |     standard     |        
+RUN-1001 :   qor_monitor  |     on     |        on        |        
+RUN-1001 :   syn_ip_flow  |    off     |       off        |        
+RUN-1001 :     thread     |    auto    |       auto       |        
+RUN-1001 : --------------------------------------------------------
+RUN-1001 : Print Rtl Property
+RUN-1001 : -------------------------------------------------------------------
+RUN-1001 :         Parameters        |  Settings  |  Default Values  |  Note  
+RUN-1001 : -------------------------------------------------------------------
+RUN-1001 :        fix_undriven       |     0      |        0         |        
+RUN-1001 :   gated_clock_conversion  |    off     |       off        |        
+RUN-1001 :         infer_fsm         |    auto    |       auto       |        
+RUN-1001 :         infer_gsr         |    off     |       off        |        
+RUN-1001 :         infer_rom         |     on     |        on        |        
+RUN-1001 :       keep_hierarchy      |    auto    |       auto       |        
+RUN-1001 :        merge_equal        |     on     |        on        |        
+RUN-1001 :      min_control_set      |     8      |        8         |        
+RUN-1001 :       min_ripple_len      |    auto    |       auto       |        
+RUN-1001 :          seq_syn          |     on     |        on        |        
+RUN-1001 : -------------------------------------------------------------------
+RUN-1002 : start command "insert_debugger"
+RUN-1002 : start command "optimize_rtl"
+RUN-1001 : Open license file D:/Anlogic/TD_6.2.1_Engineer/license/Anlogic.lic
+SYN-1001 : Stage 1 | Optimize RTL
+SYN-1001 : Stage 1.1 | Check Design Sanity
+SYN-5065 WARNING: Register "ifg_reg" in ../../src/udp_data_tpg.v(27) is described with both an asynchronous reset and an asynchronous set. It may have an uncertainty of the timing. Please conside rewriting code.
+SYN-1001 : End Stage 1.1 | Check Design Sanity; Time: 0.005803s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 235, reserved = 342, peak = 235;
+
+SYN-1079 : finish stage Check Design Sanity. Total instances: 22156, Total nets: 58146.
+
+SYN-1001 : Stage 1.2 | Initialize Design
+SYN-1001 : End Stage 1.2 | Initialize Design; Time: 0.842016s wall, 0.812500s user + 0.000000s system = 0.812500s CPU (96.5%); Memory(MB): used = 235, reserved = 342, peak = 235;
+
+SYN-1079 : finish stage Initialize Design. Total instances: 6568, Total nets: 36222.
+
+SYN-1001 : Stage 1.3 | Flatten Module
+SYN-1011 : Flatten model UDP_Example_Top
+SYN-1050 : Instances selected by 'keep_hierarchy':
+RUN-1001 : --------------------------------------------------------------------------------------------------
+RUN-1001 :           instance           |  keep_hierarchy  |    down_module    |         file(line)          
+RUN-1001 : --------------------------------------------------------------------------------------------------
+RUN-1001 :  t3_sdram/u1_app_wrrd/u_...  |       true       |  fifo_sdr_data_2  | ../../src/sdr/rtl/app_w...  
+RUN-1001 : --------------------------------------------------------------------------------------------------
+SYN-1001 : End Stage 1.3 | Flatten Module; Time: 0.155159s wall, 0.156250s user + 0.000000s system = 0.156250s CPU (100.7%); Memory(MB): used = 236, reserved = 342, peak = 236;
+
+SYN-1079 : finish stage Flatten Module. Total instances: 7231, Total nets: 29122.
+
+SYN-1001 : Stage 1.4 | Uniform Instance
+SYN-5013 WARNING: Undriven net: model "UDP_Example_Top" / net "t1_sd_ctrl_top/wr_busy" in ../../src/sd/sd_ctrl_top.v(16)
+		the net's pin: pin "sel" in ../../src/sd/sd_ctrl_top.v(51)
+		the net's pin: pin "sel" in ../../src/sd/sd_ctrl_top.v(51)
+SYN-5013 WARNING: Undriven net: model "UDP_Example_Top" / net "t3_sdram/Check_ok_syn_3" in ../../src/sdr/rtl/sdram_top.v(55)
+		the net's pin: pin "i" in ../../src/sdr/rtl/sdram_top.v(55)
+SYN-5013 WARNING: Undriven net: model "UDP_Example_Top" / net "t3_sdram/Rst_syn_3" in ../../src/sdr/rtl/sdram_top.v(31)
+		the net's pin: pin "i" in ../../src/sdr/rtl/sdram_top.v(31)
+SYN-5013 WARNING: Undriven net: model "UDP_Example_Top" / net "t3_sdram/u1_app_wrrd/sdr_rd_data[23]_syn_3" in ../../src/sdr/rtl/app_wrrd.v(53)
+		the net's pin: pin "i" in ../../src/sdr/rtl/app_wrrd.v(53)
+SYN-5013 WARNING: Undriven net: model "UDP_Example_Top" / net "t3_sdram/u1_app_wrrd/sdr_rd_data[22]_syn_3" in ../../src/sdr/rtl/app_wrrd.v(53)
+		the net's pin: pin "i" in ../../src/sdr/rtl/app_wrrd.v(53)
+SYN-5013 WARNING: Undriven net: model "UDP_Example_Top" / net "t3_sdram/u1_app_wrrd/sdr_rd_data[21]_syn_3" in ../../src/sdr/rtl/app_wrrd.v(53)
+		the net's pin: pin "i" in ../../src/sdr/rtl/app_wrrd.v(53)
+SYN-5013 WARNING: Undriven net: model "UDP_Example_Top" / net "t3_sdram/u1_app_wrrd/sdr_rd_data[20]_syn_3" in ../../src/sdr/rtl/app_wrrd.v(53)
+		the net's pin: pin "i" in ../../src/sdr/rtl/app_wrrd.v(53)
+SYN-5013 WARNING: Undriven net: model "UDP_Example_Top" / net "t3_sdram/u1_app_wrrd/sdr_rd_data[19]_syn_3" in ../../src/sdr/rtl/app_wrrd.v(53)
+		the net's pin: pin "i" in ../../src/sdr/rtl/app_wrrd.v(53)
+SYN-5013 WARNING: Undriven net: model "UDP_Example_Top" / net "t3_sdram/u1_app_wrrd/sdr_rd_data[18]_syn_3" in ../../src/sdr/rtl/app_wrrd.v(53)
+		the net's pin: pin "i" in ../../src/sdr/rtl/app_wrrd.v(53)
+SYN-5013 WARNING: Undriven net: model "UDP_Example_Top" / net "t3_sdram/u1_app_wrrd/sdr_rd_data[17]_syn_3" in ../../src/sdr/rtl/app_wrrd.v(53)
+		the net's pin: pin "i" in ../../src/sdr/rtl/app_wrrd.v(53)
+SYN-5013 Similar messages will be suppressed.
+SYN-5025 WARNING: Using 0 for all undriven pins and nets
+SYN-1001 : End Stage 1.4 | Uniform Instance; Time: 0.031785s wall, 0.031250s user + 0.000000s system = 0.031250s CPU (98.3%); Memory(MB): used = 211, reserved = 207, peak = 236;
+
+SYN-1079 : finish stage Uniform Instance. Total instances: 7062, Total nets: 28868.
+
+SYN-1001 : Stage 1.5 | Optimize Design
+SYN-1066 : Inferred FSM for state register 't2_sd_read_photo/ddr_flow_cnt_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                    00              001
+                    01              010
+                    10              100
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 't2_sd_read_photo/ddr_flow_cnt_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 't2_sd_read_photo/rd_flow_cnt_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                    00              001
+                    01              010
+                    10              100
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 't2_sd_read_photo/rd_flow_cnt_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 't3_sdram/u2_ram/u2_wrrd/state_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                  0000              001
+                  0001              010
+                  0010              100
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 't3_sdram/u2_ram/u2_wrrd/state_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u2_udp_loopback/STATE_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                    00             0001
+                    01             0010
+                    10             0100
+                    11             1000
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u2_udp_loopback/STATE_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u3_udp_ip_protocol_stack/arp_layer/arp_receive_module/STATE_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                    00               01
+                    01               10
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u3_udp_ip_protocol_stack/arp_layer/arp_receive_module/STATE_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u3_udp_ip_protocol_stack/arp_layer/arp_receive_module/arp_rx_cnt_reg' in module 'UDP_Example_Top'
+------------------------------------------------------------
+     Previous Encoding                     New Encoding
+------------------------------------------------------------
+                 00000     0000000000000000000000000001
+                 00001     0000000000000000000000000010
+                 00010     0000000000000000000000000100
+                 00011     0000000000000000000000001000
+                 00100     0000000000000000000000010000
+                 00101     0000000000000000000000100000
+                 00110     0000000000000000000001000000
+                 00111     0000000000000000000010000000
+                 01000     0000000000000000000100000000
+                 01001     0000000000000000001000000000
+                 01010     0000000000000000010000000000
+                 01011     0000000000000000100000000000
+                 01100     0000000000000001000000000000
+                 01101     0000000000000010000000000000
+                 01110     0000000000000100000000000000
+                 01111     0000000000001000000000000000
+                 10000     0000000000010000000000000000
+                 10001     0000000000100000000000000000
+                 10010     0000000001000000000000000000
+                 10011     0000000010000000000000000000
+                 10100     0000000100000000000000000000
+                 10101     0000001000000000000000000000
+                 10110     0000010000000000000000000000
+                 10111     0000100000000000000000000000
+                 11000     0001000000000000000000000000
+                 11001     0010000000000000000000000000
+                 11010     0100000000000000000000000000
+                 11011     1000000000000000000000000000
+------------------------------------------------------------
+SYN-1067 : encoded FSM with state register 'u3_udp_ip_protocol_stack/arp_layer/arp_receive_module/arp_rx_cnt_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u3_udp_ip_protocol_stack/ip_layer/ip_receive_module/STATE_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                    00             0001
+                    01             0010
+                    10             0100
+                    11             1000
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u3_udp_ip_protocol_stack/ip_layer/ip_receive_module/STATE_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u3_udp_ip_protocol_stack/ip_layer/ip_receive_module/cnt_reg' in module 'UDP_Example_Top'
+---------------------------------------------------
+     Previous Encoding            New Encoding
+---------------------------------------------------
+                 00000     0000000000000000001
+                 00001     0000000000000000010
+                 00010     0000000000000000100
+                 00011     0000000000000001000
+                 00100     0000000000000010000
+                 00101     0000000000000100000
+                 00110     0000000000001000000
+                 00111     0000000000010000000
+                 01000     0000000000100000000
+                 01001     0000000001000000000
+                 01010     0000000010000000000
+                 01011     0000000100000000000
+                 01100     0000001000000000000
+                 01101     0000010000000000000
+                 01110     0000100000000000000
+                 01111     0001000000000000000
+                 10000     0010000000000000000
+                 10001     0100000000000000000
+                 10010     1000000000000000000
+---------------------------------------------------
+SYN-1067 : encoded FSM with state register 'u3_udp_ip_protocol_stack/ip_layer/ip_receive_module/cnt_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u3_udp_ip_protocol_stack/ip_layer/ip_receive_module/icmp_packet_process_module/checksum_state_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                    00             0001
+                    01             0010
+                    10             0100
+                    11             1000
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u3_udp_ip_protocol_stack/ip_layer/ip_receive_module/icmp_packet_process_module/checksum_state_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u3_udp_ip_protocol_stack/ip_layer/ip_receive_module/icmp_packet_process_module/cnt_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                  0000        000000001
+                  0001        000000010
+                  0010        000000100
+                  0011        000001000
+                  0100        000010000
+                  0101        000100000
+                  0110        001000000
+                  0111        010000000
+                  1000        100000000
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u3_udp_ip_protocol_stack/ip_layer/ip_receive_module/icmp_packet_process_module/cnt_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u3_udp_ip_protocol_stack/ip_layer/ip_receive_module/ip_header_checksum_check_module/state_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                    00             0001
+                    01             0010
+                    10             0100
+                    11             1000
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u3_udp_ip_protocol_stack/ip_layer/ip_receive_module/ip_header_checksum_check_module/state_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u3_udp_ip_protocol_stack/ip_layer/ip_send_module/STATE_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                   000            00001
+                   001            00010
+                   010            00100
+                   100            01000
+                   011            10000
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u3_udp_ip_protocol_stack/ip_layer/ip_send_module/STATE_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u3_udp_ip_protocol_stack/ip_layer/ip_send_module/cnt_reg' in module 'UDP_Example_Top'
+----------------------------------------------------
+     Previous Encoding             New Encoding
+----------------------------------------------------
+                 00000     00000000000000000001
+                 00001     00000000000000000010
+                 00010     00000000000000000100
+                 00011     00000000000000001000
+                 00100     00000000000000010000
+                 00101     00000000000000100000
+                 00110     00000000000001000000
+                 00111     00000000000010000000
+                 01000     00000000000100000000
+                 01001     00000000001000000000
+                 01010     00000000010000000000
+                 01011     00000000100000000000
+                 01100     00000001000000000000
+                 01101     00000010000000000000
+                 01110     00000100000000000000
+                 01111     00001000000000000000
+                 10000     00010000000000000000
+                 10001     00100000000000000000
+                 10010     01000000000000000000
+                 10011     10000000000000000000
+----------------------------------------------------
+SYN-1067 : encoded FSM with state register 'u3_udp_ip_protocol_stack/ip_layer/ip_send_module/cnt_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u3_udp_ip_protocol_stack/ip_layer/ip_send_module/icmp_packet_send_module/STATE_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                    00              001
+                    01              010
+                    10              100
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u3_udp_ip_protocol_stack/ip_layer/ip_send_module/icmp_packet_send_module/STATE_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u3_udp_ip_protocol_stack/ip_layer/ip_send_module/icmp_packet_send_module/cnt1_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                  0000        000000001
+                  0001        000000010
+                  0010        000000100
+                  0011        000001000
+                  0100        000010000
+                  0101        000100000
+                  0110        001000000
+                  0111        010000000
+                  1000        100000000
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u3_udp_ip_protocol_stack/ip_layer/ip_send_module/icmp_packet_send_module/cnt1_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u3_udp_ip_protocol_stack/send_buffer/STATE_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                   000          0000001
+                   011          0000010
+                   100          0000100
+                   010          0001000
+                   001          0010000
+                   101          0100000
+                   110          1000000
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u3_udp_ip_protocol_stack/send_buffer/STATE_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u3_udp_ip_protocol_stack/temac_data_process/RX_STATE_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                    00              001
+                    01              010
+                    10              100
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u3_udp_ip_protocol_stack/temac_data_process/RX_STATE_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u3_udp_ip_protocol_stack/temac_data_process/TX_STATE_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                    00              001
+                    01              010
+                    10              100
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u3_udp_ip_protocol_stack/temac_data_process/TX_STATE_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u3_udp_ip_protocol_stack/temac_data_process/temac_rx_cnt_reg' in module 'UDP_Example_Top'
+----------------------------------------------
+     Previous Encoding       New Encoding
+----------------------------------------------
+                  0000     00000000000001
+                  0001     00000000000010
+                  0010     00000000000100
+                  0011     00000000001000
+                  0100     00000000010000
+                  0101     00000000100000
+                  0110     00000001000000
+                  0111     00000010000000
+                  1000     00000100000000
+                  1001     00001000000000
+                  1010     00010000000000
+                  1011     00100000000000
+                  1100     01000000000000
+                  1101     10000000000000
+----------------------------------------------
+SYN-1067 : encoded FSM with state register 'u3_udp_ip_protocol_stack/temac_data_process/temac_rx_cnt_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u3_udp_ip_protocol_stack/temac_data_process/temac_tx_cnt_reg' in module 'UDP_Example_Top'
+-----------------------------------------------
+     Previous Encoding        New Encoding
+-----------------------------------------------
+                  0000     000000000000001
+                  0001     000000000000010
+                  0010     000000000000100
+                  0011     000000000001000
+                  0100     000000000010000
+                  0101     000000000100000
+                  0110     000000001000000
+                  0111     000000010000000
+                  1000     000000100000000
+                  1001     000001000000000
+                  1010     000010000000000
+                  1011     000100000000000
+                  1100     001000000000000
+                  1101     010000000000000
+                  1110     100000000000000
+-----------------------------------------------
+SYN-1067 : encoded FSM with state register 'u3_udp_ip_protocol_stack/temac_data_process/temac_tx_cnt_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u3_udp_ip_protocol_stack/udp_layer/udp_receive_module/cnt_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                  0000      00000000001
+                  0001      00000000010
+                  0010      00000000100
+                  0011      00000001000
+                  0100      00000010000
+                  0101      00000100000
+                  0110      00001000000
+                  0111      00010000000
+                  1000      00100000000
+                  1001      01000000000
+                  1010      10000000000
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u3_udp_ip_protocol_stack/udp_layer/udp_receive_module/cnt_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u3_udp_ip_protocol_stack/udp_layer/udp_send_module/STATE_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                    00             0001
+                    01             0010
+                    10             0100
+                    11             1000
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u3_udp_ip_protocol_stack/udp_layer/udp_send_module/STATE_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u3_udp_ip_protocol_stack/udp_layer/udp_send_module/cnt_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                  0000         00000001
+                  0001         00000010
+                  0010         00000100
+                  0011         00001000
+                  0100         00010000
+                  0101         00100000
+                  0110         01000000
+                  0111         10000000
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u3_udp_ip_protocol_stack/udp_layer/udp_send_module/cnt_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u4_trimac_block/trimac_core/mac_core_aead6cd6dadd_Inst/TEMAC_CORE_INST/al102_vfhtA8Nz/al102_6KjBLuws/al102_FvxPC15R$al102_NkBI8S2N/al102_sGgJ2iOw_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                    00              001
+                    01              010
+                    10              100
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u4_trimac_block/trimac_core/mac_core_aead6cd6dadd_Inst/TEMAC_CORE_INST/al102_vfhtA8Nz/al102_6KjBLuws/al102_FvxPC15R$al102_NkBI8S2N/al102_sGgJ2iOw_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u4_trimac_block/trimac_core/mac_core_aead6cd6dadd_Inst/TEMAC_CORE_INST/al102_vfhtA8Nz/al102_6KjBLuws/al102_FvxPC15R$al102_ORYeWAza/al102_sGgJ2iOw_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                   000                1
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u4_trimac_block/trimac_core/mac_core_aead6cd6dadd_Inst/TEMAC_CORE_INST/al102_vfhtA8Nz/al102_6KjBLuws/al102_FvxPC15R$al102_ORYeWAza/al102_sGgJ2iOw_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u6_tx_fifo/rd_state_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                  0000          0000001
+                  0001          0000010
+                  0010          0000100
+                  0011          0001000
+                  0100          0010000
+                  0101          0100000
+                  0110          1000000
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u6_tx_fifo/rd_state_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u6_tx_fifo/wr_state_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                    00             0001
+                    01             0010
+                    11             0100
+                    10             1000
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u6_tx_fifo/wr_state_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u7_rx_fifo/rd_state_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                   000         00000001
+                   001         00000010
+                   010         00000100
+                   011         00001000
+                   100         00010000
+                   110         00100000
+                   111         01000000
+                   101         10000000
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u7_rx_fifo/rd_state_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1066 : Inferred FSM for state register 'u7_rx_fifo/wr_state_reg' in module 'UDP_Example_Top'
+--------------------------------------------
+     Previous Encoding     New Encoding
+--------------------------------------------
+                   000           000001
+                   001           000010
+                   101           000100
+                   010           001000
+                   100           010000
+                   011           100000
+--------------------------------------------
+SYN-1067 : encoded FSM with state register 'u7_rx_fifo/wr_state_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
+SYN-1057 : Inferred 29 FSM(s)
+SYN-1001 : Optimize 2 less-than instances
+SYN-1032 : 26377/639 useful/useless nets, 6300/45 useful/useless insts
+SYN-1001 : Bypass 1 mux instances
+SYN-1021 : Optimized 10 onehot mux instances.
+SYN-1068 : Optimized 6 binary mux instances.
+SYN-1019 : Optimized 1 mux instances.
+SYN-1021 : Optimized 2 onehot mux instances.
+SYN-1021 : Optimized 1 onehot mux instances.
+SYN-1021 : Optimized 1 onehot mux instances.
+SYN-1016 : Merged 464 instances.
+SYN-1025 : Merged 1 RAM ports.
+SYN-1026 : Infer Logic BRAM(t3_sdram/u1_app_wrrd/u_wr_fifo_sdr_data/ram_inst/ramread0_syn_4)
+	 port mode: single dual port
+	 port a size: 4096 x 24	 write mode: NORMAL
+	 port b size: 4096 x 24	 write mode: READBEFOREWRITE
+SYN-1023 : Infer 0 Logic DRAMs, 1 Logic BRAMs.
+USR-1002 : Derived clock:  create_generated_clock -name {u0_clk_wize/pll_inst.clkc[0]} -source [get_ports {clk_50}] -master_clock {clk_in} -multiply_by 2.5000 -duty_cycle 50.0000 [get_pins {u0_clk_wize/pll_inst.clkc[0]}]
+USR-1002 : Derived clock:  create_generated_clock -name {u0_clk_wize/pll_inst.clkc[1]} -source [get_ports {clk_50}] -master_clock {clk_in} -divide_by 2.0000 -duty_cycle 50.0000 [get_pins {u0_clk_wize/pll_inst.clkc[1]}]
+USR-1002 : Derived clock:  create_generated_clock -name {u_clk_gen/u_pll_0/pll_inst.clkc[0]} -source [get_ports {clk_50}] -master_clock {clk_in} -multiply_by 2.5000 -duty_cycle 50.0000 [get_pins {u_clk_gen/u_pll_0/pll_inst.clkc[0]}]
+USR-1002 : Derived clock:  create_generated_clock -name {u_clk_gen/u_pll_0/pll_inst.clkc[1]} -source [get_ports {clk_50}] -master_clock {clk_in} -multiply_by 2.5000 -duty_cycle 50.0000 [get_pins {u_clk_gen/u_pll_0/pll_inst.clkc[1]}]
+USR-1002 : Derived clock:  create_generated_clock -name {u_clk_gen/u_pll_0/pll_inst.clkc[4]} -source [get_ports {clk_50}] -master_clock {clk_in} -multiply_by 2.5000 -phase 90 -duty_cycle 50.0000 [get_pins {u_clk_gen/u_pll_0/pll_inst.clkc[4]}]
+USR-1002 : Derived clock:  create_generated_clock -name {u_pll_50/pll_inst.clkc[0]} -source [get_ports {clk_50}] -master_clock {clk_in} -multiply_by 1.0000 -duty_cycle 50.0000 [get_pins {u_pll_50/pll_inst.clkc[0]}]
+USR-1002 : Derived clock:  create_generated_clock -name {u_pll_50/pll_inst.clkc[1]} -source [get_ports {clk_50}] -master_clock {clk_in} -multiply_by 1.0000 -phase 180 -duty_cycle 50.0000 [get_pins {u_pll_50/pll_inst.clkc[1]}]
+USR-1002 : Derived clock:  create_generated_clock -name {u_pll_50/pll_inst.clkc[2]} -source [get_ports {clk_50}] -master_clock {clk_in} -multiply_by 5.0000 -duty_cycle 50.0000 [get_pins {u_pll_50/pll_inst.clkc[2]}]
+USR-1002 : Derived clock:  create_generated_clock -name {t3_sdram/u0_clk/pll_inst.clkc[0]} -source [get_pins {u_pll_50/pll_inst.clkc[0]}] -master_clock {u_pll_50/pll_inst.clkc[0]} -divide_by 4.0000 -duty_cycle 50.0000 [get_pins {t3_sdram/u0_clk/pll_inst.clkc[0]}]
+USR-1002 : Derived clock:  create_generated_clock -name {t3_sdram/u0_clk/pll_inst.clkc[1]} -source [get_pins {u_pll_50/pll_inst.clkc[0]}] -master_clock {u_pll_50/pll_inst.clkc[0]} -multiply_by 2.5000 -duty_cycle 50.0000 [get_pins {t3_sdram/u0_clk/pll_inst.clkc[1]}]
+USR-1002 : Derived clock:  create_generated_clock -name {t3_sdram/u0_clk/pll_inst.clkc[2]} -source [get_pins {u_pll_50/pll_inst.clkc[0]}] -master_clock {u_pll_50/pll_inst.clkc[0]} -multiply_by 2.5000 -phase 180 -duty_cycle 50.0000 [get_pins {t3_sdram/u0_clk/pll_inst.clkc[2]}]
+20.000000
+8.000000
+USR-8130 CRITICAL-WARNING: No clock match the pattern: u_clk_gen/u_pll_0/pll_inst.clkc\[3\].
+USR-8124 CRITICAL-WARNING: Rename_clock: please specify object list.
+USR-8159 CRITICAL-WARNING: Command rename_clock -name {pll_inst_25M} [get_clocks {u_clk_gen/u_pll_0/pll_inst.clkc[3]}] in D:/Anlogic/Project/test2/constraints/UDP.sdc(8) fails.
+SYN-1016 : Merged 638 instances.
+SYN-1001 : End Stage 1.5 | Optimize Design; Time: 3.205665s wall, 3.125000s user + 0.046875s system = 3.171875s CPU (98.9%); Memory(MB): used = 374, reserved = 357, peak = 374;
+
+SYN-1079 : finish stage Optimize Design. Total instances: 14292, Total nets: 15754.
+
+SYN-1001 : Stage 1.6 | Optimize Iteratively
+SYN-1018 : Transformed 4 mux instances.
+SYN-1019 : Optimized 12 mux instances.
+SYN-1021 : Optimized 842 onehot mux instances.
+SYN-1014 : Optimize round 1
+SYN-1044 : Optimized 7 inv instances.
+SYN-1017 : Remove 37 const input seq instances
+SYN-1019 : Optimized 35 mux instances.
+SYN-1020 : Optimized 239 distributor mux.
+SYN-1001 : Optimize 17 less-than instances
+SYN-1019 : Optimized 249 mux instances.
+SYN-2595 : bram inst: t3_sdram/u1_app_wrrd/u_wr_fifo_sdr_data/ram_inst/ramread0_syn_4 is set to PDPW/SP from DP for resource saving
+SYN-2595 : bram inst: u6_tx_fifo/ramgen_l/inst is set to PDPW/SP from DP for resource saving
+SYN-2595 : bram inst: u6_tx_fifo/ramgen_u/inst is set to PDPW/SP from DP for resource saving
+SYN-2595 : bram inst: u7_rx_fifo/ramgen_l/inst is set to PDPW/SP from DP for resource saving
+SYN-2595 : bram inst: u7_rx_fifo/ramgen_u/inst is set to PDPW/SP from DP for resource saving
+SYN-1016 : Merged 11099 instances.
+SYN-1015 : Optimize round 1, 20055 better
+SYN-1014 : Optimize round 2
+SYN-1044 : Optimized 12 inv instances.
+SYN-1017 : Remove 12 const input seq instances
+SYN-1019 : Optimized 282 mux instances.
+SYN-1020 : Optimized 10 distributor mux.
+SYN-1001 : Optimize 1 less-than instances
+SYN-1019 : Optimized 512 mux instances.
+SYN-1016 : Merged 61 instances.
+SYN-1015 : Optimize round 2, 1079 better
+SYN-3010 : Optimized 196 DFF(s)
+SYN-1014 : Optimize round 1
+SYN-1020 : Optimized 231 distributor mux.
+SYN-1019 : Optimized 1 mux instances.
+SYN-1016 : Merged 1105 instances.
+SYN-1015 : Optimize round 1, 1393 better
+SYN-1014 : Optimize round 2
+SYN-1019 : Optimized 1 mux instances.
+SYN-1020 : Optimized 37 distributor mux.
+SYN-1016 : Merged 81 instances.
+SYN-1015 : Optimize round 2, 119 better
+SYN-1014 : Optimize round 3
+SYN-1015 : Optimize round 3, 0 better
+SYN-1001 : End Stage 1.6 | Optimize Iteratively; Time: 7.138761s wall, 6.953125s user + 0.062500s system = 7.015625s CPU (98.3%); Memory(MB): used = 385, reserved = 377, peak = 469;
+
+SYN-1079 : finish stage Optimize Iteratively. Total instances: 18632, Total nets: 19828.
+
+SYN-1001 : Stage 1.7 | Check Design
+SYN-1001 : End Stage 1.7 | Check Design; Time: 0.003187s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (490.3%); Memory(MB): used = 386, reserved = 378, peak = 469;
+
+SYN-1079 : finish stage Check Design. Total instances: 18632, Total nets: 19828.
+
+SYN-1001 : End Stage 1 | Optimize RTL; Time: 11.383211s wall, 11.109375s user + 0.109375s system = 11.218750s CPU (98.6%); Memory(MB): used = 386, reserved = 378, peak = 469;
+
+SYN-1079 : finish stage Optimize RTL. Total instances: 18632, Total nets: 19828.
+
+RUN-1003 : finish command "optimize_rtl" in  11.393486s wall, 11.125000s user + 0.109375s system = 11.234375s CPU (98.6%)
+
+RUN-1004 : used memory is 386 MB, reserved memory is 378 MB, peak memory is 469 MB
+RUN-1002 : start command "report_area -file test2_rtl.area"
+RUN-1001 : standard
+***Report Model: UDP_Example_Top Device: EG4S20BG256***
+
+IO Statistics
+#IO                        42
+  #input                    9
+  #output                  33
+  #inout                    0
+
+Gate Statistics
+#Basic gates            14443
+  #and                   3897
+  #nand                     0
+  #or                    3536
+  #nor                      0
+  #xor                    529
+  #xnor                    21
+  #buf                      0
+  #not                    655
+  #bufif1                  32
+  #MX21                   773
+  #FADD                     0
+  #DFF                   5000
+  #LATCH                    0
+#MACRO_ADD                217
+#MACRO_EQ                 130
+#MACRO_MUX               2827
+#MACRO_OTHERS              28
+
+RUN-1002 : start command "export_db test2_rtl.db"
+RUN-1001 : Exported flow parameters
+RUN-1001 : Exported /
+RUN-1001 : Exported libs
+RUN-1001 : Exported entities
+RUN-1001 : Exported ports
+RUN-1001 : Exported pins
+RUN-1001 : Exported instances
+RUN-1001 : Exported nets
+RUN-1001 : Exported buses
+RUN-1001 : Exported models
+RUN-1001 : Exported packer
+RUN-1001 : Exported congestions
+RUN-1001 : Exported violations
+RUN-1001 : Exported ATMR Setting
+RUN-1001 : Exported timing constraints
+RUN-1001 : Exported IO constraints
+RUN-1001 : Exported Inst constraints
+RUN-1001 : Exported ChipWatcher
+RUN-1002 : start command "commit_param -step gate"
+RUN-1001 : Print Global Property
+RUN-1001 : --------------------------------------------------------
+RUN-1001 :   Parameters   |  Settings  |  Default Values  |  Note  
+RUN-1001 : --------------------------------------------------------
+RUN-1001 :   enable_seed  |    off     |       off        |        
+RUN-1001 :     message    |  standard  |     standard     |        
+RUN-1001 :   qor_monitor  |     on     |        on        |        
+RUN-1001 :   syn_ip_flow  |    off     |       off        |        
+RUN-1001 :     thread     |    auto    |       auto       |        
+RUN-1001 : --------------------------------------------------------
+RUN-1001 : Print Gate Property
+RUN-1001 : -----------------------------------------------------------
+RUN-1001 :     Parameters    |  Settings  |  Default Values  |  Note  
+RUN-1001 : -----------------------------------------------------------
+RUN-1001 :     eram_init     |    off     |       off        |        
+RUN-1001 :      map_mode     |    auto    |       auto       |        
+RUN-1001 :    pack_effort    |   medium   |      medium      |        
+RUN-1001 :   pack_seq_in_io  |    auto    |       auto       |        
+RUN-1001 :       report      |  standard  |     standard     |        
+RUN-1001 : -----------------------------------------------------------
+RUN-1002 : start command "optimize_gate -packarea test2_gate.area"
+RUN-1001 : Open license file D:/Anlogic/TD_6.2.1_Engineer/license/Anlogic.lic
+SYN-1001 : Stage 2 | Optimize Gate
+SYN-1001 : Stage 2.1 | Map Reg
+SYN-1001 : End Stage 2.1 | Map Reg; Time: 0.273224s wall, 0.265625s user + 0.000000s system = 0.265625s CPU (97.2%); Memory(MB): used = 385, reserved = 377, peak = 469;
+
+SYN-1079 : finish stage Map Reg. Total instances: 18632, Total nets: 19828.
+
+SYN-1001 : Stage 2.2 | Map IO
+SYN-2002 : EG_PHY_SDRAM_2M_32 instance t3_sdram/sdram.
+SYN-2001 : Map 97 IOs to PADs of model 'UDP_Example_Top'
+SYN-1001 : End Stage 2.2 | Map IO; Time: 0.173751s wall, 0.171875s user + 0.000000s system = 0.171875s CPU (98.9%); Memory(MB): used = 386, reserved = 378, peak = 469;
+
+SYN-1001 : Stage 2.3 | Map Macro
+RUN-1002 : start command "update_pll_param -module UDP_Example_Top"
+SYN-6577 WARNING: The clock signal "clk_50m_180deg" is added with the synthetic instruction (keep/mark_debug/dont_touch/max_fanout), which may create additional logic on this net
+SYN-6577 WARNING: The clock signal "temac_clk" is added with the synthetic instruction (keep/mark_debug/dont_touch/max_fanout), which may create additional logic on this net
+SYN-6577 WARNING: The clock signal "udp_clk" is added with the synthetic instruction (keep/mark_debug/dont_touch/max_fanout), which may create additional logic on this net
+SYN-6577 WARNING: The clock signal "t3_sdram/u2_ram/SDRAM_CLK" is added with the synthetic instruction (keep/mark_debug/dont_touch/max_fanout), which may create additional logic on this net
+SYN-2501 : Processed 0 LOGIC_BUF instances.
+SYN-2501 : 5 BUFG to GCLK
+SYN-6562 WARNING: The init value of "t3_sdram/u1_app_wrrd/u_wr_fifo_sdr_data/ram_inst/ramread0_syn_4(../../al_ip/fifo_sdr_data_2.v(822))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/inst(../../src/udp_ip_protocol_stack_merge.enc.v(0))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u3_udp_ip_protocol_stack/ip_layer/icmp_echo_data_fifo/u_anlogic_soft_async_fifo/inst(../../src/udp_ip_protocol_stack_merge.enc.v(0))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u6_tx_fifo/ramgen_l/inst(../../src/RAMB16_S9_S9.v(45))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u6_tx_fifo/ramgen_u/inst(../../src/RAMB16_S9_S9.v(45))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u7_rx_fifo/ramgen_l/inst(../../src/RAMB16_S9_S9.v(45))" will be ignored since gate eram_init is set to off
+SYN-6562 WARNING: The init value of "u7_rx_fifo/ramgen_u/inst(../../src/RAMB16_S9_S9.v(45))" will be ignored since gate eram_init is set to off
+SYN-2571 : Optimize after map_dsp, round 1
+SYN-1016 : Merged 69 instances.
+SYN-2571 : Optimize after map_dsp, round 1, 69 better
+SYN-2571 : Optimize after map_dsp, round 2
+SYN-2571 : Optimize after map_dsp, round 2, 0 better
+SYN-1001 : Throwback 315 control mux instances
+SYN-1001 : Generate 14 bigger adders
+SYN-1001 : Optimize 27 adders
+SYN-1001 : Optimize 3 less-than instances
+SYN-2501 : Optimize round 1
+SYN-1016 : Merged 170 instances.
+SYN-2501 : Optimize round 1, 1139 better
+SYN-2501 : Optimize round 2
+SYN-2501 : Optimize round 2, 0 better
+SYN-2501 : Optimize round 1
+SYN-1017 : Remove 1 const input seq instances
+SYN-2501 : Optimize round 1, 1 better
+SYN-2501 : Optimize round 2
+SYN-2501 : Optimize round 2, 0 better
+20.000000
+8.000000
+SYN-2501 : Map 186 macro adder(s)
+SYN-1019 : Optimized 1502 mux instances.
+SYN-1016 : Merged 182 instances.
+SYN-5011 WARNING: Undriven pin: model "UDP_Example_Top" / inst "t3_sdram/u2_ram/u2_wrrd/Sdr_rd_dout_reg[0]" in ../../src/sdr/rtl/enc_file/sdr_wrrd.enc.v(0) / pin "clk"
+SYN-5011 WARNING: Undriven pin: model "UDP_Example_Top" / inst "t3_sdram/u2_ram/u2_wrrd/Sdr_rd_dout_reg[1]" in ../../src/sdr/rtl/enc_file/sdr_wrrd.enc.v(0) / pin "clk"
+SYN-5011 WARNING: Undriven pin: model "UDP_Example_Top" / inst "t3_sdram/u2_ram/u2_wrrd/Sdr_rd_dout_reg[2]" in ../../src/sdr/rtl/enc_file/sdr_wrrd.enc.v(0) / pin "clk"
+SYN-5011 WARNING: Undriven pin: model "UDP_Example_Top" / inst "t3_sdram/u2_ram/u2_wrrd/Sdr_rd_dout_reg[3]" in ../../src/sdr/rtl/enc_file/sdr_wrrd.enc.v(0) / pin "clk"
+SYN-5011 WARNING: Undriven pin: model "UDP_Example_Top" / inst "t3_sdram/u2_ram/u2_wrrd/Sdr_rd_dout_reg[4]" in ../../src/sdr/rtl/enc_file/sdr_wrrd.enc.v(0) / pin "clk"
+SYN-5011 WARNING: Undriven pin: model "UDP_Example_Top" / inst "t3_sdram/u2_ram/u2_wrrd/Sdr_rd_dout_reg[5]" in ../../src/sdr/rtl/enc_file/sdr_wrrd.enc.v(0) / pin "clk"
+SYN-5011 WARNING: Undriven pin: model "UDP_Example_Top" / inst "t3_sdram/u2_ram/u2_wrrd/Sdr_rd_dout_reg[6]" in ../../src/sdr/rtl/enc_file/sdr_wrrd.enc.v(0) / pin "clk"
+SYN-5011 WARNING: Undriven pin: model "UDP_Example_Top" / inst "t3_sdram/u2_ram/u2_wrrd/Sdr_rd_dout_reg[7]" in ../../src/sdr/rtl/enc_file/sdr_wrrd.enc.v(0) / pin "clk"
+SYN-5011 WARNING: Undriven pin: model "UDP_Example_Top" / inst "t3_sdram/u2_ram/u2_wrrd/Sdr_rd_dout_reg[8]" in ../../src/sdr/rtl/enc_file/sdr_wrrd.enc.v(0) / pin "clk"
+SYN-5011 WARNING: Undriven pin: model "UDP_Example_Top" / inst "t3_sdram/u2_ram/u2_wrrd/Sdr_rd_dout_reg[9]" in ../../src/sdr/rtl/enc_file/sdr_wrrd.enc.v(0) / pin "clk"
+SYN-5011 Similar messages will be suppressed.
+SYN-5025 WARNING: Using 0 for all undriven pins and nets
+SYN-1001 : End Stage 2.3 | Map Macro; Time: 3.214688s wall, 3.187500s user + 0.000000s system = 3.187500s CPU (99.2%); Memory(MB): used = 414, reserved = 397, peak = 469;
+
+SYN-1079 : finish stage Map Macro. Total instances: 22941, Total nets: 24219.
+
+SYN-1001 : Stage 2.4 | Map Gate
+SYN-3001 : Collect 4850 PI 3055 PO (64 timing unconstrained) for mapping
+SYN-2581 : Mapping with K=5, #lut = 4460 (3.26), #lev = 11 (2.34), #crit_level = 0
+SYN-2551 : Post LUT mapping optimization.
+SYN-2581 : Mapping with K=5, #lut = 4480 (3.23), #lev = 11 (2.51), #crit_level = 0
+SYN-3001 : Logic optimization opt = 1.51 sec, map = 0.28 sec, post map opt = 0.92 sec.
+SYN-1001 : End Stage 2.4 | Map Gate; Time: 5.233746s wall, 5.109375s user + 0.015625s system = 5.125000s CPU (97.9%); Memory(MB): used = 431, reserved = 420, peak = 469;
+
+SYN-1001 : Packing model "UDP_Example_Top" ...
+SYN-4010 : Pack lib has 57 rtl pack models with 26 top pack blocks
+SYN-1014 : Optimize round 1
+SYN-1015 : Optimize round 1, 0 better
+SYN-4002 : Packing 4937 DFF/LATCH to SEQ ...
+SYN-4009 : Pack 44 carry chain into lslice
+SYN-4007 : Packing 797 adder to BLE ...
+SYN-4008 : Packed 797 adder and 90 SEQ to BLE.
+SYN-4007 : Packing 0 gate4 to BLE ...
+SYN-4008 : Packed 0 gate4 and 0 SEQ to BLE.
+RUN-1002 : start command "report_qor -step gate -file gate.qor"
+RUN-1002 : start command "start_timer"
+-----------------------------------------------------------
+| QoR metrics               |         value               |
+-----------------------------------------------------------
+| Timing                    |                             |
+|     Setup WNS             |        -5291                |
+|     Setup TNS             |      -388997                |
+|     Num of violated S-EP  |          334                |
+|     Hold WNS              |          471                |
+|     Hold TNS              |            0                |
+|     Num of violated H-EP  |            0                |
+-----------------------------------------------------------
+| Utilization               |                             |
+|     #registers            |         4847                |
+|     #luts                 |         4480                |
+|     #lut1                 |           43                |
+|     #lut1(~A)             |           43                |
+|     #slices               |          651                |
+|     slices percentage     |        6.64%                |
+|     #RAMs                 |           46                |
+|     #DSPs                 |            0                |
+|     #f7mux                |        0.00%                |
+|     #MACROs               |          124                |
+|     #insts in MACRO       |          651                |
+-----------------------------------------------------------
+| kept_net                  |                             |
+|     #syn_keep             |          457                |
+|     #keep_hier            |           65                |
+|     #dont_touch           |            0                |
+|     #mark_debug           |            0                |
+|     #max_fanout_keep      |            0                |
+|     #async_reg            |            0                |
+-----------------------------------------------------------
+| Top 10% datanet fanout#   |        35.01                |
+| dff(single fanout)->dff   |          583                |
+| dff(single fanout)->dram  |            0                |
+-----------------------------------------------------------
+| Over-quota path num*      |                             |
+|     Total                 |            0                |
+-----------------------------------------------------------
+| Rent**                    |                             |
+-----------------------------------------------------------
+Note*: Over-quota path shows the over-path-level-threshold path number of each clock.
+       The clock will not be shown if no path is with path level over the threshold.
+       The threshold is defined as worst path_margin / 800ps.
+Note**: Rent shows the rent exponent value of the modules whose rent value exceeds the threshold.
+        Only modules under top are reported, and the threshold is defined as 0.7.
+
+Logic Level Distribution
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+  Clock                               |  Period            |  0     |  1     |  2     |  3     |  4    |  5    |  6    |  7    |  8  |  9  |  10  |  11
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+  clk_in                              |  20.000ns (50MHz)  |  4     |  0     |  0     |  0     |  0    |  0    |  0    |  0    |  0  |  0  |  0   |  0
+  phy1_rgmii_rx_clk                   |  8.000ns (125MHz)  |  518   |  137   |  109   |  52    |  20   |  9    |  0    |  0    |  0  |  0  |  0   |  0
+  pll_inst_125M_0                     |  8.000ns (125MHz)  |  323   |  99    |  67    |  144   |  37   |  2    |  4    |  0    |  0  |  0  |  0   |  0
+  pll_inst_125M_1                     |  8.000ns (125MHz)  |  1095  |  1166  |  797   |  3244  |  246  |  618  |  626  |  86   |  2  |  0  |  0   |  0
+  t3_sdram/u0_clk/pll_inst.clkc[0]    |  80.000ns (12MHz)  |  0     |  0     |  0     |  0     |  0    |  0    |  0    |  0    |  0  |  0  |  0   |  0
+  t3_sdram/u0_clk/pll_inst.clkc[1]    |  8.000ns (125MHz)  |  558   |  314   |  147   |  100   |  76   |  12   |  46   |  20   |  0  |  0  |  0   |  0
+  t3_sdram/u0_clk/pll_inst.clkc[2]    |  8.000ns (125MHz)  |  16    |  32    |  0     |  0     |  0    |  0    |  0    |  0    |  0  |  0  |  0   |  0
+  u0_clk_wize/pll_inst.clkc[0]        |  8.000ns (125MHz)  |  39    |  27    |  0     |  0     |  0    |  0    |  0    |  0    |  0  |  0  |  0   |  0
+  u0_clk_wize/pll_inst.clkc[1]        |  40.000ns (25MHz)  |  65    |  8     |  14    |  47    |  31   |  53   |  14   |  3    |  6  |  0  |  0   |  0
+  u_clk_gen/u_pll_0/pll_inst.clkc[4]  |  8.000ns (125MHz)  |  2     |  0     |  0     |  0     |  0    |  0    |  0    |  0    |  0  |  0  |  0   |  0
+  u_pll_50/pll_inst.clkc[0]           |  20.000ns (50MHz)  |  263   |  261   |  142   |  97    |  15   |  42   |  1    |  2    |  1  |  1  |  1   |  1
+  u_pll_50/pll_inst.clkc[1]           |  20.000ns (50MHz)  |  38    |  36    |  16    |  8     |  2    |  1    |  0    |  0    |  0  |  0  |  0   |  0
+  u_pll_50/pll_inst.clkc[2]           |  4.000ns (250MHz)  |  0     |  0     |  0     |  0     |  0    |  0    |  0    |  0    |  0  |  0  |  0   |  0
+  udp_clk_125m                        |  8.000ns (125MHz)  |  0     |  0     |  0     |  0     |  0    |  0    |  0    |  0    |  0  |  0  |  0   |  0
+  Total                               |  NA                |  2921  |  2080  |  1292  |  3692  |  427  |  737  |  691  |  111  |  9  |  1  |  1   |  1
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+Note: The table count the worst 100000 paths, each endpoint count only one time.(11963 paths analyzed)
+
+Hierarchical Rent Exponent Report
++--------------------------------------------------------------------------------------------+
+|Inst                       |Model                    |Rent     |Cell     |Pin     |Term     |
++--------------------------------------------------------------------------------------------+
+|top                        |UDP_Example_Top          |0.16     |11110    |43559   |18       |
+|  u3_udp_ip_protocol_stack |udp_ip_protocol_stack_10 |0.42     |5298     |21740   |145      |
+|  t3_sdram                 |sdram_top_3              |0.41     |1948     |5933    |68       |
++--------------------------------------------------------------------------------------------+
+Note: Cell represents total number of cells inside module; Pin represents total number of pins
+      which have net connection inside module; Term represents total number of PIs and POs of module.
+      Rent represents the relationship between number of terms and number of cells in module.
+      A module with higher rent corresponds to highly connected logic and strong connectivity with others.
+Report gate stage QoR done.
+
+SYN-1001 : The design has 68 dangling syn_keep insts.
+RUN-1003 : finish command "report_qor -step gate -file gate.qor" in  1.697164s wall, 1.687500s user + 0.015625s system = 1.703125s CPU (100.4%)
+
+RUN-1004 : used memory is 428 MB, reserved memory is 416 MB, peak memory is 469 MB
+RUN-1002 : start command "report_area -file test2_gate.area"
+RUN-1001 : standard
+***Report Model: UDP_Example_Top Device: EG4S20BG256***
+
+IO Statistics
+#IO                        42   out of    188   22.34%
+  #input                    9
+  #output                  33
+  #inout                    0
+
+LUT Statistics
+#Total_luts              4480
+  #lut4                  3904
+  #lut5                   576
+  #lut6                     0
+  #lut5_mx41                0
+  #lut4_alu1b               0
+
+Utilization Statistics
+#lut                     5782   out of  19600   29.50%
+#reg                     4937   out of  19600   25.19%
+#bram                      46   out of     64   71.88%
+  #bram9k                  46
+  #fifo9k                   0
+#bram32k                    0   out of     16    0.00%
+#dsp                        0   out of     29    0.00%
+#pad                       46   out of    188   24.47%
+  #ireg                     7
+  #oreg                    30
+  #treg                     0
+#pll                        4   out of      4  100.00%
+#gclk                       5   out of     16   31.25%
+
+SYN-1001 : End Stage 2 | Optimize Gate; Time: 11.227618s wall, 10.687500s user + 0.406250s system = 11.093750s CPU (98.8%); Memory(MB): used = 429, reserved = 416, peak = 469;
+
+RUN-1003 : finish command "optimize_gate -packarea test2_gate.area" in  11.235656s wall, 10.687500s user + 0.406250s system = 11.093750s CPU (98.7%)
+
+RUN-1004 : used memory is 429 MB, reserved memory is 416 MB, peak memory is 469 MB
+RUN-1002 : start command "legalize_phy_inst"
+SYN-1001 : Stage 3 | Legalize Phy Inst
+SYN-1011 : Flatten model UDP_Example_Top
+SYN-1001 : End Stage 3 | Legalize Phy Inst; Time: 0.023650s wall, 0.031250s user + 0.000000s system = 0.031250s CPU (132.1%); Memory(MB): used = 429, reserved = 416, peak = 469;
+
+RUN-1002 : start command "update_timing"
+RUN-1002 : start command "start_timer"
+RUN-1002 : start command "report_timing_status -file test2_gate.ts"
+RUN-1002 : start command "report_timing_summary -file test2_gate.timing"
+RUN-1002 : start command "flow_status -file flow.status"
+Location         : D:\Anlogic\Project\test2\test2_Runs\syn_1
+Running with     : Tang Dynasty v6.2.168116
+                   Copyright (c) 2012-2025 Anlogic Inc.
+Top Model        : UDP_Example_Top
+Device           : EG4S20BG256
+Speed            : NA
+
+Timing Mode      : basic
+Setup            : WNS -5291ps  TNS  -387873ps  NUM_FEPS   334
+Hold             : WNS   471ps  TNS        0ps  NUM_FEPS     0
+
+Flow Statistics  :
+RUN-1001 : Flow Statistics:
+RUN-1001 : --------------------------------------------------------------------------------------------------
+RUN-1001 :      command     |  #calls  |  wall time  |  cpu time(s)  |  used memory(mb)  |  peak memory(mb)  
+RUN-1001 : --------------------------------------------------------------------------------------------------
+RUN-1001 :   optimize_gate  |    1     |  11s(50%)   |    10(47%)    |        429        |        469        
+RUN-1001 :   optimize_rtl   |    1     |  11s(50%)   |    11(52%)    |        386        |        469        
+RUN-1001 :   import_device  |    1     |   0s(0%)    |     0(0%)     |        85         |        85         
+RUN-1001 :     read_adc     |    1     |   0s(0%)    |     0(0%)     |        217        |        217        
+RUN-1001 :     read_sdc     |    3     |   0s(0%)    |     0(0%)     |        217        |        217        
+RUN-1001 : --------------------------------------------------------------------------------------------------
+RUN-1001 :       total      |    7     |     22s     |      21       |        429        |        469        
+RUN-1001 : --------------------------------------------------------------------------------------------------
+RUN-1002 : start command "export_db test2_gate.db"
+RUN-1001 : Exported flow parameters
+RUN-1001 : Exported /
+RUN-1001 : Exported libs
+RUN-1001 : Exported entities
+RUN-1001 : Exported ports
+RUN-1001 : Exported pins
+RUN-1001 : Exported instances
+RUN-1001 : Exported nets
+RUN-1001 : Exported buses
+RUN-1001 : Exported models
+RUN-1001 : Exported packer
+RUN-1001 : Exported congestions
+RUN-1001 : Exported violations
+RUN-1001 : Exported ATMR Setting
+RUN-1001 : Exported timing constraints
+RUN-1001 : Exported IO constraints
+RUN-1001 : Exported Inst constraints
+RUN-1001 : Exported ChipWatcher
+RUN-1002 : start command "export_flow_status -s read_design -e opt_gate"
+RUN-1002 : start command "flow_status"
+
+Location         : D:\Anlogic\Project\test2\test2_Runs\syn_1
+Running with     : Tang Dynasty v6.2.168116
+                   Copyright (c) 2012-2025 Anlogic Inc.
+Top Model        : UDP_Example_Top
+Device           : EG4S20BG256
+Speed            : NA
+
+Timing Mode      : basic
+Setup            : WNS -5291ps  TNS  -387873ps  NUM_FEPS   334
+Hold             : WNS   471ps  TNS        0ps  NUM_FEPS     0
+
+RUN-1001 : Flow Statistics:
+RUN-1001 : --------------------------------------------------------------------------------------------------
+RUN-1001 :      command     |  #calls  |  wall time  |  cpu time(s)  |  used memory(mb)  |  peak memory(mb)  
+RUN-1001 : --------------------------------------------------------------------------------------------------
+RUN-1001 :   optimize_gate  |    1     |  11s(50%)   |    10(47%)    |        429        |        469        
+RUN-1001 :   optimize_rtl   |    1     |  11s(50%)   |    11(52%)    |        386        |        469        
+RUN-1001 :   import_device  |    1     |   0s(0%)    |     0(0%)     |        85         |        85         
+RUN-1001 :     read_adc     |    1     |   0s(0%)    |     0(0%)     |        217        |        217        
+RUN-1001 :     read_sdc     |    3     |   0s(0%)    |     0(0%)     |        217        |        217        
+RUN-1001 : --------------------------------------------------------------------------------------------------
+RUN-1001 :       total      |    7     |     22s     |      21       |        429        |        469        
+RUN-1001 : --------------------------------------------------------------------------------------------------

@@ -8,19 +8,19 @@ IO Statistics
   #inout                    0
 
 Gate Statistics
-#Basic gates            14443
-  #and                   3897
+#Basic gates            14452
+  #and                   3898
   #nand                     0
-  #or                    3536
+  #or                    3537
   #nor                      0
-  #xor                    529
+  #xor                    530
   #xnor                    21
   #buf                      0
   #not                    655
   #bufif1                  32
   #MX21                   773
   #FADD                     0
-  #DFF                   5000
+  #DFF                   5006
   #LATCH                    0
 #MACRO_ADD                217
 #MACRO_EQ                 130
@@ -31,11 +31,11 @@ Report Hierarchy Area:
 +-----------------------------------------------------------------------------------------------------------------------------------------+
 |Instance                                                      |Module                                            |gates  |seq    |macros |
 +-----------------------------------------------------------------------------------------------------------------------------------------+
-|top                                                           |UDP_Example_Top                                   |9443   |5000   |375    |
+|top                                                           |UDP_Example_Top                                   |9446   |5006   |375    |
 |  t1_sd_ctrl_top                                              |sd_ctrl_top                                       |155    |217    |35     |
 |    u_sd_init                                                 |sd_init                                           |117    |111    |23     |
 |    u_sd_read                                                 |sd_read                                           |31     |106    |12     |
-|  t2_sd_read_photo                                            |sd_read_photo                                     |129    |157    |12     |
+|  t2_sd_read_photo                                            |sd_read_photo                                     |128    |157    |12     |
 |  t3_sdram                                                    |sdram_top                                         |202    |758    |40     |
 |    u0_clk                                                    |clk_pll                                           |0      |0      |1      |
 |    u1_app_wrrd                                               |app_wrrd                                          |101    |239    |33     |
@@ -61,7 +61,7 @@ Report Hierarchy Area:
 |      Inst_clk_serializer_10_1                                |Serial_N_1_lvds                                   |2      |7      |1      |
 |      Inst_green_serializer_10_1                              |Serial_N_1_lvds_dat                               |0      |14     |1      |
 |      Inst_red_serializer_10_1                                |Serial_N_1_lvds_dat                               |0      |14     |1      |
-|  u2_udp_loopback                                             |udp_loopback                                      |79     |163    |14     |
+|  u2_udp_loopback                                             |udp_loopback                                      |83     |169    |14     |
 |    udp_packet_fifo_sd2pc                                     |ram_fifo                                          |55     |102    |8      |
 |      u_anlogic_soft_async_fifo                               |generic_async_fifo                                |55     |102    |8      |
 |        u6                                                    |gray2bin                                          |12     |0      |0      |
@@ -79,14 +79,14 @@ Report Hierarchy Area:
 |      ip_send_module                                          |ip_send                                           |3140   |448    |19     |
 |        icmp_packet_send_module                               |icmp_packet_send                                  |310    |121    |4      |
 |        ip_shift_register                                     |shift_top                                         |0      |160    |0      |
-|    receive_buffer                                            |receive_buffer                                    |19     |18     |2      |
+|    receive_buffer                                            |receive_buffer                                    |18     |18     |2      |
 |    send_buffer                                               |send_buffer                                       |1856   |217    |6      |
 |    temac_data_process                                        |temac_data_process                                |428    |272    |2      |
 |      mac_shift_register                                      |shift_top                                         |0      |144    |0      |
 |      temac_shift_register                                    |shift_top                                         |0      |32     |0      |
-|    udp_layer                                                 |udp_layer                                         |598    |175    |6      |
+|    udp_layer                                                 |udp_layer                                         |599    |175    |6      |
 |      udp_receive_module                                      |udp_receive                                       |540    |67     |4      |
-|      udp_send_module                                         |udp_send                                          |58     |108    |2      |
+|      udp_send_module                                         |udp_send                                          |59     |108    |2      |
 |        udp_shfit_register                                    |shift_top                                         |10     |64     |0      |
 |  u4_trimac_block                                             |temac_block                                       |939    |455    |49     |
 |    trimac_core                                               |TEMAC_CORE                                        |937    |448    |37     |

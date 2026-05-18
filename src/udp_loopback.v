@@ -47,6 +47,15 @@ wire [11:0] udp_packet_fifo_data_cnt;
 reg  [15:0] fifo_read_data_cnt;
 reg  [15:0] udp_data_length_reg_ff1;
 reg  [15:0] udp_data_length_reg_ff2;
+// Cross-clock transfer: write-side captured length and toggle
+reg  [15:0] app_rx_len_w;
+reg         app_rx_data_valid_d;
+reg         len_toggle_w;
+// read-side synchronizers for toggle
+reg         len_toggle_sync1;
+reg         len_toggle_sync2;
+reg         len_toggle_sync2_d;
+reg  [15:0] len_sampled;
 wire [23:0]  app_tx_data_reg;
 
 
@@ -121,16 +130,47 @@ udp_packet_fifo_sd2pc
 
 
 
-always@(posedge app_tx_clk or posedge reset)
-begin
-	if(reset) begin
+// write-side: capture length and toggle on first valid (app_rx_clk domain)
+always @(posedge app_rx_clk or posedge reset) begin
+	if (reset) begin
+		app_rx_data_valid_d <= 1'b0;
+		app_rx_len_w <= 16'd0;
+		len_toggle_w <= 1'b0;
+	end else begin
+		app_rx_data_valid_d <= app_rx_data_valid;
+		// detect rising edge of app_rx_data_valid as packet start
+		if (app_rx_data_valid && ~app_rx_data_valid_d) begin
+			app_rx_len_w <= app_rx_data_length;
+			len_toggle_w <= ~len_toggle_w; // notify reader a new length is available
+		end
+	end
+end
+
+// read-side: synchronize toggle and sample the length into read-domain registers
+always @(posedge app_tx_clk or posedge reset) begin
+	if (reset) begin
+		len_toggle_sync1 <= 1'b0;
+		len_toggle_sync2 <= 1'b0;
+		len_toggle_sync2_d <= 1'b0;
+		len_sampled <= 16'd0;
 		udp_data_length_reg_ff1 <= 16'd0;
 		udp_data_length_reg_ff2 <= 16'd0;
-	end	
-	else if(app_rx_data_valid)
-	begin 
-		udp_data_length_reg_ff1 <= app_rx_data_length;
-		udp_data_length_reg_ff2 <= udp_data_length_reg_ff1;
+	end else begin
+		// double-flop synchronize the toggle coming from write domain
+		len_toggle_sync1 <= len_toggle_w;
+		len_toggle_sync2 <= len_toggle_sync1;
+
+		// when synchronized toggle changes, sample the write-side length
+		if (len_toggle_sync2 != len_toggle_sync2_d) begin
+			len_sampled <= app_rx_len_w; // sample multi-bit length after toggle
+			udp_data_length_reg_ff1 <= app_rx_len_w;
+			udp_data_length_reg_ff2 <= udp_data_length_reg_ff1;
+		end else begin
+			// advance pipeline as usual
+			udp_data_length_reg_ff2 <= udp_data_length_reg_ff1;
+		end
+
+		len_toggle_sync2_d <= len_toggle_sync2;
 	end
 end
 

@@ -3,18 +3,18 @@
 -----------------------------------------------------------
 | Timing                    |                             |
 |     Setup WNS             |        -6699                |
-|     Setup TNS             |      -549216                |
-|     Num of violated S-EP  |          512                |
-|     Hold WNS              |           21                |
+|     Setup TNS             |      -566777                |
+|     Num of violated S-EP  |          516                |
+|     Hold WNS              |            4                |
 |     Hold TNS              |            0                |
 |     Num of violated H-EP  |            0                |
 -----------------------------------------------------------
 | Routing Resource          |                             |
-|     Wire length           |       877784                |
+|     Wire length           |       846264                |
 -----------------------------------------------------------
 | Utilization               |                             |
-|     #slices               |         3759                |
-|     slices percentage     |       38.36%                |
+|     #slices               |         3778                |
+|     slices percentage     |       38.55%                |
 |     #RAMs                 |           46                |
 |     #DSPs                 |            0                |
 |     #DRAMHARDCON          |            0                |

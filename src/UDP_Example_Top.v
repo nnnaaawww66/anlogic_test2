@@ -61,6 +61,7 @@ module UDP_Example_Top(
 );
 
 wire sd2pc_en;
+// Temporarily disable SD->PC path to test TPG UDP transmission
 assign sd2pc_en = 1;
 
 
@@ -784,8 +785,9 @@ assign image_data = Sdr_rd_dout[23:0] ;
 
 wire [23:0] app_rx_data_u;
 wire app_rx_data_valid_u;
-wire app_rx_data_length_u;
+wire [2:0] app_rx_data_length_u;
 wire app_rx_clk_u;
+// when sending SDR image data to UDP loopback, reorder bytes to match FIFO byte packing
 assign app_rx_data_u = (sd2pc_en) ? image_data : {16'b0,app_rx_data};
 assign app_rx_data_valid_u=(sd2pc_en) ? Sdr_rd_en : app_rx_data_valid;
 assign app_rx_data_length_u=(sd2pc_en) ? 16'd3 : app_rx_data_length;
@@ -796,7 +798,7 @@ udp_loopback#(
 )
  u2_udp_loopback
  (
-    .app_rx_clk                 (app_rx_clk_u                ),
+     .app_rx_clk                 (app_rx_clk_u           ),
     .app_tx_clk                 (udp_clk                ),
     .reset                      (reset                  ),
     

@@ -3,7 +3,7 @@
 -----------------------------------------------------------
 | Timing                    |                             |
 |     Setup WNS             |        -6643                |
-|     Setup TNS             |      -295415                |
+|     Setup TNS             |      -295431                |
 |     Num of violated S-EP  |           81                |
 |     FMAX                  |    68.292MHz                |
 |     SWNS path clock period |       8000ps                |
@@ -12,18 +12,18 @@
 |     Num of violated H-EP  |            1                |
 -----------------------------------------------------------
 | Routing Resource          |                             |
-|     Wire length           |       394354                |
+|     Wire length           |       372845                |
 -----------------------------------------------------------
 | Utilization               |                             |
-|     #slices               |         3759                |
-|     slices percentage     |       38.36%                |
+|     #slices               |         3778                |
+|     slices percentage     |       38.55%                |
 |     #RAMs                 |           46                |
 |     #DSPs                 |            0                |
 |     #DRAMHARDCON          |            0                |
 -----------------------------------------------------------
 | Congestion                |                             |
-|     Top 1% tile util      |           41                |
-|     Top 1% tile avg util  |       43.90%                |
+|     Top 1% tile util      |           40                |
+|     Top 1% tile avg util  |       43.59%                |
 |     Over 100% util #tile  |            0                |
 -----------------------------------------------------------
 Report place stage QoR done.

@@ -4,7 +4,7 @@
    Executable = D:/Anlogic/TD_6.2.1_Engineer/bin/run.exe
    Built at =   16:32:07 Jun 12 2025
    Run by =     nnnaaawww
-   Run Date =   Sun May 17 23:01:13 2026
+   Run Date =   Mon May 18 23:39:42 2026
 
    Run on =     DESKTOPNNNAAAWW
 ============================================================
@@ -21,5 +21,6 @@ PHY-7002 CRITICAL-WARNING: Instance t3_sdram/sdram location (164, 288) is not ho
 USR-8130 CRITICAL-WARNING: No clock match the pattern: u_clk_gen/u_pll_0/pll_inst.clkc\[3\].
 USR-8124 CRITICAL-WARNING: Rename_clock: please specify object list.
 USR-8159 CRITICAL-WARNING: Command rename_clock -name {pll_inst_25M} [get_clocks {u_clk_gen/u_pll_0/pll_inst.clkc[3]}] in D:/Anlogic/Project/test2/constraints/UDP.sdc(8) fails.
+
 
 PHY-5079 CRITICAL-WARNING: Marked 2 clock net(s) utilize the local routing resources. Please check log message and the sinks of clock nets.

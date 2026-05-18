@@ -18,7 +18,7 @@ module sd_read_photo(
 
 //parameter define                          
 
-parameter PHOTO_SECTION_ADDR0 = 32'd35392;//��һ��ͼƬ������ʼ��ַ
+parameter PHOTO_SECTION_ADDR0 = 32'd36768;//��һ��ͼƬ������ʼ��ַ
 
 //BMP�ļ��ײ�����=BMP�ļ�ͷ+��Ϣͷ
 parameter BMP_HEAD_NUM = 6'd54;           //BMP�ļ�ͷ+��Ϣͷ=14+40=54

@@ -4,7 +4,7 @@
    Executable = D:/Anlogic/TD_6.2.1_Engineer/bin/run.exe
    Built at =   16:32:07 Jun 12 2025
    Run by =     nnnaaawww
-   Run Date =   Mon May 18 23:39:15 2026
+   Run Date =   Sun Jun 28 14:28:23 2026
 
    Run on =     DESKTOPNNNAAAWW
 ============================================================
@@ -214,7 +214,7 @@ HDL-1007 : elaborate module sd_init in ../../src/sd/sd_init.v(2)
 HDL-1007 : elaborate module sd_read in ../../src/sd/sd_read.v(3)
 HDL-5314 WARNING: net 'wr_sd_cs' does not have a driver in ../../src/sd/sd_ctrl_top.v(32)
 HDL-5314 WARNING: net 'wr_sd_mosi' does not have a driver in ../../src/sd/sd_ctrl_top.v(33)
-HDL-1007 : elaborate module sd_read_photo in ../../src/sd/sd_read_photo.v(3)
+HDL-1007 : elaborate module sd_read_photo in ../../src/sd/sd_read_photo.v(1)
 HDL-5007 WARNING: actual bit length 32 differs from formal bit length 24 for port 'sdr_wr_data' in ../../src/UDP_Example_Top.v(245)
 HDL-1007 : elaborate module sdram_top in ../../src/sdr/rtl/sdram_top.v(12)
 HDL-1007 : elaborate module clk_pll in ../../al_ip/clk_pll.v(24)
@@ -487,14 +487,14 @@ RUN-1001 : Open license file D:/Anlogic/TD_6.2.1_Engineer/license/Anlogic.lic
 SYN-1001 : Stage 1 | Optimize RTL
 SYN-1001 : Stage 1.1 | Check Design Sanity
 SYN-5065 WARNING: Register "ifg_reg" in ../../src/udp_data_tpg.v(27) is described with both an asynchronous reset and an asynchronous set. It may have an uncertainty of the timing. Please conside rewriting code.
-SYN-1001 : End Stage 1.1 | Check Design Sanity; Time: 0.005641s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (277.0%); Memory(MB): used = 235, reserved = 342, peak = 235;
+SYN-1001 : End Stage 1.1 | Check Design Sanity; Time: 0.007653s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (204.2%); Memory(MB): used = 235, reserved = 342, peak = 235;
 
-SYN-1079 : finish stage Check Design Sanity. Total instances: 22209, Total nets: 58259.
+SYN-1079 : finish stage Check Design Sanity. Total instances: 22213, Total nets: 58273.
 
 SYN-1001 : Stage 1.2 | Initialize Design
-SYN-1001 : End Stage 1.2 | Initialize Design; Time: 0.855010s wall, 0.828125s user + 0.000000s system = 0.828125s CPU (96.9%); Memory(MB): used = 235, reserved = 342, peak = 235;
+SYN-1001 : End Stage 1.2 | Initialize Design; Time: 0.822925s wall, 0.828125s user + 0.000000s system = 0.828125s CPU (100.6%); Memory(MB): used = 235, reserved = 342, peak = 235;
 
-SYN-1079 : finish stage Initialize Design. Total instances: 6580, Total nets: 36266.
+SYN-1079 : finish stage Initialize Design. Total instances: 6580, Total nets: 36276.
 
 SYN-1001 : Stage 1.3 | Flatten Module
 SYN-1011 : Flatten model UDP_Example_Top
@@ -504,9 +504,9 @@ RUN-1001 :           instance           |  keep_hierarchy  |    down_module    |
 RUN-1001 : --------------------------------------------------------------------------------------------------
 RUN-1001 :  t3_sdram/u1_app_wrrd/u_...  |       true       |  fifo_sdr_data_2  | ../../src/sdr/rtl/app_w...  
 RUN-1001 : --------------------------------------------------------------------------------------------------
-SYN-1001 : End Stage 1.3 | Flatten Module; Time: 0.160538s wall, 0.171875s user + 0.000000s system = 0.171875s CPU (107.1%); Memory(MB): used = 236, reserved = 342, peak = 236;
+SYN-1001 : End Stage 1.3 | Flatten Module; Time: 0.142603s wall, 0.140625s user + 0.000000s system = 0.140625s CPU (98.6%); Memory(MB): used = 236, reserved = 342, peak = 236;
 
-SYN-1079 : finish stage Flatten Module. Total instances: 7243, Total nets: 29166.
+SYN-1079 : finish stage Flatten Module. Total instances: 7243, Total nets: 29176.
 
 SYN-1001 : Stage 1.4 | Uniform Instance
 SYN-5013 WARNING: Undriven net: model "UDP_Example_Top" / net "t1_sd_ctrl_top/wr_busy" in ../../src/sd/sd_ctrl_top.v(16)
@@ -532,9 +532,9 @@ SYN-5013 WARNING: Undriven net: model "UDP_Example_Top" / net "t3_sdram/u1_app_w
 		the net's pin: pin "i" in ../../src/sdr/rtl/app_wrrd.v(53)
 SYN-5013 Similar messages will be suppressed.
 SYN-5025 WARNING: Using 0 for all undriven pins and nets
-SYN-1001 : End Stage 1.4 | Uniform Instance; Time: 0.042000s wall, 0.031250s user + 0.000000s system = 0.031250s CPU (74.4%); Memory(MB): used = 212, reserved = 208, peak = 236;
+SYN-1001 : End Stage 1.4 | Uniform Instance; Time: 0.028390s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (55.0%); Memory(MB): used = 212, reserved = 208, peak = 236;
 
-SYN-1079 : finish stage Uniform Instance. Total instances: 7074, Total nets: 28912.
+SYN-1079 : finish stage Uniform Instance. Total instances: 7074, Total nets: 28922.
 
 SYN-1001 : Stage 1.5 | Optimize Design
 SYN-1066 : Inferred FSM for state register 't2_sd_read_photo/ddr_flow_cnt_reg' in module 'UDP_Example_Top'
@@ -927,7 +927,7 @@ SYN-1066 : Inferred FSM for state register 'u7_rx_fifo/wr_state_reg' in module '
 SYN-1067 : encoded FSM with state register 'u7_rx_fifo/wr_state_reg' using encoding 'one_hot' in model 'UDP_Example_Top'
 SYN-1057 : Inferred 29 FSM(s)
 SYN-1001 : Optimize 2 less-than instances
-SYN-1032 : 26403/657 useful/useless nets, 6311/45 useful/useless insts
+SYN-1032 : 26413/657 useful/useless nets, 6311/45 useful/useless insts
 SYN-1001 : Bypass 1 mux instances
 SYN-1021 : Optimized 10 onehot mux instances.
 SYN-1068 : Optimized 6 binary mux instances.
@@ -957,16 +957,16 @@ USR-1002 : Derived clock:  create_generated_clock -name {t3_sdram/u0_clk/pll_ins
 8.000000
 USR-8130 CRITICAL-WARNING: No clock match the pattern: u_clk_gen/u_pll_0/pll_inst.clkc\[3\].
 USR-8124 CRITICAL-WARNING: Rename_clock: please specify object list.
-USR-8159 CRITICAL-WARNING: Command rename_clock -name {pll_inst_25M} [get_clocks {u_clk_gen/u_pll_0/pll_inst.clkc[3]}] in D:/Anlogic/Project/test2/constraints/UDP.sdc(8) fails.
-SYN-1016 : Merged 653 instances.
-SYN-1001 : End Stage 1.5 | Optimize Design; Time: 3.370980s wall, 3.140625s user + 0.093750s system = 3.234375s CPU (95.9%); Memory(MB): used = 374, reserved = 358, peak = 374;
+USR-8159 CRITICAL-WARNING: Command rename_clock -name {pll_inst_25M} [get_clocks {u_clk_gen/u_pll_0/pll_inst.clkc[3]}] in D:/Anlogic/Project/anlogic_test2/constraints/UDP.sdc(8) fails.
+SYN-1016 : Merged 652 instances.
+SYN-1001 : End Stage 1.5 | Optimize Design; Time: 3.124657s wall, 3.031250s user + 0.031250s system = 3.062500s CPU (98.0%); Memory(MB): used = 375, reserved = 358, peak = 375;
 
-SYN-1079 : finish stage Optimize Design. Total instances: 14302, Total nets: 15764.
+SYN-1079 : finish stage Optimize Design. Total instances: 14305, Total nets: 15769.
 
 SYN-1001 : Stage 1.6 | Optimize Iteratively
 SYN-1018 : Transformed 4 mux instances.
 SYN-1019 : Optimized 12 mux instances.
-SYN-1021 : Optimized 842 onehot mux instances.
+SYN-1021 : Optimized 844 onehot mux instances.
 SYN-1014 : Optimize round 1
 SYN-1044 : Optimized 7 inv instances.
 SYN-1017 : Remove 38 const input seq instances
@@ -979,46 +979,46 @@ SYN-2595 : bram inst: u6_tx_fifo/ramgen_l/inst is set to PDPW/SP from DP for res
 SYN-2595 : bram inst: u6_tx_fifo/ramgen_u/inst is set to PDPW/SP from DP for resource saving
 SYN-2595 : bram inst: u7_rx_fifo/ramgen_l/inst is set to PDPW/SP from DP for resource saving
 SYN-2595 : bram inst: u7_rx_fifo/ramgen_u/inst is set to PDPW/SP from DP for resource saving
-SYN-1016 : Merged 11099 instances.
-SYN-1015 : Optimize round 1, 20056 better
+SYN-1016 : Merged 11105 instances.
+SYN-1015 : Optimize round 1, 20073 better
 SYN-1014 : Optimize round 2
 SYN-1044 : Optimized 12 inv instances.
 SYN-1017 : Remove 12 const input seq instances
 SYN-1019 : Optimized 282 mux instances.
 SYN-1020 : Optimized 10 distributor mux.
 SYN-1001 : Optimize 1 less-than instances
-SYN-1019 : Optimized 512 mux instances.
+SYN-1019 : Optimized 514 mux instances.
 SYN-1016 : Merged 61 instances.
-SYN-1015 : Optimize round 2, 1079 better
+SYN-1015 : Optimize round 2, 1081 better
 SYN-3010 : Optimized 196 DFF(s)
 SYN-1014 : Optimize round 1
-SYN-1020 : Optimized 231 distributor mux.
+SYN-1020 : Optimized 233 distributor mux.
 SYN-1019 : Optimized 1 mux instances.
-SYN-1016 : Merged 1105 instances.
-SYN-1015 : Optimize round 1, 1402 better
+SYN-1016 : Merged 1113 instances.
+SYN-1015 : Optimize round 1, 1403 better
 SYN-1014 : Optimize round 2
 SYN-1019 : Optimized 1 mux instances.
-SYN-1020 : Optimized 37 distributor mux.
-SYN-1016 : Merged 81 instances.
-SYN-1015 : Optimize round 2, 119 better
+SYN-1020 : Optimized 36 distributor mux.
+SYN-1016 : Merged 79 instances.
+SYN-1015 : Optimize round 2, 116 better
 SYN-1014 : Optimize round 3
 SYN-1015 : Optimize round 3, 0 better
-SYN-1001 : End Stage 1.6 | Optimize Iteratively; Time: 7.614361s wall, 7.343750s user + 0.109375s system = 7.453125s CPU (97.9%); Memory(MB): used = 395, reserved = 387, peak = 469;
+SYN-1001 : End Stage 1.6 | Optimize Iteratively; Time: 7.369118s wall, 7.281250s user + 0.062500s system = 7.343750s CPU (99.7%); Memory(MB): used = 394, reserved = 386, peak = 469;
 
-SYN-1079 : finish stage Optimize Iteratively. Total instances: 18641, Total nets: 19837.
+SYN-1079 : finish stage Optimize Iteratively. Total instances: 18645, Total nets: 19843.
 
 SYN-1001 : Stage 1.7 | Check Design
-SYN-1001 : End Stage 1.7 | Check Design; Time: 0.003078s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (507.6%); Memory(MB): used = 395, reserved = 387, peak = 469;
+SYN-1001 : End Stage 1.7 | Check Design; Time: 0.003140s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 394, reserved = 386, peak = 469;
 
-SYN-1079 : finish stage Check Design. Total instances: 18641, Total nets: 19837.
+SYN-1079 : finish stage Check Design. Total instances: 18645, Total nets: 19843.
 
-SYN-1001 : End Stage 1 | Optimize RTL; Time: 12.052521s wall, 11.546875s user + 0.203125s system = 11.750000s CPU (97.5%); Memory(MB): used = 395, reserved = 387, peak = 469;
+SYN-1001 : End Stage 1 | Optimize RTL; Time: 11.499500s wall, 11.312500s user + 0.093750s system = 11.406250s CPU (99.2%); Memory(MB): used = 394, reserved = 386, peak = 469;
 
-SYN-1079 : finish stage Optimize RTL. Total instances: 18641, Total nets: 19837.
+SYN-1079 : finish stage Optimize RTL. Total instances: 18645, Total nets: 19843.
 
-RUN-1003 : finish command "optimize_rtl" in  12.061199s wall, 11.546875s user + 0.203125s system = 11.750000s CPU (97.4%)
+RUN-1003 : finish command "optimize_rtl" in  11.508679s wall, 11.312500s user + 0.093750s system = 11.406250s CPU (99.1%)
 
-RUN-1004 : used memory is 395 MB, reserved memory is 387 MB, peak memory is 469 MB
+RUN-1004 : used memory is 394 MB, reserved memory is 386 MB, peak memory is 469 MB
 RUN-1002 : start command "report_area -file test2_rtl.area"
 RUN-1001 : standard
 ***Report Model: UDP_Example_Top Device: EG4S20BG256***
@@ -1030,7 +1030,7 @@ IO Statistics
   #inout                    0
 
 Gate Statistics
-#Basic gates            14452
+#Basic gates            14456
   #and                   3898
   #nand                     0
   #or                    3537
@@ -1038,11 +1038,11 @@ Gate Statistics
   #xor                    530
   #xnor                    21
   #buf                      0
-  #not                    655
+  #not                    654
   #bufif1                  32
-  #MX21                   773
+  #MX21                   776
   #FADD                     0
-  #DFF                   5006
+  #DFF                   5008
   #LATCH                    0
 #MACRO_ADD                217
 #MACRO_EQ                 130
@@ -1093,14 +1093,14 @@ RUN-1002 : start command "optimize_gate -packarea test2_gate.area"
 RUN-1001 : Open license file D:/Anlogic/TD_6.2.1_Engineer/license/Anlogic.lic
 SYN-1001 : Stage 2 | Optimize Gate
 SYN-1001 : Stage 2.1 | Map Reg
-SYN-1001 : End Stage 2.1 | Map Reg; Time: 0.298873s wall, 0.296875s user + 0.000000s system = 0.296875s CPU (99.3%); Memory(MB): used = 402, reserved = 509, peak = 469;
+SYN-1001 : End Stage 2.1 | Map Reg; Time: 0.322192s wall, 0.328125s user + 0.000000s system = 0.328125s CPU (101.8%); Memory(MB): used = 401, reserved = 507, peak = 469;
 
-SYN-1079 : finish stage Map Reg. Total instances: 18641, Total nets: 19837.
+SYN-1079 : finish stage Map Reg. Total instances: 18645, Total nets: 19843.
 
 SYN-1001 : Stage 2.2 | Map IO
 SYN-2002 : EG_PHY_SDRAM_2M_32 instance t3_sdram/sdram.
 SYN-2001 : Map 97 IOs to PADs of model 'UDP_Example_Top'
-SYN-1001 : End Stage 2.2 | Map IO; Time: 0.175243s wall, 0.171875s user + 0.000000s system = 0.171875s CPU (98.1%); Memory(MB): used = 402, reserved = 509, peak = 469;
+SYN-1001 : End Stage 2.2 | Map IO; Time: 0.175093s wall, 0.171875s user + 0.000000s system = 0.171875s CPU (98.2%); Memory(MB): used = 401, reserved = 508, peak = 469;
 
 SYN-1001 : Stage 2.3 | Map Macro
 RUN-1002 : start command "update_pll_param -module UDP_Example_Top"
@@ -1122,13 +1122,13 @@ SYN-1016 : Merged 69 instances.
 SYN-2571 : Optimize after map_dsp, round 1, 69 better
 SYN-2571 : Optimize after map_dsp, round 2
 SYN-2571 : Optimize after map_dsp, round 2, 0 better
-SYN-1001 : Throwback 316 control mux instances
+SYN-1001 : Throwback 310 control mux instances
 SYN-1001 : Generate 14 bigger adders
 SYN-1001 : Optimize 27 adders
 SYN-1001 : Optimize 3 less-than instances
 SYN-2501 : Optimize round 1
 SYN-1016 : Merged 170 instances.
-SYN-2501 : Optimize round 1, 1137 better
+SYN-2501 : Optimize round 1, 1139 better
 SYN-2501 : Optimize round 2
 SYN-2501 : Optimize round 2, 0 better
 SYN-2501 : Optimize round 1
@@ -1139,8 +1139,8 @@ SYN-2501 : Optimize round 2, 0 better
 20.000000
 8.000000
 SYN-2501 : Map 186 macro adder(s)
-SYN-1019 : Optimized 1496 mux instances.
-SYN-1016 : Merged 185 instances.
+SYN-1019 : Optimized 1504 mux instances.
+SYN-1016 : Merged 181 instances.
 SYN-5011 WARNING: Undriven pin: model "UDP_Example_Top" / inst "t3_sdram/u2_ram/u2_wrrd/Sdr_rd_dout_reg[0]" in ../../src/sdr/rtl/enc_file/sdr_wrrd.enc.v(0) / pin "clk"
 SYN-5011 WARNING: Undriven pin: model "UDP_Example_Top" / inst "t3_sdram/u2_ram/u2_wrrd/Sdr_rd_dout_reg[1]" in ../../src/sdr/rtl/enc_file/sdr_wrrd.enc.v(0) / pin "clk"
 SYN-5011 WARNING: Undriven pin: model "UDP_Example_Top" / inst "t3_sdram/u2_ram/u2_wrrd/Sdr_rd_dout_reg[2]" in ../../src/sdr/rtl/enc_file/sdr_wrrd.enc.v(0) / pin "clk"
@@ -1153,26 +1153,26 @@ SYN-5011 WARNING: Undriven pin: model "UDP_Example_Top" / inst "t3_sdram/u2_ram/
 SYN-5011 WARNING: Undriven pin: model "UDP_Example_Top" / inst "t3_sdram/u2_ram/u2_wrrd/Sdr_rd_dout_reg[9]" in ../../src/sdr/rtl/enc_file/sdr_wrrd.enc.v(0) / pin "clk"
 SYN-5011 Similar messages will be suppressed.
 SYN-5025 WARNING: Using 0 for all undriven pins and nets
-SYN-1001 : End Stage 2.3 | Map Macro; Time: 3.471538s wall, 3.390625s user + 0.031250s system = 3.421875s CPU (98.6%); Memory(MB): used = 430, reserved = 528, peak = 469;
+SYN-1001 : End Stage 2.3 | Map Macro; Time: 3.488184s wall, 3.312500s user + 0.046875s system = 3.359375s CPU (96.3%); Memory(MB): used = 431, reserved = 527, peak = 469;
 
-SYN-1079 : finish stage Map Macro. Total instances: 22957, Total nets: 24235.
+SYN-1079 : finish stage Map Macro. Total instances: 22954, Total nets: 24234.
 
 SYN-1001 : Stage 2.4 | Map Gate
-SYN-3001 : Collect 4855 PI 3055 PO (64 timing unconstrained) for mapping
-SYN-2581 : Mapping with K=5, #lut = 4515 (3.28), #lev = 11 (2.32), #crit_level = 0
+SYN-3001 : Collect 4859 PI 3058 PO (64 timing unconstrained) for mapping
+SYN-2581 : Mapping with K=5, #lut = 4571 (3.29), #lev = 11 (2.32), #crit_level = 0
 SYN-2551 : Post LUT mapping optimization.
-SYN-2581 : Mapping with K=5, #lut = 4515 (3.28), #lev = 11 (2.33), #crit_level = 0
-SYN-3001 : Logic optimization opt = 1.63 sec, map = 0.30 sec, post map opt = 1.05 sec.
-SYN-1001 : End Stage 2.4 | Map Gate; Time: 5.813443s wall, 5.656250s user + 0.015625s system = 5.671875s CPU (97.6%); Memory(MB): used = 444, reserved = 550, peak = 469;
+SYN-2581 : Mapping with K=5, #lut = 4457 (3.23), #lev = 11 (2.50), #crit_level = 0
+SYN-3001 : Logic optimization opt = 1.51 sec, map = 0.27 sec, post map opt = 0.91 sec.
+SYN-1001 : End Stage 2.4 | Map Gate; Time: 5.338355s wall, 5.265625s user + 0.000000s system = 5.265625s CPU (98.6%); Memory(MB): used = 442, reserved = 546, peak = 469;
 
 SYN-1001 : Packing model "UDP_Example_Top" ...
 SYN-4010 : Pack lib has 57 rtl pack models with 26 top pack blocks
 SYN-1014 : Optimize round 1
 SYN-1015 : Optimize round 1, 0 better
-SYN-4002 : Packing 4943 DFF/LATCH to SEQ ...
+SYN-4002 : Packing 4945 DFF/LATCH to SEQ ...
 SYN-4009 : Pack 44 carry chain into lslice
-SYN-4007 : Packing 797 adder to BLE ...
-SYN-4008 : Packed 797 adder and 90 SEQ to BLE.
+SYN-4007 : Packing 799 adder to BLE ...
+SYN-4008 : Packed 799 adder and 90 SEQ to BLE.
 SYN-4007 : Packing 0 gate4 to BLE ...
 SYN-4008 : Packed 0 gate4 and 0 SEQ to BLE.
 RUN-1002 : start command "report_qor -step gate -file gate.qor"
@@ -1182,24 +1182,24 @@ RUN-1002 : start command "start_timer"
 -----------------------------------------------------------
 | Timing                    |                             |
 |     Setup WNS             |        -5291                |
-|     Setup TNS             |      -315312                |
-|     Num of violated S-EP  |          343                |
+|     Setup TNS             |      -277486                |
+|     Num of violated S-EP  |          100                |
 |     Hold WNS              |          471                |
 |     Hold TNS              |            0                |
 |     Num of violated H-EP  |            0                |
 -----------------------------------------------------------
 | Utilization               |                             |
-|     #registers            |         4853                |
-|     #luts                 |         4515                |
+|     #registers            |         4855                |
+|     #luts                 |         4457                |
 |     #lut1                 |           43                |
 |     #lut1(~A)             |           43                |
-|     #slices               |          651                |
-|     slices percentage     |        6.64%                |
+|     #slices               |          652                |
+|     slices percentage     |        6.65%                |
 |     #RAMs                 |           46                |
 |     #DSPs                 |            0                |
 |     #f7mux                |        0.00%                |
 |     #MACROs               |          124                |
-|     #insts in MACRO       |          651                |
+|     #insts in MACRO       |          652                |
 -----------------------------------------------------------
 | kept_net                  |                             |
 |     #syn_keep             |          457                |
@@ -1209,7 +1209,7 @@ RUN-1002 : start command "start_timer"
 |     #max_fanout_keep      |            0                |
 |     #async_reg            |            0                |
 -----------------------------------------------------------
-| Top 10% datanet fanout#   |        36.56                |
+| Top 10% datanet fanout#   |        35.10                |
 | dff(single fanout)->dff   |          584                |
 | dff(single fanout)->dram  |            0                |
 -----------------------------------------------------------
@@ -1229,30 +1229,30 @@ Logic Level Distribution
   Clock                               |  Period            |  0     |  1     |  2     |  3     |  4    |  5    |  6    |  7   |  8  |  9  |  10  |  11
 --------------------------------------------------------------------------------------------------------------------------------------------------------
   clk_in                              |  20.000ns (50MHz)  |  4     |  0     |  0     |  0     |  0    |  0    |  0    |  0   |  0  |  0  |  0   |  0
-  phy1_rgmii_rx_clk                   |  8.000ns (125MHz)  |  518   |  132   |  120   |  50    |  15   |  10   |  0    |  0   |  0  |  0  |  0   |  0
-  pll_inst_125M_0                     |  8.000ns (125MHz)  |  323   |  104   |  113   |  117   |  15   |  4    |  0    |  0   |  0  |  0  |  0   |  0
-  pll_inst_125M_1                     |  8.000ns (125MHz)  |  1099  |  1194  |  876   |  3216  |  656  |  537  |  270  |  36  |  2  |  0  |  0   |  0
+  phy1_rgmii_rx_clk                   |  8.000ns (125MHz)  |  518   |  129   |  108   |  58    |  22   |  10   |  0    |  0   |  0  |  0  |  0   |  0
+  pll_inst_125M_0                     |  8.000ns (125MHz)  |  323   |  99    |  66    |  146   |  37   |  5    |  0    |  0   |  0  |  0  |  0   |  0
+  pll_inst_125M_1                     |  8.000ns (125MHz)  |  1099  |  1166  |  796   |  3250  |  262  |  839  |  455  |  17  |  2  |  0  |  0   |  0
   t3_sdram/u0_clk/pll_inst.clkc[0]    |  80.000ns (12MHz)  |  0     |  0     |  0     |  0     |  0    |  0    |  0    |  0   |  0  |  0  |  0   |  0
-  t3_sdram/u0_clk/pll_inst.clkc[1]    |  8.000ns (125MHz)  |  559   |  316   |  148   |  146   |  54   |  22   |  13   |  21  |  0  |  0  |  0   |  0
+  t3_sdram/u0_clk/pll_inst.clkc[1]    |  8.000ns (125MHz)  |  559   |  316   |  147   |  103   |  76   |  13   |  65   |  0   |  0  |  0  |  0   |  0
   t3_sdram/u0_clk/pll_inst.clkc[2]    |  8.000ns (125MHz)  |  16    |  32    |  0     |  0     |  0    |  0    |  0    |  0   |  0  |  0  |  0   |  0
   u0_clk_wize/pll_inst.clkc[0]        |  8.000ns (125MHz)  |  39    |  27    |  0     |  0     |  0    |  0    |  0    |  0   |  0  |  0  |  0   |  0
-  u0_clk_wize/pll_inst.clkc[1]        |  40.000ns (25MHz)  |  65    |  5     |  17    |  41    |  37   |  49   |  18   |  3   |  6  |  0  |  0   |  0
+  u0_clk_wize/pll_inst.clkc[1]        |  40.000ns (25MHz)  |  65    |  8     |  14    |  47    |  31   |  55   |  12   |  3   |  6  |  0  |  0   |  0
   u_clk_gen/u_pll_0/pll_inst.clkc[4]  |  8.000ns (125MHz)  |  2     |  0     |  0     |  0     |  0    |  0    |  0    |  0   |  0  |  0  |  0   |  0
-  u_pll_50/pll_inst.clkc[0]           |  20.000ns (50MHz)  |  263   |  261   |  141   |  97    |  15   |  43   |  1    |  2   |  1  |  1  |  1   |  1
-  u_pll_50/pll_inst.clkc[1]           |  20.000ns (50MHz)  |  38    |  37    |  15    |  11    |  0    |  0    |  0    |  0   |  0  |  0  |  0   |  0
+  u_pll_50/pll_inst.clkc[0]           |  20.000ns (50MHz)  |  263   |  271   |  142   |  100   |  14   |  42   |  1    |  2   |  1  |  1  |  1   |  1
+  u_pll_50/pll_inst.clkc[1]           |  20.000ns (50MHz)  |  38    |  36    |  16    |  10    |  1    |  0    |  0    |  0   |  0  |  0  |  0   |  0
   u_pll_50/pll_inst.clkc[2]           |  4.000ns (250MHz)  |  0     |  0     |  0     |  0     |  0    |  0    |  0    |  0   |  0  |  0  |  0   |  0
   udp_clk_125m                        |  8.000ns (125MHz)  |  0     |  0     |  0     |  0     |  0    |  0    |  0    |  0   |  0  |  0  |  0   |  0
-  Total                               |  NA                |  2926  |  2108  |  1430  |  3678  |  792  |  665  |  302  |  62  |  9  |  1  |  1   |  1
+  Total                               |  NA                |  2926  |  2084  |  1289  |  3714  |  443  |  964  |  533  |  22  |  9  |  1  |  1   |  1
 --------------------------------------------------------------------------------------------------------------------------------------------------------
-Note: The table count the worst 100000 paths, each endpoint count only one time.(11975 paths analyzed)
+Note: The table count the worst 100000 paths, each endpoint count only one time.(11987 paths analyzed)
 
 Hierarchical Rent Exponent Report
 +--------------------------------------------------------------------------------------------+
 |Inst                       |Model                    |Rent     |Cell     |Pin     |Term     |
 +--------------------------------------------------------------------------------------------+
-|top                        |UDP_Example_Top          |0.16     |11151    |43923   |18       |
-|  u3_udp_ip_protocol_stack |udp_ip_protocol_stack_10 |0.41     |5323     |22022   |145      |
-|  t3_sdram                 |sdram_top_3              |0.41     |1944     |5909    |68       |
+|top                        |UDP_Example_Top          |0.16     |11096    |43494   |18       |
+|  u3_udp_ip_protocol_stack |udp_ip_protocol_stack_10 |0.42     |5272     |21616   |145      |
+|  t3_sdram                 |sdram_top_3              |0.41     |1948     |5933    |68       |
 +--------------------------------------------------------------------------------------------+
 Note: Cell represents total number of cells inside module; Pin represents total number of pins
       which have net connection inside module; Term represents total number of PIs and POs of module.
@@ -1261,9 +1261,9 @@ Note: Cell represents total number of cells inside module; Pin represents total 
 Report gate stage QoR done.
 
 SYN-1001 : The design has 68 dangling syn_keep insts.
-RUN-1003 : finish command "report_qor -step gate -file gate.qor" in  1.860859s wall, 1.828125s user + 0.000000s system = 1.828125s CPU (98.2%)
+RUN-1003 : finish command "report_qor -step gate -file gate.qor" in  1.669105s wall, 1.640625s user + 0.000000s system = 1.640625s CPU (98.3%)
 
-RUN-1004 : used memory is 444 MB, reserved memory is 547 MB, peak memory is 469 MB
+RUN-1004 : used memory is 441 MB, reserved memory is 543 MB, peak memory is 469 MB
 RUN-1002 : start command "report_area -file test2_gate.area"
 RUN-1001 : standard
 ***Report Model: UDP_Example_Top Device: EG4S20BG256***
@@ -1275,16 +1275,16 @@ IO Statistics
   #inout                    0
 
 LUT Statistics
-#Total_luts              4515
-  #lut4                  3995
-  #lut5                   520
+#Total_luts              4457
+  #lut4                  3880
+  #lut5                   577
   #lut6                     0
   #lut5_mx41                0
   #lut4_alu1b               0
 
 Utilization Statistics
-#lut                     5817   out of  19600   29.68%
-#reg                     4943   out of  19600   25.22%
+#lut                     5761   out of  19600   29.39%
+#reg                     4945   out of  19600   25.23%
 #bram                      46   out of     64   71.88%
   #bram9k                  46
   #fifo9k                   0
@@ -1297,22 +1297,22 @@ Utilization Statistics
 #pll                        4   out of      4  100.00%
 #gclk                       5   out of     16   31.25%
 
-SYN-1001 : End Stage 2 | Optimize Gate; Time: 12.308697s wall, 11.546875s user + 0.515625s system = 12.062500s CPU (98.0%); Memory(MB): used = 444, reserved = 547, peak = 469;
+SYN-1001 : End Stage 2 | Optimize Gate; Time: 11.602247s wall, 10.921875s user + 0.453125s system = 11.375000s CPU (98.0%); Memory(MB): used = 441, reserved = 543, peak = 469;
 
-RUN-1003 : finish command "optimize_gate -packarea test2_gate.area" in  12.321629s wall, 11.562500s user + 0.515625s system = 12.078125s CPU (98.0%)
+RUN-1003 : finish command "optimize_gate -packarea test2_gate.area" in  11.610501s wall, 10.921875s user + 0.453125s system = 11.375000s CPU (98.0%)
 
-RUN-1004 : used memory is 444 MB, reserved memory is 547 MB, peak memory is 469 MB
+RUN-1004 : used memory is 441 MB, reserved memory is 543 MB, peak memory is 469 MB
 RUN-1002 : start command "legalize_phy_inst"
 SYN-1001 : Stage 3 | Legalize Phy Inst
 SYN-1011 : Flatten model UDP_Example_Top
-SYN-1001 : End Stage 3 | Legalize Phy Inst; Time: 0.022704s wall, 0.031250s user + 0.000000s system = 0.031250s CPU (137.6%); Memory(MB): used = 444, reserved = 547, peak = 469;
+SYN-1001 : End Stage 3 | Legalize Phy Inst; Time: 0.022311s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (70.0%); Memory(MB): used = 441, reserved = 543, peak = 469;
 
 RUN-1002 : start command "update_timing"
 RUN-1002 : start command "start_timer"
 RUN-1002 : start command "report_timing_status -file test2_gate.ts"
 RUN-1002 : start command "report_timing_summary -file test2_gate.timing"
 RUN-1002 : start command "flow_status -file flow.status"
-Location         : D:\Anlogic\Project\test2\test2_Runs\syn_1
+Location         : D:\Anlogic\Project\anlogic_test2\test2_Runs\syn_1
 Running with     : Tang Dynasty v6.2.168116
                    Copyright (c) 2012-2025 Anlogic Inc.
 Top Model        : UDP_Example_Top
@@ -1320,7 +1320,7 @@ Device           : EG4S20BG256
 Speed            : NA
 
 Timing Mode      : basic
-Setup            : WNS -5291ps  TNS  -314188ps  NUM_FEPS   343
+Setup            : WNS -5291ps  TNS  -276362ps  NUM_FEPS   100
 Hold             : WNS   471ps  TNS        0ps  NUM_FEPS     0
 
 Flow Statistics  :
@@ -1328,13 +1328,13 @@ RUN-1001 : Flow Statistics:
 RUN-1001 : --------------------------------------------------------------------------------------------------
 RUN-1001 :      command     |  #calls  |  wall time  |  cpu time(s)  |  used memory(mb)  |  peak memory(mb)  
 RUN-1001 : --------------------------------------------------------------------------------------------------
-RUN-1001 :   optimize_gate  |    1     |  12s(50%)   |    11(50%)    |        444        |        469        
-RUN-1001 :   optimize_rtl   |    1     |  12s(50%)   |    11(50%)    |        395        |        469        
+RUN-1001 :   optimize_gate  |    1     |  11s(50%)   |    10(47%)    |        441        |        469        
+RUN-1001 :   optimize_rtl   |    1     |  11s(50%)   |    11(52%)    |        394        |        469        
 RUN-1001 :   import_device  |    1     |   0s(0%)    |     0(0%)     |        85         |        85         
 RUN-1001 :     read_adc     |    1     |   0s(0%)    |     0(0%)     |        217        |        217        
-RUN-1001 :     read_sdc     |    3     |   0s(0%)    |     0(0%)     |        217        |        217        
+RUN-1001 :     read_sdc     |    3     |   0s(0%)    |     0(0%)     |        218        |        218        
 RUN-1001 : --------------------------------------------------------------------------------------------------
-RUN-1001 :       total      |    7     |     24s     |      22       |        444        |        469        
+RUN-1001 :       total      |    7     |     22s     |      21       |        441        |        469        
 RUN-1001 : --------------------------------------------------------------------------------------------------
 RUN-1002 : start command "export_db test2_gate.db"
 RUN-1001 : Exported flow parameters
@@ -1358,7 +1358,7 @@ RUN-1001 : Exported ChipWatcher
 RUN-1002 : start command "export_flow_status -s read_design -e opt_gate"
 RUN-1002 : start command "flow_status"
 
-Location         : D:\Anlogic\Project\test2\test2_Runs\syn_1
+Location         : D:\Anlogic\Project\anlogic_test2\test2_Runs\syn_1
 Running with     : Tang Dynasty v6.2.168116
                    Copyright (c) 2012-2025 Anlogic Inc.
 Top Model        : UDP_Example_Top
@@ -1366,18 +1366,18 @@ Device           : EG4S20BG256
 Speed            : NA
 
 Timing Mode      : basic
-Setup            : WNS -5291ps  TNS  -314188ps  NUM_FEPS   343
+Setup            : WNS -5291ps  TNS  -276362ps  NUM_FEPS   100
 Hold             : WNS   471ps  TNS        0ps  NUM_FEPS     0
 
 RUN-1001 : Flow Statistics:
 RUN-1001 : --------------------------------------------------------------------------------------------------
 RUN-1001 :      command     |  #calls  |  wall time  |  cpu time(s)  |  used memory(mb)  |  peak memory(mb)  
 RUN-1001 : --------------------------------------------------------------------------------------------------
-RUN-1001 :   optimize_gate  |    1     |  12s(50%)   |    11(50%)    |        444        |        469        
-RUN-1001 :   optimize_rtl   |    1     |  12s(50%)   |    11(50%)    |        395        |        469        
+RUN-1001 :   optimize_gate  |    1     |  11s(50%)   |    10(47%)    |        441        |        469        
+RUN-1001 :   optimize_rtl   |    1     |  11s(50%)   |    11(52%)    |        394        |        469        
 RUN-1001 :   import_device  |    1     |   0s(0%)    |     0(0%)     |        85         |        85         
 RUN-1001 :     read_adc     |    1     |   0s(0%)    |     0(0%)     |        217        |        217        
-RUN-1001 :     read_sdc     |    3     |   0s(0%)    |     0(0%)     |        217        |        217        
+RUN-1001 :     read_sdc     |    3     |   0s(0%)    |     0(0%)     |        218        |        218        
 RUN-1001 : --------------------------------------------------------------------------------------------------
-RUN-1001 :       total      |    7     |     24s     |      22       |        444        |        469        
+RUN-1001 :       total      |    7     |     22s     |      21       |        441        |        469        
 RUN-1001 : --------------------------------------------------------------------------------------------------

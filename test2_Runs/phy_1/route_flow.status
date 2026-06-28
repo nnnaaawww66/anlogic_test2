@@ -1,4 +1,4 @@
-Location         : D:\Anlogic\Project\test2\test2_Runs\phy_1
+Location         : D:\Anlogic\Project\anlogic_test2\test2_Runs\phy_1
 Running with     : Tang Dynasty v6.2.168116
                    Copyright (c) 2012-2025 Anlogic Inc.
 Top Model        : UDP_Example_Top
@@ -6,17 +6,17 @@ Device           : EG4S20BG256
 Speed            : NA
 
 Timing Mode      : final
-Setup            : WNS -6699ps  TNS  -566777ps  NUM_FEPS   516
-Hold             : WNS     4ps  TNS        0ps  NUM_FEPS     0
+Setup            : WNS -6699ps  TNS  -760212ps  NUM_FEPS   564
+Hold             : WNS    12ps  TNS        0ps  NUM_FEPS     0
 
 Flow Statistics  :
 ---------------------------------------------------------------------------------------------------
      command     |  #calls  |  wall time   |  cpu time(s)  |  used memory(mb)  |  peak memory(mb)  
 ---------------------------------------------------------------------------------------------------
-      route      |    3     |  1m33s(79%)  |    98(74%)    |        793        |        793        
-      place      |    3     |   24s(20%)   |    33(25%)    |        793        |        793        
+      route      |    2     |  1m23s(79%)  |    85(73%)    |        791        |        791        
+      place      |    2     |   22s(20%)   |    31(26%)    |        789        |        789        
     import_db    |    1     |    0s(0%)    |     0(0%)     |        177        |        177        
   import_device  |    1     |    0s(0%)    |     0(0%)     |        85         |        85         
 ---------------------------------------------------------------------------------------------------
-      total      |    8     |    1m57s     |      131      |        793        |        793        
+      total      |    6     |    1m45s     |      116      |        791        |        791        
 ---------------------------------------------------------------------------------------------------

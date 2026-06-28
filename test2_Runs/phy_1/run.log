@@ -4,7 +4,7 @@
    Executable = D:/Anlogic/TD_6.2.1_Engineer/bin/run.exe
    Built at =   16:32:07 Jun 12 2025
    Run by =     nnnaaawww
-   Run Date =   Mon May 18 23:39:42 2026
+   Run Date =   Sun Jun 28 14:28:49 2026
 
    Run on =     DESKTOPNNNAAAWW
 ============================================================
@@ -61,34 +61,34 @@ RUN-1001 : Open license file D:/Anlogic/TD_6.2.1_Engineer/license/Anlogic.lic
 PHY-3001 : Placer runs in 24 thread(s).
 PHY-1001 : Stage 1 | Initialize Design
 PHY-1001 : Stage 1.1 | Build Design
-PHY-1001 : 4515 luts, 4821 seqs, 426 mslices, 225 lslices, 101 pads, 46 brams, 0 dsps
+PHY-1001 : 4457 luts, 4823 seqs, 427 mslices, 225 lslices, 101 pads, 46 brams, 0 dsps
 RUN-1002 : start command "legalize_phy_inst"
 SYN-1011 : Flatten model UDP_Example_Top
 PHY-1001 : Remove keep and sweep redundant instances ...
-PHY-1001 : 4479 luts, 4761 seqs, 415 mslices, 209 lslices, 101 pads, 46 brams, 0 dsps
-PHY-1001 : End Stage 1.1 | Build Design; Time: 0.045284s wall, 0.031250s user + 0.000000s system = 0.031250s CPU (69.0%); Memory(MB): used = 178, reserved = 173, peak = 178;
+PHY-1001 : 4421 luts, 4763 seqs, 416 mslices, 209 lslices, 101 pads, 46 brams, 0 dsps
+PHY-1001 : End Stage 1.1 | Build Design; Time: 0.042621s wall, 0.046875s user + 0.000000s system = 0.046875s CPU (110.0%); Memory(MB): used = 177, reserved = 173, peak = 177;
 
 PHY-1001 : Stage 1.2 | Optimize Design
 OPT-1001 : Stage 1.2.1 | Simplify Lut
-OPT-1001 : End Stage 1.2.1 | Simplify Lut; Time: 0.008947s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 179, reserved = 173, peak = 179;
+OPT-1001 : End Stage 1.2.1 | Simplify Lut; Time: 0.007956s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (196.4%); Memory(MB): used = 178, reserved = 173, peak = 178;
 
 OPT-1001 : Stage 1.2.2 | Sweep
-OPT-1001 : End Stage 1.2.2 | Sweep; Time: 0.002975s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 179, reserved = 173, peak = 179;
+OPT-1001 : End Stage 1.2.2 | Sweep; Time: 0.002340s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 178, reserved = 173, peak = 178;
 
 OPT-1001 : Stage 1.2.3 | Synthesize High-fanout Net
-OPT-1001 : Current memory(MB): used = 179, reserved = 173, peak = 179.
-OPT-1001 : End Stage 1.2.3 | Synthesize High-fanout Net; Time: 0.000057s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 179, reserved = 173, peak = 179;
+OPT-1001 : Current memory(MB): used = 178, reserved = 173, peak = 178.
+OPT-1001 : End Stage 1.2.3 | Synthesize High-fanout Net; Time: 0.000022s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 178, reserved = 173, peak = 178;
 
-OPT-1001 : End physical optimization;  0.012157s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%)
+OPT-1001 : End physical optimization;  0.010422s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (149.9%)
 
-PHY-1001 : End Stage 1.2 | Optimize Design; Time: 0.012213s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 179, reserved = 173, peak = 179;
+PHY-1001 : End Stage 1.2 | Optimize Design; Time: 0.010464s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (149.3%); Memory(MB): used = 178, reserved = 173, peak = 178;
 
 PHY-1001 : Stage 1.3 | Initialize Clock
 SYN-4016 : Net t3_sdram/u0_clk/clk0_out driven by BUFG (0 clock/control pins, 1 other pins).
 SYN-4016 : Net u2_hdmi_tx/Inst_DVITransmitter/PCLK_X5_I driven by BUFG (58 clock/control pins, 1 other pins).
 SYN-4016 : Net u4_trimac_block/rx_clk driven by BUFG (361 clock/control pins, 0 other pins).
 SYN-4016 : Net temac_clk driven by BUFG (278 clock/control pins, 1 other pins).
-SYN-4016 : Net t2_sd_read_photo/clk driven by BUFG (304 clock/control pins, 2 other pins).
+SYN-4016 : Net t2_sd_read_photo/clk driven by BUFG (306 clock/control pins, 2 other pins).
 SYN-4027 : Net t3_sdram/u1_app_wrrd/clk is clkc1 of pll t3_sdram/u0_clk/pll_inst.
 SYN-4027 : Net t3_sdram/u2_ram/SDRAM_CLK is clkc2 of pll t3_sdram/u0_clk/pll_inst.
 SYN-4019 : Net t2_sd_read_photo/clk is refclk of pll t3_sdram/u0_clk/pll_inst.
@@ -120,18 +120,18 @@ SYN-4025 : Tag rtl::Net udp_clk as clock net
 SYN-4026 : Tagged 13 rtl::Net as clock net
 SYN-4015 : Create BUFG instance for clk Net t1_sd_ctrl_top/u_sd_init/div_clk to drive 101 clock pins.
 PHY-1001 : Populate physical database on model UDP_Example_Top.
-RUN-1001 : There are total 10024 instances
-RUN-0007 : 4478 luts, 4761 seqs, 415 mslices, 209 lslices, 101 pads, 46 brams, 0 dsps
-RUN-1001 : There are total 11235 nets
-RUN-1001 : 8118 nets have 2 pins
-RUN-1001 : 2244 nets have [3 - 5] pins
-RUN-1001 : 496 nets have [6 - 10] pins
-RUN-1001 : 242 nets have [11 - 20] pins
-RUN-1001 : 110 nets have [21 - 99] pins
-RUN-1001 : 25 nets have 100+ pins
-PHY-1001 : End Stage 1.3 | Initialize Clock; Time: 0.014635s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 179, reserved = 173, peak = 179;
+RUN-1001 : There are total 9969 instances
+RUN-0007 : 4420 luts, 4763 seqs, 416 mslices, 209 lslices, 101 pads, 46 brams, 0 dsps
+RUN-1001 : There are total 11182 nets
+RUN-1001 : 8058 nets have 2 pins
+RUN-1001 : 2276 nets have [3 - 5] pins
+RUN-1001 : 483 nets have [6 - 10] pins
+RUN-1001 : 233 nets have [11 - 20] pins
+RUN-1001 : 108 nets have [21 - 99] pins
+RUN-1001 : 24 nets have 100+ pins
+PHY-1001 : End Stage 1.3 | Initialize Clock; Time: 0.013352s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (117.0%); Memory(MB): used = 179, reserved = 173, peak = 179;
 
-PHY-1001 : End Stage 1 | Initialize Design; Time: 0.079044s wall, 0.046875s user + 0.000000s system = 0.046875s CPU (59.3%); Memory(MB): used = 179, reserved = 173, peak = 179;
+PHY-1001 : End Stage 1 | Initialize Design; Time: 0.072304s wall, 0.078125s user + 0.000000s system = 0.078125s CPU (108.1%); Memory(MB): used = 179, reserved = 173, peak = 179;
 
 PHY-1001 : Stage 2 | Global Placement
 RUN-1001 : Report Control nets information:
@@ -140,31 +140,31 @@ RUN-1001 : -------------------------------------
 RUN-1001 :   CE   |  SSR  |  ASR  |  DFF Count  
 RUN-1001 : -------------------------------------
 RUN-1001 :   No   |  No   |  No   |     628     
-RUN-1001 :   No   |  No   |  Yes  |    1075     
+RUN-1001 :   No   |  No   |  Yes  |    1069     
 RUN-1001 :   No   |  Yes  |  No   |     121     
 RUN-1001 :   Yes  |  No   |  No   |     195     
-RUN-1001 :   Yes  |  No   |  Yes  |    2279     
+RUN-1001 :   Yes  |  No   |  Yes  |    2287     
 RUN-1001 :   Yes  |  Yes  |  No   |     463     
 RUN-1001 : -------------------------------------
 RUN-1001 : Control Group Statistic
 RUN-1001 : -----------------------------
 RUN-1001 :   #CLK  |  #CE  |  #SSR/ASR  
 RUN-1001 : -----------------------------
-RUN-1001 :    11   |  147  |     20     
+RUN-1001 :    11   |  148  |     20     
 RUN-1001 : -----------------------------
-RUN-0007 : Control Set = 180
+RUN-0007 : Control Set = 181
 PHY-1001 : Stage 2.1 | Place Fixed Instances
-PHY-1001 : End Stage 2.1 | Place Fixed Instances; Time: 0.034872s wall, 0.031250s user + 0.000000s system = 0.031250s CPU (89.6%); Memory(MB): used = 179, reserved = 173, peak = 179;
+PHY-1001 : End Stage 2.1 | Place Fixed Instances; Time: 0.034835s wall, 0.031250s user + 0.000000s system = 0.031250s CPU (89.7%); Memory(MB): used = 179, reserved = 173, peak = 179;
 
 PHY-1001 : Stage 2.2 | Pre-Place DRC Check
 PHY-1001 : Stage 2.2.1 | Force Route Constraint Check
 PHY-1001 : Check Pass.
-PHY-1001 : End Stage 2.2.1 | Force Route Constraint Check; Time: 0.000469s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (n/a%); Memory(MB): used = 179, reserved = 173, peak = 179;
+PHY-1001 : End Stage 2.2.1 | Force Route Constraint Check; Time: 0.000798s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 179, reserved = 173, peak = 179;
 
-PHY-1001 : End Stage 2.2 | Pre-Place DRC Check; Time: 0.000495s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (n/a%); Memory(MB): used = 179, reserved = 173, peak = 179;
+PHY-1001 : End Stage 2.2 | Pre-Place DRC Check; Time: 0.000829s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 179, reserved = 173, peak = 179;
 
 PHY-1001 : Stage 2.3 | Global Placement Step 1
-PHY-3001 : Target density is 29%
+PHY-3001 : Target density is 28%
 PHY-1001 : Stage 2.3.1 | Update Timing
 RUN-1002 : start command "start_timer"
 USR-1002 : Derived clock:  create_generated_clock -name {u0_clk_wize/pll_inst.clkc[0]} -source [get_ports {clk_50}] -master_clock {clk_in} -multiply_by 2.5000 -duty_cycle 50.0000 [get_pins {u0_clk_wize/pll_inst.clkc[0]}]
@@ -181,12 +181,12 @@ USR-1002 : Derived clock:  create_generated_clock -name {t3_sdram/u0_clk/pll_ins
 8.000000
 USR-8130 CRITICAL-WARNING: No clock match the pattern: u_clk_gen/u_pll_0/pll_inst.clkc\[3\].
 USR-8124 CRITICAL-WARNING: Rename_clock: please specify object list.
-USR-8159 CRITICAL-WARNING: Command rename_clock -name {pll_inst_25M} [get_clocks {u_clk_gen/u_pll_0/pll_inst.clkc[3]}] in D:/Anlogic/Project/test2/constraints/UDP.sdc(8) fails.
+USR-8159 CRITICAL-WARNING: Command rename_clock -name {pll_inst_25M} [get_clocks {u_clk_gen/u_pll_0/pll_inst.clkc[3]}] in D:/Anlogic/Project/anlogic_test2/constraints/UDP.sdc(8) fails.
 TMR-2502 : Net delay update with mode: Synthesized
-PHY-1001 : SWNS: -5291, STNS: -313628, FEP: 343
-PHY-1001 : End Stage 2.3.1 | Update Timing; Time: 1.099506s wall, 1.078125s user + 0.000000s system = 1.078125s CPU (98.1%); Memory(MB): used = 327, reserved = 319, peak = 327;
+PHY-1001 : SWNS: -5291, STNS: -275802, FEP: 100
+PHY-1001 : End Stage 2.3.1 | Update Timing; Time: 1.021080s wall, 1.000000s user + 0.031250s system = 1.031250s CPU (101.0%); Memory(MB): used = 325, reserved = 318, peak = 325;
 
-PHY-0007 : Cell area utilization is 29%
+PHY-0007 : Cell area utilization is 28%
 RUN-1001 : Huge Net Statistic
 RUN-1001 : ---------------------------------------------
 RUN-1001 :   Fanout  |  Slack  |          Net           
@@ -194,176 +194,178 @@ RUN-1001 : ---------------------------------------------
 RUN-1001 :    2890   |   879   |  u7_rx_fifo/wr_sreset  
 RUN-1001 : ---------------------------------------------
 PHY-3001 : Clustering ...
-PHY-3001 : End clustering;  0.025267s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (61.8%)
+PHY-3001 : End clustering;  0.025988s wall, 0.031250s user + 0.000000s system = 0.031250s CPU (120.2%)
 
-PHY-3001 : Target density is 29%
+PHY-3001 : Target density is 28%
 PHY-1001 : Stage 2.3.2 | GP Iteration
-PHY-1001 : End Stage 2.3.2 | GP Iteration; Time: 0.575683s wall, 1.125000s user + 0.875000s system = 2.000000s CPU (347.4%); Memory(MB): used = 332, reserved = 324, peak = 332;
+PHY-1001 : End Stage 2.3.2 | GP Iteration; Time: 0.817495s wall, 2.062500s user + 2.093750s system = 4.156250s CPU (508.4%); Memory(MB): used = 331, reserved = 323, peak = 331;
 
-PHY-3001 : Multithread accelerating rate: 3.36
-PHY-3001 : Low accelerating rate: 3.36. This may happen when it is heavy-loaded.
+PHY-3001 : Multithread accelerating rate: 4.94
 TMR-2502 : Net delay update with mode: Placed
 PHY-3001 : No need to merge 9x9 Dsps.
 PHY-1001 : Populate physical database on model UDP_Example_Top.
-PHY-1001 : End Stage 2.3 | Global Placement Step 1; Time: 2.242626s wall, 2.750000s user + 0.875000s system = 3.625000s CPU (161.6%); Memory(MB): used = 334, reserved = 325, peak = 334;
+PHY-1001 : End Stage 2.3 | Global Placement Step 1; Time: 2.384501s wall, 3.593750s user + 2.125000s system = 5.718750s CPU (239.8%); Memory(MB): used = 332, reserved = 324, peak = 332;
 
 PHY-1001 : Stage 2.4 | RAM/DSP Legalization and Detailed Placement
 PHY-1001 : Stage 2.4.1 | Legalization
-PHY-3001 : Before Legalized: Len = 242164
-PHY-3001 : After Legalized: Len = 253195, Over = 5.96875
-PHY-1001 : End Stage 2.4.1 | Legalization; Time: 0.514982s wall, 0.484375s user + 0.000000s system = 0.484375s CPU (94.1%); Memory(MB): used = 334, reserved = 325, peak = 334;
+PHY-3001 : Before Legalized: Len = 251303
+PHY-3001 : After Legalized: Len = 262431, Over = 7.65625
+PHY-1001 : End Stage 2.4.1 | Legalization; Time: 0.474336s wall, 0.453125s user + 0.031250s system = 0.484375s CPU (102.1%); Memory(MB): used = 333, reserved = 324, peak = 333;
 
-PHY-1001 : End Stage 2.4 | RAM/DSP Legalization and Detailed Placement; Time: 0.515369s wall, 0.484375s user + 0.000000s system = 0.484375s CPU (94.0%); Memory(MB): used = 334, reserved = 325, peak = 334;
+PHY-1001 : End Stage 2.4 | RAM/DSP Legalization and Detailed Placement; Time: 0.474708s wall, 0.453125s user + 0.031250s system = 0.484375s CPU (102.0%); Memory(MB): used = 333, reserved = 324, peak = 333;
 
 PHY-1001 : Stage 2.5 | Global Placement Step 2
 PHY-3001 : Target density is 35%
 PHY-1001 : Stage 2.5.1 | Update Timing
-PHY-1001 : SWNS: -7493, STNS: -306516, FEP: 144
-PHY-1001 : End Stage 2.5.1 | Update Timing; Time: 0.045452s wall, 0.046875s user + 0.000000s system = 0.046875s CPU (103.1%); Memory(MB): used = 335, reserved = 326, peak = 335;
+PHY-1001 : SWNS: -7593, STNS: -324638, FEP: 162
+PHY-1001 : End Stage 2.5.1 | Update Timing; Time: 0.041647s wall, 0.031250s user + 0.000000s system = 0.031250s CPU (75.0%); Memory(MB): used = 333, reserved = 325, peak = 333;
 
 PHY-1001 : Stage 2.5.2 | Refresh Congestion
 RUN-1001 : Generating global routing grids ...
 RUN-1001 : Building simple global routing graph ...
 PHY-1001 : Generate routing nets ...
-PHY-1001 : Reuse net number 0/4102.
+PHY-1001 : Reuse net number 0/4116.
 PHY-1001 : Global iterations in 24 thread ...
-PHY-1002 : len = 292144, over cnt = 768(2%), over = 3925, worst = 35
-PHY-1001 : End global iterations;  0.149810s wall, 0.156250s user + 0.062500s system = 0.218750s CPU (146.0%)
+PHY-1002 : len = 294256, over cnt = 749(2%), over = 3816, worst = 26
+PHY-1001 : End global iterations;  0.153872s wall, 0.078125s user + 0.109375s system = 0.187500s CPU (121.9%)
 
 PHY-1001 : Congestion index:
-PHY-1001 : top1  = 65.22(S 104.91, N 135.95, E 72.41, W 61.59, I 0.00, O 0.00)
-PHY-1001 : top5  = 45.00(S 61.31, N 93.44, E 48.01, W 39.79, I 0.00, O 0.00)
-PHY-1001 : top10 = 36.32(S 44.76, N 69.30, E 36.61, W 30.75, I 0.00, O 0.00)
-PHY-1001 : top15 = 30.89(S 36.01, N 55.70, E 29.95, W 25.49, I 0.00, O 0.00)
-PHY-1001 : End Stage 2.5.2 | Refresh Congestion; Time: 0.203187s wall, 0.203125s user + 0.062500s system = 0.265625s CPU (130.7%); Memory(MB): used = 372, reserved = 363, peak = 372;
+PHY-1001 : top1  = 71.01(S 95.17, N 138.79, E 79.14, W 87.16, I 0.00, O 0.00)
+PHY-1001 : top5  = 46.78(S 62.36, N 90.81, E 49.09, W 46.36, I 0.00, O 0.00)
+PHY-1001 : top10 = 36.68(S 46.68, N 66.87, E 36.60, W 33.87, I 0.00, O 0.00)
+PHY-1001 : top15 = 30.94(S 37.89, N 53.07, E 29.58, W 27.47, I 0.00, O 0.00)
+PHY-1001 : End Stage 2.5.2 | Refresh Congestion; Time: 0.208640s wall, 0.140625s user + 0.109375s system = 0.250000s CPU (119.8%); Memory(MB): used = 370, reserved = 362, peak = 370;
 
 PHY-1001 : Stage 2.5.3 | GP Iteration
-PHY-1001 : End Stage 2.5.3 | GP Iteration; Time: 0.933292s wall, 4.171875s user + 1.125000s system = 5.296875s CPU (567.5%); Memory(MB): used = 372, reserved = 363, peak = 372;
+PHY-1001 : End Stage 2.5.3 | GP Iteration; Time: 1.644143s wall, 4.250000s user + 0.906250s system = 5.156250s CPU (313.6%); Memory(MB): used = 370, reserved = 362, peak = 370;
 
-PHY-3001 : Multithread accelerating rate: 5.66
-PHY-1001 : End Stage 2.5 | Global Placement Step 2; Time: 1.684149s wall, 4.921875s user + 1.187500s system = 6.109375s CPU (362.8%); Memory(MB): used = 373, reserved = 364, peak = 373;
+PHY-3001 : Multithread accelerating rate: 3.13
+PHY-3001 : Low accelerating rate: 3.13. This may happen when it is heavy-loaded.
+PHY-1001 : End Stage 2.5 | Global Placement Step 2; Time: 2.409196s wall, 4.890625s user + 1.015625s system = 5.906250s CPU (245.2%); Memory(MB): used = 371, reserved = 362, peak = 371;
 
 PHY-1001 : Stage 2.6 | RAM/DSP Detailed Placement
-PHY-1001 : End Stage 2.6 | RAM/DSP Detailed Placement; Time: 0.002653s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 373, reserved = 364, peak = 373;
+PHY-1001 : End Stage 2.6 | RAM/DSP Detailed Placement; Time: 0.003680s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 371, reserved = 362, peak = 371;
 
 PHY-1001 : Stage 2.7 | Optimize Design
 OPT-1001 : Start physical optimization ...
-OPT-1001 : Total overflow 171.91 peak overflow 2.06
+OPT-1001 : Total overflow 156.28 peak overflow 1.44
 OPT-1001 : Stage 2.7.1 | Synthesize High-fanout Net
 OPT-1001 : Start high-fanout net optimization in pre-pack flow with medium effort ...
 OPT-1001 : Update timing in Manhattan mode
-OPT-1001 : End timing update;  0.495122s wall, 0.484375s user + 0.000000s system = 0.484375s CPU (97.8%)
+OPT-1001 : End timing update;  0.527186s wall, 0.515625s user + 0.000000s system = 0.515625s CPU (97.8%)
 
-OPT-1001 : Start: SWNS -7493 STNS -309113 NUM_FEPS 141
-OPT-1001 : Total overflow 171.91 peak overflow 2.06
+OPT-1001 : Start: SWNS -7543 STNS -322583 NUM_FEPS 161
+OPT-1001 : Total overflow 156.28 peak overflow 1.44
 PHY-1001 : Populate physical database on model UDP_Example_Top.
-OPT-1001 : 16 high-fanout net processed.
+OPT-1001 : 19 high-fanout net processed.
 PHY-3001 : Start incremental placement ...
 PHY-1001 : Populate physical database on model UDP_Example_Top.
 PHY-3001 : Target density is 36%
 PHY-3001 : Target density is 36%
 PHY-1001 : Stage 2.7.1.1 | Update Timing
-PHY-1001 : SWNS: -7493, STNS: -307794, FEP: 138
-PHY-1001 : End Stage 2.7.1.1 | Update Timing; Time: 0.057940s wall, 0.062500s user + 0.000000s system = 0.062500s CPU (107.9%); Memory(MB): used = 376, reserved = 368, peak = 376;
+PHY-1001 : SWNS: -7543, STNS: -330320, FEP: 168
+PHY-1001 : End Stage 2.7.1.1 | Update Timing; Time: 0.052243s wall, 0.062500s user + 0.000000s system = 0.062500s CPU (119.6%); Memory(MB): used = 374, reserved = 366, peak = 374;
 
 PHY-1001 : Stage 2.7.1.2 | Refresh Congestion
 RUN-1001 : Generating global routing grids ...
 PHY-1001 : Generate routing nets ...
-PHY-1001 : Reuse net number 73/9621.
+PHY-1001 : Reuse net number 75/9510.
 PHY-1001 : Global iterations in 24 thread ...
-PHY-1002 : len = 402552, over cnt = 1401(3%), over = 4671, worst = 31
-PHY-1001 : End global iterations;  0.233826s wall, 0.437500s user + 0.000000s system = 0.437500s CPU (187.1%)
+PHY-1002 : len = 390016, over cnt = 1378(3%), over = 4352, worst = 21
+PHY-1001 : End global iterations;  0.313167s wall, 0.453125s user + 0.000000s system = 0.453125s CPU (144.7%)
 
 PHY-1001 : Congestion index:
-PHY-1001 : top1  = 55.59(S 82.67, N 154.14, E 63.97, W 59.66, I 0.00, O 0.00)
-PHY-1001 : top5  = 43.52(S 54.32, N 98.74, E 47.49, W 43.90, I 0.00, O 0.00)
-PHY-1001 : top10 = 37.70(S 43.71, N 76.16, E 40.47, W 37.17, I 0.00, O 0.00)
-PHY-1001 : top15 = 33.99(S 37.42, N 64.45, E 36.06, W 33.39, I 0.00, O 0.00)
-PHY-1001 : End Stage 2.7.1.2 | Refresh Congestion; Time: 0.279040s wall, 0.484375s user + 0.000000s system = 0.484375s CPU (173.6%); Memory(MB): used = 382, reserved = 373, peak = 382;
+PHY-1001 : top1  = 52.56(S 80.04, N 132.84, E 71.81, W 64.78, I 0.00, O 0.00)
+PHY-1001 : top5  = 41.11(S 55.26, N 87.43, E 48.98, W 48.18, I 0.00, O 0.00)
+PHY-1001 : top10 = 35.61(S 44.50, N 67.00, E 40.29, W 40.50, I 0.00, O 0.00)
+PHY-1001 : top15 = 32.35(S 38.31, N 56.58, E 35.52, W 35.88, I 0.00, O 0.00)
+PHY-1001 : End Stage 2.7.1.2 | Refresh Congestion; Time: 0.357129s wall, 0.500000s user + 0.000000s system = 0.500000s CPU (140.0%); Memory(MB): used = 380, reserved = 371, peak = 380;
 
 PHY-1001 : Stage 2.7.1.3 | GP Iteration
-PHY-1001 : End Stage 2.7.1.3 | GP Iteration; Time: 0.495587s wall, 1.953125s user + 0.218750s system = 2.171875s CPU (438.2%); Memory(MB): used = 382, reserved = 374, peak = 382;
+PHY-1001 : End Stage 2.7.1.3 | GP Iteration; Time: 0.492091s wall, 1.828125s user + 0.015625s system = 1.843750s CPU (374.7%); Memory(MB): used = 381, reserved = 371, peak = 381;
 
-PHY-3001 : Multithread accelerating rate: 4.36
-PHY-3001 : Final: Len = 328036, Over = 11.1875
-PHY-3001 : End incremental placement;  0.921361s wall, 2.578125s user + 0.234375s system = 2.812500s CPU (305.3%)
+PHY-3001 : Multithread accelerating rate: 3.73
+PHY-3001 : Low accelerating rate: 3.73. This may happen when it is heavy-loaded.
+PHY-3001 : Final: Len = 318867, Over = 18.2188
+PHY-3001 : End incremental placement;  0.978344s wall, 2.468750s user + 0.015625s system = 2.484375s CPU (253.9%)
 
-OPT-1001 : Total overflow 187.19 peak overflow 2.97
+OPT-1001 : Total overflow 190.25 peak overflow 2.34
 RUN-1001 : HFN opt statistic
 RUN-1001 : ------------------------------------------------------
 RUN-1001 :   DriverCell type  |  HFN count  |  Duplicated count  
 RUN-1001 : ------------------------------------------------------
-RUN-1001 :         REG        |     10      |         60         
+RUN-1001 :         REG        |     11      |         68         
 RUN-1001 :        LUT6        |      0      |         0          
-RUN-1001 :        LUT5        |      1      |         5          
-RUN-1001 :        LUT4        |      3      |         19         
+RUN-1001 :        LUT5        |      2      |         11         
+RUN-1001 :        LUT4        |      2      |         14         
 RUN-1001 :        LUT3        |      2      |        106         
-RUN-1001 :        LUT2        |      0      |         0          
-RUN-1001 :        TOTAL       |     16      |        190         
+RUN-1001 :        LUT2        |      2      |         4          
+RUN-1001 :        TOTAL       |     19      |        203         
 RUN-1001 : ------------------------------------------------------
-OPT-1001 : End high-fanout net optimization;  2.283867s wall, 3.906250s user + 0.234375s system = 4.140625s CPU (181.3%)
+OPT-1001 : End high-fanout net optimization;  2.338287s wall, 3.796875s user + 0.015625s system = 3.812500s CPU (163.0%)
 
 OPT-1001 : Update timing in Manhattan mode
-OPT-1001 : End timing update;  0.531280s wall, 0.531250s user + 0.000000s system = 0.531250s CPU (100.0%)
+OPT-1001 : End timing update;  0.516880s wall, 0.500000s user + 0.000000s system = 0.500000s CPU (96.7%)
 
-OPT-1001 : Current memory(MB): used = 382, reserved = 374, peak = 382.
-OPT-1001 : End Stage 2.7.1 | Synthesize High-fanout Net; Time: 2.864294s wall, 4.500000s user + 0.234375s system = 4.734375s CPU (165.3%); Memory(MB): used = 382, reserved = 374, peak = 382;
+OPT-1001 : Current memory(MB): used = 381, reserved = 373, peak = 381.
+OPT-1001 : End Stage 2.7.1 | Synthesize High-fanout Net; Time: 2.901552s wall, 4.343750s user + 0.015625s system = 4.359375s CPU (150.2%); Memory(MB): used = 381, reserved = 373, peak = 381;
 
 OPT-1001 : Stage 2.7.2 | Global Optimization
 OPT-1001 : Start global optimization ...
-OPT-0007 : Start: SWNS -7493 STNS -303197 NUM_FEPS 126
+OPT-0007 : Start: SWNS -7543 STNS -323865 NUM_FEPS 167
 OPT-1001 : Start congestion update ...
 RUN-1001 : Generating global routing grids ...
 PHY-1001 : Generate routing nets ...
-PHY-1001 : Reuse net number 1517/9543.
+PHY-1001 : Reuse net number 1250/9419.
 PHY-1001 : Global iterations in 24 thread ...
-PHY-1002 : len = 380360, over cnt = 1177(3%), over = 2554, worst = 10
-PHY-1002 : len = 395248, over cnt = 821(2%), over = 1440, worst = 9
-PHY-1002 : len = 406936, over cnt = 358(1%), over = 613, worst = 8
-PHY-1002 : len = 412728, over cnt = 132(0%), over = 220, worst = 6
-PHY-1002 : len = 416136, over cnt = 0(0%), over = 0, worst = 0
-PHY-1001 : End global iterations;  0.535636s wall, 0.578125s user + 0.015625s system = 0.593750s CPU (110.8%)
+PHY-1002 : len = 366144, over cnt = 1147(3%), over = 2696, worst = 10
+PHY-1002 : len = 381152, over cnt = 797(2%), over = 1510, worst = 10
+PHY-1002 : len = 395432, over cnt = 331(0%), over = 569, worst = 9
+PHY-1002 : len = 398864, over cnt = 206(0%), over = 362, worst = 9
+PHY-1002 : len = 404056, over cnt = 1(0%), over = 4, worst = 4
+PHY-1001 : End global iterations;  0.486259s wall, 0.578125s user + 0.015625s system = 0.593750s CPU (122.1%)
 
 PHY-1001 : Congestion index:
-PHY-1001 : top1  = 41.15(S 55.69, N 75.00, E 48.47, W 48.99, I 0.00, O 0.00)
-PHY-1001 : top5  = 35.30(S 43.16, N 62.84, E 39.67, W 39.69, I 0.00, O 0.00)
-PHY-1001 : top10 = 32.01(S 36.84, N 55.26, E 34.94, W 34.93, I 0.00, O 0.00)
-PHY-1001 : top15 = 29.82(S 32.86, N 50.03, E 31.86, W 31.84, I 0.00, O 0.00)
-OPT-1001 : End congestion update;  0.619273s wall, 0.671875s user + 0.015625s system = 0.687500s CPU (111.0%)
+PHY-1001 : top1  = 43.78(S 56.64, N 72.84, E 53.32, W 54.72, I 0.00, O 0.00)
+PHY-1001 : top5  = 36.24(S 45.10, N 57.72, E 41.06, W 44.33, I 0.00, O 0.00)
+PHY-1001 : top10 = 32.36(S 37.96, N 49.28, E 35.14, W 38.58, I 0.00, O 0.00)
+PHY-1001 : top15 = 29.79(S 33.84, N 44.18, E 31.51, W 34.88, I 0.00, O 0.00)
+OPT-1001 : End congestion update;  0.572624s wall, 0.656250s user + 0.015625s system = 0.671875s CPU (117.3%)
 
-OPT-0007 : Iter 1: improved SWNS -7493 STNS -302959 NUM_FEPS 124 with 38 cells processed and 2792 slack improved
-OPT-0007 : Iter 2: improved SWNS -7493 STNS -302959 NUM_FEPS 124 with 5 cells processed and 0 slack improved
-OPT-1001 : Overall commit ratio 0.96
-OPT-1001 : End global optimization;  0.678487s wall, 0.718750s user + 0.015625s system = 0.734375s CPU (108.2%)
+OPT-0007 : Iter 1: improved SWNS -7543 STNS -322165 NUM_FEPS 167 with 40 cells processed and 4942 slack improved
+OPT-0007 : Iter 2: improved SWNS -7543 STNS -322165 NUM_FEPS 167 with 8 cells processed and 600 slack improved
+OPT-0007 : Iter 3: improved SWNS -7543 STNS -322165 NUM_FEPS 167 with 2 cells processed and 250 slack improved
+OPT-1001 : Overall commit ratio 1.00
+OPT-1001 : End global optimization;  0.634893s wall, 0.734375s user + 0.015625s system = 0.750000s CPU (118.1%)
 
-OPT-1001 : Current memory(MB): used = 383, reserved = 374, peak = 383.
-OPT-1001 : End Stage 2.7.2 | Global Optimization; Time: 0.884847s wall, 0.921875s user + 0.015625s system = 0.937500s CPU (106.0%); Memory(MB): used = 383, reserved = 374, peak = 383;
+OPT-1001 : Current memory(MB): used = 381, reserved = 373, peak = 381.
+OPT-1001 : End Stage 2.7.2 | Global Optimization; Time: 0.928736s wall, 0.984375s user + 0.015625s system = 1.000000s CPU (107.7%); Memory(MB): used = 381, reserved = 373, peak = 381;
 
-OPT-0007 : End flow prepack: SWNS -7493 STNS -302959 NUM_FEPS 124
-OPT-1001 : End physical optimization;  3.762005s wall, 5.437500s user + 0.250000s system = 5.687500s CPU (151.2%)
+OPT-0007 : End flow prepack: SWNS -7543 STNS -322165 NUM_FEPS 167
+OPT-1001 : End physical optimization;  3.841620s wall, 5.343750s user + 0.031250s system = 5.375000s CPU (139.9%)
 
-PHY-1001 : End Stage 2.7 | Optimize Design; Time: 3.763076s wall, 5.437500s user + 0.250000s system = 5.687500s CPU (151.1%); Memory(MB): used = 383, reserved = 374, peak = 383;
+PHY-1001 : End Stage 2.7 | Optimize Design; Time: 3.842396s wall, 5.343750s user + 0.031250s system = 5.375000s CPU (139.9%); Memory(MB): used = 381, reserved = 373, peak = 381;
 
 PHY-1001 : Stage 2.8 | Place Packing
 PHY-1001 : Stage 2.8.1 | Packing
 SYN-4007 : Packing 0 MUX to BLE ...
 SYN-4008 : Packed 0 MUX and 0 SEQ to BLE.
-SYN-4007 : Packing 4608 LUT to BLE ...
-SYN-4008 : Packed 4608 LUT and 2822 SEQ to BLE.
-SYN-4003 : Packing 1999 remaining SEQ's ...
-SYN-4005 : Packed 1172 SEQ with LUT/SLICE
-SYN-4006 : 732 single LUT's are left
-SYN-4006 : 827 single SEQ's are left
-SYN-4011 : Packing model "UDP_Example_Top" (AL_USER_NORMAL) with 5435/6220 primitive instances ...
+SYN-4007 : Packing 4555 LUT to BLE ...
+SYN-4008 : Packed 4555 LUT and 2824 SEQ to BLE.
+SYN-4003 : Packing 2007 remaining SEQ's ...
+SYN-4005 : Packed 1173 SEQ with LUT/SLICE
+SYN-4006 : 691 single LUT's are left
+SYN-4006 : 834 single SEQ's are left
+SYN-4011 : Packing model "UDP_Example_Top" (AL_USER_NORMAL) with 5389/6175 primitive instances ...
 PHY-1001 : Populate physical database on model UDP_Example_Top.
-RUN-1001 : There are total 3866 instances
-RUN-1001 : 1852 mslices, 1853 lslices, 101 pads, 46 brams, 0 dsps
-RUN-1001 : There are total 8748 nets
-RUN-1001 : 5402 nets have 2 pins
-RUN-1001 : 2276 nets have [3 - 5] pins
-RUN-1001 : 545 nets have [6 - 10] pins
-RUN-1001 : 339 nets have [11 - 20] pins
-RUN-1001 : 175 nets have [21 - 99] pins
+RUN-1001 : There are total 3828 instances
+RUN-1001 : 1834 mslices, 1833 lslices, 101 pads, 46 brams, 0 dsps
+RUN-1001 : There are total 8699 nets
+RUN-1001 : 5265 nets have 2 pins
+RUN-1001 : 2376 nets have [3 - 5] pins
+RUN-1001 : 535 nets have [6 - 10] pins
+RUN-1001 : 341 nets have [11 - 20] pins
+RUN-1001 : 171 nets have [21 - 99] pins
 RUN-1001 : 11 nets have 100+ pins
 PHY-3001 : Target density is 45%
 RUN-1002 : start command "start_timer"
@@ -381,98 +383,100 @@ USR-1002 : Derived clock:  create_generated_clock -name {t3_sdram/u0_clk/pll_ins
 8.000000
 USR-8130 CRITICAL-WARNING: No clock match the pattern: u_clk_gen/u_pll_0/pll_inst.clkc\[3\].
 USR-8124 CRITICAL-WARNING: Rename_clock: please specify object list.
-USR-8159 CRITICAL-WARNING: Command rename_clock -name {pll_inst_25M} [get_clocks {u_clk_gen/u_pll_0/pll_inst.clkc[3]}] in D:/Anlogic/Project/test2/constraints/UDP.sdc(8) fails.
-PHY-1001 : End Stage 2.8.1 | Packing; Time: 1.769675s wall, 1.734375s user + 0.015625s system = 1.750000s CPU (98.9%); Memory(MB): used = 385, reserved = 375, peak = 385;
+USR-8159 CRITICAL-WARNING: Command rename_clock -name {pll_inst_25M} [get_clocks {u_clk_gen/u_pll_0/pll_inst.clkc[3]}] in D:/Anlogic/Project/anlogic_test2/constraints/UDP.sdc(8) fails.
+PHY-1001 : End Stage 2.8.1 | Packing; Time: 1.843656s wall, 1.796875s user + 0.031250s system = 1.828125s CPU (99.2%); Memory(MB): used = 382, reserved = 373, peak = 382;
 
 PHY-1001 : Stage 2.8.2 | Post Pack GP
 PHY-3001 : Target density is 44%
 PHY-3001 : Cell area utilization is 44%
-PHY-3001 : After packing: Len = 328566, Over = 45.25
+PHY-3001 : After packing: Len = 319991, Over = 57.75
 PHY-3001 : Target density is 44%
 PHY-1001 : Stage 2.8.2.1 | Update Timing
-PHY-1001 : SWNS: -7593, STNS: -300468, FEP: 116
-PHY-1001 : End Stage 2.8.2.1 | Update Timing; Time: 0.041514s wall, 0.046875s user + 0.000000s system = 0.046875s CPU (112.9%); Memory(MB): used = 385, reserved = 375, peak = 385;
+PHY-1001 : SWNS: -7493, STNS: -315384, FEP: 134
+PHY-1001 : End Stage 2.8.2.1 | Update Timing; Time: 0.050125s wall, 0.062500s user + 0.000000s system = 0.062500s CPU (124.7%); Memory(MB): used = 382, reserved = 373, peak = 382;
 
 PHY-1001 : Stage 2.8.2.2 | Refresh Congestion
 RUN-1001 : Generating global routing grids ...
 PHY-1001 : Generate routing nets ...
-PHY-1001 : Reuse net number 3267/7530.
+PHY-1001 : Reuse net number 3313/7394.
 PHY-1001 : Global iterations in 24 thread ...
-PHY-1002 : len = 400704, over cnt = 729(2%), over = 1221, worst = 8
-PHY-1002 : len = 407624, over cnt = 393(1%), over = 595, worst = 6
-PHY-1002 : len = 411848, over cnt = 215(0%), over = 310, worst = 5
-PHY-1002 : len = 415496, over cnt = 58(0%), over = 76, worst = 3
-PHY-1002 : len = 416296, over cnt = 1(0%), over = 1, worst = 1
-PHY-1001 : End global iterations;  0.429112s wall, 0.437500s user + 0.000000s system = 0.437500s CPU (102.0%)
+PHY-1002 : len = 388168, over cnt = 699(1%), over = 1200, worst = 9
+PHY-1002 : len = 393792, over cnt = 430(1%), over = 661, worst = 7
+PHY-1002 : len = 399424, over cnt = 189(0%), over = 280, worst = 7
+PHY-1002 : len = 401824, over cnt = 78(0%), over = 108, worst = 5
+PHY-1002 : len = 403776, over cnt = 0(0%), over = 0, worst = 0
+PHY-1001 : End global iterations;  0.336200s wall, 0.390625s user + 0.000000s system = 0.390625s CPU (116.2%)
 
 PHY-1001 : Congestion index:
-PHY-1001 : top1  = 44.39(S 59.57, N 74.05, E 49.29, W 50.69, I 0.00, O 0.00)
-PHY-1001 : top5  = 35.69(S 43.86, N 61.58, E 38.56, W 39.49, I 0.00, O 0.00)
-PHY-1001 : top10 = 31.96(S 36.63, N 53.53, E 33.62, W 34.51, I 0.00, O 0.00)
-PHY-1001 : top15 = 29.52(S 32.39, N 48.00, E 30.51, W 31.32, I 0.00, O 0.00)
-PHY-1001 : End Stage 2.8.2.2 | Refresh Congestion; Time: 0.523510s wall, 0.546875s user + 0.000000s system = 0.546875s CPU (104.5%); Memory(MB): used = 385, reserved = 375, peak = 385;
+PHY-1001 : top1  = 43.53(S 55.52, N 73.45, E 49.64, W 54.31, I 0.00, O 0.00)
+PHY-1001 : top5  = 35.83(S 43.59, N 58.12, E 39.81, W 42.86, I 0.00, O 0.00)
+PHY-1001 : top10 = 31.85(S 37.24, N 49.02, E 34.22, W 36.90, I 0.00, O 0.00)
+PHY-1001 : top15 = 29.25(S 33.10, N 43.61, E 30.77, W 33.25, I 0.00, O 0.00)
+PHY-1001 : End Stage 2.8.2.2 | Refresh Congestion; Time: 0.439046s wall, 0.468750s user + 0.000000s system = 0.468750s CPU (106.8%); Memory(MB): used = 382, reserved = 373, peak = 382;
 
 PHY-1001 : Stage 2.8.2.3 | GP Iteration
-PHY-1001 : End Stage 2.8.2.3 | GP Iteration; Time: 0.352051s wall, 1.437500s user + 0.234375s system = 1.671875s CPU (474.9%); Memory(MB): used = 385, reserved = 375, peak = 385;
+PHY-1001 : End Stage 2.8.2.3 | GP Iteration; Time: 0.364431s wall, 1.250000s user + 0.093750s system = 1.343750s CPU (368.7%); Memory(MB): used = 382, reserved = 373, peak = 382;
 
-PHY-3001 : Multithread accelerating rate: 4.74
-PHY-1001 : End Stage 2.8.2 | Post Pack GP; Time: 0.922072s wall, 2.031250s user + 0.234375s system = 2.265625s CPU (245.7%); Memory(MB): used = 385, reserved = 375, peak = 385;
+PHY-3001 : Multithread accelerating rate: 3.67
+PHY-3001 : Low accelerating rate: 3.67. This may happen when it is heavy-loaded.
+PHY-1001 : End Stage 2.8.2 | Post Pack GP; Time: 0.859656s wall, 1.781250s user + 0.093750s system = 1.875000s CPU (218.1%); Memory(MB): used = 382, reserved = 373, peak = 382;
 
-PHY-1001 : End Stage 2.8 | Place Packing; Time: 2.691869s wall, 3.765625s user + 0.250000s system = 4.015625s CPU (149.2%); Memory(MB): used = 385, reserved = 375, peak = 385;
+PHY-1001 : End Stage 2.8 | Place Packing; Time: 2.703406s wall, 3.578125s user + 0.125000s system = 3.703125s CPU (137.0%); Memory(MB): used = 382, reserved = 373, peak = 382;
 
 PHY-1001 : Stage 2.9 | Legalization
-PHY-3001 : Before Legalized: Len = 374971
-PHY-3001 : After Legalized: Len = 394957, Over = 0
-PHY-1001 : End Stage 2.9 | Legalization; Time: 0.008465s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (184.6%); Memory(MB): used = 385, reserved = 375, peak = 385;
+PHY-3001 : Before Legalized: Len = 376457
+PHY-3001 : After Legalized: Len = 395812, Over = 0
+PHY-1001 : End Stage 2.9 | Legalization; Time: 0.007666s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (203.8%); Memory(MB): used = 382, reserved = 373, peak = 382;
 
 PHY-1001 : Stage 2.10 | Global Placement Step 3
-PHY-3001 : Target density is 44%
+PHY-3001 : Target density is 43%
 PHY-1001 : Stage 2.10.1 | Update Timing
-PHY-1001 : SWNS: -7543, STNS: -299999, FEP: 110
-PHY-1001 : End Stage 2.10.1 | Update Timing; Time: 0.461622s wall, 0.468750s user + 0.000000s system = 0.468750s CPU (101.5%); Memory(MB): used = 385, reserved = 376, peak = 385;
+PHY-1001 : SWNS: -7493, STNS: -312170, FEP: 129
+PHY-1001 : End Stage 2.10.1 | Update Timing; Time: 0.439347s wall, 0.437500s user + 0.000000s system = 0.437500s CPU (99.6%); Memory(MB): used = 383, reserved = 374, peak = 383;
 
 PHY-1001 : Stage 2.10.2 | Refresh Congestion
 RUN-1001 : Generating global routing grids ...
 PHY-1001 : Generate routing nets ...
-PHY-1001 : Reuse net number 237/7973.
+PHY-1001 : Reuse net number 189/7847.
 PHY-1001 : Global iterations in 24 thread ...
-PHY-1002 : len = 463296, over cnt = 912(2%), over = 1613, worst = 7
-PHY-1002 : len = 471840, over cnt = 594(1%), over = 941, worst = 7
-PHY-1002 : len = 480112, over cnt = 246(0%), over = 383, worst = 7
-PHY-1002 : len = 482232, over cnt = 137(0%), over = 222, worst = 7
-PHY-1002 : len = 486448, over cnt = 0(0%), over = 0, worst = 0
-PHY-1001 : End global iterations;  0.568791s wall, 0.625000s user + 0.000000s system = 0.625000s CPU (109.9%)
+PHY-1002 : len = 460592, over cnt = 850(2%), over = 1588, worst = 9
+PHY-1002 : len = 470256, over cnt = 477(1%), over = 787, worst = 9
+PHY-1002 : len = 477560, over cnt = 188(0%), over = 307, worst = 7
+PHY-1002 : len = 481304, over cnt = 60(0%), over = 82, worst = 4
+PHY-1002 : len = 482200, over cnt = 2(0%), over = 2, worst = 1
+PHY-1001 : End global iterations;  0.501924s wall, 0.515625s user + 0.015625s system = 0.531250s CPU (105.8%)
 
 PHY-1001 : Congestion index:
-PHY-1001 : top1  = 44.17(S 55.09, N 77.50, E 52.24, W 53.02, I 0.00, O 0.00)
-PHY-1001 : top5  = 38.04(S 43.37, N 64.76, E 42.07, W 41.83, I 0.00, O 0.00)
-PHY-1001 : top10 = 34.54(S 37.39, N 57.07, E 37.09, W 36.42, I 0.00, O 0.00)
-PHY-1001 : top15 = 32.10(S 33.60, N 51.75, E 33.88, W 33.12, I 0.00, O 0.00)
-PHY-1001 : End Stage 2.10.2 | Refresh Congestion; Time: 0.669036s wall, 0.718750s user + 0.000000s system = 0.718750s CPU (107.4%); Memory(MB): used = 391, reserved = 382, peak = 391;
+PHY-1001 : top1  = 44.75(S 56.57, N 70.34, E 50.61, W 52.67, I 0.00, O 0.00)
+PHY-1001 : top5  = 37.50(S 44.83, N 59.64, E 40.97, W 43.35, I 0.00, O 0.00)
+PHY-1001 : top10 = 33.76(S 39.07, N 52.17, E 35.62, W 38.01, I 0.00, O 0.00)
+PHY-1001 : top15 = 31.46(S 35.68, N 46.77, E 32.30, W 34.76, I 0.00, O 0.00)
+PHY-1001 : End Stage 2.10.2 | Refresh Congestion; Time: 0.600842s wall, 0.609375s user + 0.015625s system = 0.625000s CPU (104.0%); Memory(MB): used = 389, reserved = 380, peak = 389;
 
 PHY-1001 : Stage 2.10.3 | GP Iteration
-PHY-1001 : End Stage 2.10.3 | GP Iteration; Time: 0.132352s wall, 0.750000s user + 0.062500s system = 0.812500s CPU (613.9%); Memory(MB): used = 391, reserved = 382, peak = 391;
+PHY-1001 : End Stage 2.10.3 | GP Iteration; Time: 0.265055s wall, 0.546875s user + 0.031250s system = 0.578125s CPU (218.1%); Memory(MB): used = 389, reserved = 380, peak = 389;
 
-PHY-3001 : Multithread accelerating rate: 6.09
-PHY-1001 : End Stage 2.10 | Global Placement Step 3; Time: 1.275089s wall, 1.937500s user + 0.062500s system = 2.000000s CPU (156.9%); Memory(MB): used = 391, reserved = 382, peak = 391;
+PHY-3001 : Multithread accelerating rate: 2.17
+PHY-3001 : Low accelerating rate: 2.17. This may happen when it is heavy-loaded.
+PHY-1001 : End Stage 2.10 | Global Placement Step 3; Time: 1.317508s wall, 1.609375s user + 0.046875s system = 1.656250s CPU (125.7%); Memory(MB): used = 389, reserved = 380, peak = 389;
 
 PHY-1001 : Stage 2.11 | Final Legalization
-PHY-3001 : Before Legalized: Len = 347577
-PHY-3001 : After Legalized: Len = 356564, Over = 0
-PHY-1001 : End Stage 2.11 | Final Legalization; Time: 0.006651s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (234.9%); Memory(MB): used = 391, reserved = 382, peak = 391;
+PHY-3001 : Before Legalized: Len = 372767
+PHY-3001 : After Legalized: Len = 380378, Over = 0
+PHY-1001 : End Stage 2.11 | Final Legalization; Time: 0.007239s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 389, reserved = 380, peak = 389;
 
-PHY-1001 : End Stage 2 | Global Placement; Time: 12.242191s wall, 19.390625s user + 2.625000s system = 22.015625s CPU (179.8%); Memory(MB): used = 391, reserved = 382, peak = 391;
+PHY-1001 : End Stage 2 | Global Placement; Time: 13.201743s wall, 19.531250s user + 3.375000s system = 22.906250s CPU (173.5%); Memory(MB): used = 389, reserved = 380, peak = 389;
 
 PHY-1001 : Stage 3 | Detailed Placement
 PHY-1001 : Stage 3.1 | SLICE Detailed Placement
 PHY-1001 : Stage 3.1.1 | Spreading
-PHY-3001 : Spreading special nets. 69 overflows in 2952 tiles.
-PHY-3001 : End spreading;  0.011246s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (138.9%)
+PHY-3001 : Spreading special nets. 79 overflows in 2952 tiles.
+PHY-3001 : End spreading;  0.011310s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%)
 
-PHY-1001 : End Stage 3.1.1 | Spreading; Time: 0.011332s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (137.9%); Memory(MB): used = 392, reserved = 383, peak = 392;
+PHY-1001 : End Stage 3.1.1 | Spreading; Time: 0.011352s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 389, reserved = 381, peak = 389;
 
-PHY-3001 : Final: Len = 358010, Over = 0
-PHY-1001 : End Stage 3.1 | SLICE Detailed Placement; Time: 0.483732s wall, 0.484375s user + 0.000000s system = 0.484375s CPU (100.1%); Memory(MB): used = 392, reserved = 383, peak = 392;
+PHY-3001 : Final: Len = 381646, Over = 0
+PHY-1001 : End Stage 3.1 | SLICE Detailed Placement; Time: 0.456192s wall, 0.437500s user + 0.000000s system = 0.437500s CPU (95.9%); Memory(MB): used = 389, reserved = 381, peak = 389;
 
 PHY-3001 : BANK 5 DIFFRESISTOR:NONE VOD:350M VCM:1.2
 PHY-3001 : End Detailed Place; 
@@ -485,20 +489,20 @@ OPT-1001 : Clean unloaded insts before merging registers
 PHY-1001 : Populate physical database on model UDP_Example_Top.
 PHY-1001 : Populate physical database on model UDP_Example_Top.
 OPT-1001 : Total overflow 0.00 peak overflow 0.00
-OPT-1001 : End optimize duplicated nets. Total 93 instances are merged and 1395 sinks are reconnected,  0.068325s wall, 0.062500s user + 0.000000s system = 0.062500s CPU (91.5%)
+OPT-1001 : End optimize duplicated nets. Total 103 instances are merged and 1440 sinks are reconnected,  0.059022s wall, 0.046875s user + 0.000000s system = 0.046875s CPU (79.4%)
 
-OPT-1001 : End high-fanout net optimization;  0.068539s wall, 0.062500s user + 0.000000s system = 0.062500s CPU (91.2%)
+OPT-1001 : End high-fanout net optimization;  0.059179s wall, 0.046875s user + 0.000000s system = 0.046875s CPU (79.2%)
 
 OPT-1001 : Update timing in Manhattan mode
 RUN-1002 : start command "start_timer"
-OPT-1001 : End timing update;  0.777197s wall, 0.781250s user + 0.000000s system = 0.781250s CPU (100.5%)
+OPT-1001 : End timing update;  0.736851s wall, 0.734375s user + 0.000000s system = 0.734375s CPU (99.7%)
 
-OPT-1001 : Current memory(MB): used = 392, reserved = 383, peak = 392.
-OPT-1001 : End Stage 3.2.1 | Physical Optimization; Time: 0.890234s wall, 0.890625s user + 0.000000s system = 0.890625s CPU (100.0%); Memory(MB): used = 392, reserved = 383, peak = 392;
+OPT-1001 : Current memory(MB): used = 390, reserved = 381, peak = 390.
+OPT-1001 : End Stage 3.2.1 | Physical Optimization; Time: 0.837626s wall, 0.812500s user + 0.000000s system = 0.812500s CPU (97.0%); Memory(MB): used = 390, reserved = 381, peak = 390;
 
 OPT-1001 : Stage 3.2.2 | Synthesize High-fanout Net
 OPT-1001 : Start high-fanout net optimization in post-pack flow with medium effort ...
-OPT-1001 : Start: SWNS -7543 STNS -299680 NUM_FEPS 109
+OPT-1001 : Start: SWNS -7543 STNS -311249 NUM_FEPS 130
 OPT-1001 : Total overflow 0.00 peak overflow 0.00
 PHY-1001 : Populate physical database on model UDP_Example_Top.
 OPT-1001 : 9 high-fanout net processed.
@@ -509,98 +513,98 @@ RUN-1001 :   DriverCell type  |  HFN count  |  Duplicated count
 RUN-1001 : ------------------------------------------------------
 RUN-1001 :       LSLICE       |      0      |         0          
 RUN-1001 :       MSLICE       |      0      |         0          
-RUN-1001 :        OTHER       |      9      |         36         
-RUN-1001 :        TOTAL       |      9      |         36         
+RUN-1001 :        OTHER       |      9      |         41         
+RUN-1001 :        TOTAL       |      9      |         41         
 RUN-1001 : ------------------------------------------------------
-OPT-1001 : End high-fanout net optimization;  0.339400s wall, 0.328125s user + 0.000000s system = 0.328125s CPU (96.7%)
+OPT-1001 : End high-fanout net optimization;  0.301735s wall, 0.296875s user + 0.000000s system = 0.296875s CPU (98.4%)
 
-OPT-1001 : Current memory(MB): used = 392, reserved = 383, peak = 392.
-OPT-1001 : End Stage 3.2.2 | Synthesize High-fanout Net; Time: 0.386679s wall, 0.375000s user + 0.000000s system = 0.375000s CPU (97.0%); Memory(MB): used = 392, reserved = 383, peak = 392;
+OPT-1001 : Current memory(MB): used = 390, reserved = 381, peak = 390.
+OPT-1001 : End Stage 3.2.2 | Synthesize High-fanout Net; Time: 0.349639s wall, 0.359375s user + 0.000000s system = 0.359375s CPU (102.8%); Memory(MB): used = 390, reserved = 381, peak = 390;
 
 OPT-1001 : Stage 3.2.3 | Optimize Path
 OPT-1001 : Start path based optimization ...
-OPT-0007 : Start: SWNS -7543 STNS -299680 NUM_FEPS 109 with mode 0
+OPT-0007 : Start: SWNS -7543 STNS -311249 NUM_FEPS 130 with mode 0
 OPT-1001 : Start congestion update ...
 RUN-1001 : Generating global routing grids ...
 PHY-1001 : Generate routing nets ...
-PHY-1001 : Reuse net number 1611/7823.
+PHY-1001 : Reuse net number 2130/7784.
 PHY-1001 : Global iterations in 24 thread ...
-PHY-1002 : len = 426184, over cnt = 846(2%), over = 1426, worst = 8
-PHY-1002 : len = 434656, over cnt = 439(1%), over = 644, worst = 7
-PHY-1002 : len = 438600, over cnt = 213(0%), over = 323, worst = 7
-PHY-1002 : len = 440232, over cnt = 141(0%), over = 205, worst = 6
-PHY-1002 : len = 443576, over cnt = 0(0%), over = 0, worst = 0
-PHY-1001 : End global iterations;  0.495245s wall, 0.562500s user + 0.015625s system = 0.578125s CPU (116.7%)
+PHY-1002 : len = 451928, over cnt = 814(2%), over = 1372, worst = 8
+PHY-1002 : len = 460400, over cnt = 395(1%), over = 594, worst = 8
+PHY-1002 : len = 463312, over cnt = 236(0%), over = 353, worst = 6
+PHY-1002 : len = 465944, over cnt = 121(0%), over = 179, worst = 4
+PHY-1002 : len = 468272, over cnt = 4(0%), over = 4, worst = 1
+PHY-1001 : End global iterations;  0.442543s wall, 0.515625s user + 0.015625s system = 0.531250s CPU (120.0%)
 
 PHY-1001 : Congestion index:
-PHY-1001 : top1  = 42.70(S 54.31, N 73.19, E 49.75, W 50.45, I 0.00, O 0.00)
-PHY-1001 : top5  = 35.68(S 41.98, N 61.79, E 39.10, W 40.13, I 0.00, O 0.00)
-PHY-1001 : top10 = 31.99(S 36.26, N 54.53, E 33.98, W 34.88, I 0.00, O 0.00)
-PHY-1001 : top15 = 29.82(S 32.74, N 49.38, E 30.86, W 31.61, I 0.00, O 0.00)
-OPT-1001 : End congestion update;  0.600133s wall, 0.656250s user + 0.015625s system = 0.671875s CPU (112.0%)
+PHY-1001 : top1  = 43.46(S 55.52, N 73.02, E 48.90, W 52.93, I 0.00, O 0.00)
+PHY-1001 : top5  = 35.38(S 44.03, N 59.95, E 38.56, W 41.75, I 0.00, O 0.00)
+PHY-1001 : top10 = 31.94(S 38.19, N 51.71, E 33.62, W 36.30, I 0.00, O 0.00)
+PHY-1001 : top15 = 29.81(S 34.61, N 46.56, E 30.60, W 33.00, I 0.00, O 0.00)
+OPT-1001 : End congestion update;  0.565252s wall, 0.609375s user + 0.015625s system = 0.625000s CPU (110.6%)
 
 PHY-3001 : Start incremental legalization ...
 PHY-1001 : Populate physical database on model UDP_Example_Top.
 PHY-7002 CRITICAL-WARNING: Instance t3_sdram/sdram location (12, 12) is not honored. Cell's initial location is not legal at the beginning of ECO placement, and will be moved during placement. Please verify user location constraints through the adc file.
-PHY-3001 : Target density is 38%
-PHY-3001 : Target density is 45%
-PHY-3001 : Initial: Len = 375482, Over = 0
-PHY-3001 : End spreading;  0.013249s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (117.9%)
+PHY-3001 : Target density is 37%
+PHY-3001 : Target density is 44%
+PHY-3001 : Initial: Len = 401171, Over = 0
+PHY-3001 : End spreading;  0.009852s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%)
 
-PHY-3001 : Final: Len = 375482, Over = 0
-PHY-3001 : End incremental legalization;  0.074566s wall, 0.171875s user + 0.000000s system = 0.171875s CPU (230.5%)
+PHY-3001 : Final: Len = 401171, Over = 0
+PHY-3001 : End incremental legalization;  0.070060s wall, 0.062500s user + 0.000000s system = 0.062500s CPU (89.2%)
 
-OPT-0007 : Iter 1: improved SWNS -7543 STNS -299680 NUM_FEPS 109 with 163(766) cells and 902(902) paths processed with 78461 slack improved, crit_thod: 1957 ratio: 1.00(163/163) rt: 0.4s
-OPT-0007 : Iter 2: improved SWNS -7543 STNS -299680 NUM_FEPS 109 with 0(0) cells and 0(0) paths processed with 0 slack improved, crit_thod: 1960 ratio: -1.00(0/0) rt: 0.0s
-OPT-1001 : End path based optimization;  0.961585s wall, 1.125000s user + 0.015625s system = 1.140625s CPU (118.6%)
+OPT-0007 : Iter 1: improved SWNS -7543 STNS -311249 NUM_FEPS 130 with 216(3230) cells and 1813(1813) paths processed with 55096 slack improved, crit_thod: 2110 ratio: 1.00(216/216) rt: 0.4s
+OPT-0007 : Iter 2: improved SWNS -7543 STNS -311249 NUM_FEPS 130 with 0(0) cells and 0(0) paths processed with 0 slack improved, crit_thod: 2135 ratio: -1.00(0/0) rt: 0.0s
+OPT-1001 : End path based optimization;  1.006620s wall, 1.046875s user + 0.015625s system = 1.062500s CPU (105.6%)
 
 OPT-1001 : Update timing in Manhattan mode
-OPT-1001 : End timing update;  0.466070s wall, 0.468750s user + 0.000000s system = 0.468750s CPU (100.6%)
+OPT-1001 : End timing update;  0.445507s wall, 0.437500s user + 0.000000s system = 0.437500s CPU (98.2%)
 
-OPT-1001 : Current memory(MB): used = 396, reserved = 386, peak = 396.
-OPT-1001 : End Stage 3.2.3 | Optimize Path; Time: 1.475569s wall, 1.640625s user + 0.015625s system = 1.656250s CPU (112.2%); Memory(MB): used = 396, reserved = 386, peak = 396;
+OPT-1001 : Current memory(MB): used = 394, reserved = 385, peak = 394.
+OPT-1001 : End Stage 3.2.3 | Optimize Path; Time: 1.495590s wall, 1.531250s user + 0.015625s system = 1.546875s CPU (103.4%); Memory(MB): used = 394, reserved = 385, peak = 394;
 
 OPT-1001 : Stage 3.2.4 | Optimize Duplicated Nets
-OPT-1001 : Start: WNS -6643 TNS -296330 NUM_FEPS 82
+OPT-1001 : Start: WNS -6643 TNS -303694 NUM_FEPS 115
 OPT-1001 : Clean unloaded insts before merging registers
 PHY-1001 : Populate physical database on model UDP_Example_Top.
 PHY-1001 : Populate physical database on model UDP_Example_Top.
 OPT-1001 : Total overflow 0.00 peak overflow 0.00
-OPT-1001 : End optimize duplicated nets. Total 5 instances are merged and 868 sinks are reconnected,  0.158998s wall, 0.156250s user + 0.000000s system = 0.156250s CPU (98.3%)
+OPT-1001 : End optimize duplicated nets. Total 7 instances are merged and 745 sinks are reconnected,  0.144570s wall, 0.156250s user + 0.000000s system = 0.156250s CPU (108.1%)
 
 OPT-1001 : Update timing in Manhattan mode
 RUN-1002 : start command "start_timer"
-OPT-1001 : End timing update;  0.816075s wall, 0.796875s user + 0.000000s system = 0.796875s CPU (97.6%)
+OPT-1001 : End timing update;  0.748448s wall, 0.687500s user + 0.015625s system = 0.703125s CPU (93.9%)
 
-OPT-1001 : Current memory(MB): used = 396, reserved = 386, peak = 396.
-OPT-1001 : End Stage 3.2.4 | Optimize Duplicated Nets; Time: 1.024834s wall, 1.000000s user + 0.015625s system = 1.015625s CPU (99.1%); Memory(MB): used = 396, reserved = 386, peak = 396;
+OPT-1001 : Current memory(MB): used = 394, reserved = 385, peak = 394.
+OPT-1001 : End Stage 3.2.4 | Optimize Duplicated Nets; Time: 0.936764s wall, 0.890625s user + 0.015625s system = 0.906250s CPU (96.7%); Memory(MB): used = 394, reserved = 385, peak = 394;
 
 OPT-1001 : Stage 3.2.5 | Swap Pins
 OPT-1001 : Start pin optimization...
 OPT-1001 : skip pin optimization...
-OPT-1001 : Current memory(MB): used = 396, reserved = 386, peak = 396.
-OPT-1001 : End Stage 3.2.5 | Swap Pins; Time: 0.047858s wall, 0.046875s user + 0.000000s system = 0.046875s CPU (97.9%); Memory(MB): used = 396, reserved = 386, peak = 396;
+OPT-1001 : Current memory(MB): used = 394, reserved = 385, peak = 394.
+OPT-1001 : End Stage 3.2.5 | Swap Pins; Time: 0.043666s wall, 0.046875s user + 0.000000s system = 0.046875s CPU (107.3%); Memory(MB): used = 394, reserved = 385, peak = 394;
 
-OPT-0007 : End flow postpack: SWNS -6643 STNS -295431 NUM_FEPS 81
+OPT-0007 : End flow postpack: SWNS -6643 STNS -301599 NUM_FEPS 114
 RUN-1001 : Generating global routing grids ...
 PHY-1001 : Generate routing nets ...
-PHY-1001 : Reuse net number 7342/7828.
+PHY-1001 : Reuse net number 7078/7777.
 PHY-1001 : Global iterations in 24 thread ...
-PHY-1002 : len = 460632, over cnt = 147(0%), over = 194, worst = 5
-PHY-1002 : len = 462216, over cnt = 55(0%), over = 59, worst = 4
-PHY-1002 : len = 462752, over cnt = 23(0%), over = 23, worst = 1
-PHY-1002 : len = 462864, over cnt = 8(0%), over = 8, worst = 1
-PHY-1002 : len = 462920, over cnt = 0(0%), over = 0, worst = 0
-PHY-1001 : End global iterations;  0.132819s wall, 0.125000s user + 0.015625s system = 0.140625s CPU (105.9%)
+PHY-1002 : len = 491000, over cnt = 145(0%), over = 190, worst = 4
+PHY-1002 : len = 491776, over cnt = 80(0%), over = 102, worst = 4
+PHY-1002 : len = 492904, over cnt = 16(0%), over = 21, worst = 3
+PHY-1002 : len = 493104, over cnt = 7(0%), over = 7, worst = 1
+PHY-1002 : len = 493184, over cnt = 0(0%), over = 0, worst = 0
+PHY-1001 : End global iterations;  0.110449s wall, 0.125000s user + 0.000000s system = 0.125000s CPU (113.2%)
 
 PHY-1001 : Congestion index:
-PHY-1001 : top1  = 43.57(S 55.17, N 73.62, E 51.04, W 51.64, I 0.00, O 0.00)
-PHY-1001 : top5  = 36.75(S 42.58, N 62.21, E 40.81, W 41.09, I 0.00, O 0.00)
-PHY-1001 : top10 = 33.04(S 36.77, N 55.18, E 35.45, W 35.62, I 0.00, O 0.00)
-PHY-1001 : top15 = 30.73(S 33.20, N 49.97, E 32.33, W 32.40, I 0.00, O 0.00)
+PHY-1001 : top1  = 43.84(S 55.00, N 73.10, E 51.55, W 53.75, I 0.00, O 0.00)
+PHY-1001 : top5  = 36.09(S 43.98, N 59.86, E 40.30, W 43.11, I 0.00, O 0.00)
+PHY-1001 : top10 = 32.64(S 38.25, N 51.79, E 35.04, W 37.58, I 0.00, O 0.00)
+PHY-1001 : top15 = 30.47(S 34.76, N 46.83, E 31.93, W 34.17, I 0.00, O 0.00)
 RUN-1001 : QoR Analysis:
-OPT-0007 :   SWNS -6643 STNS -295431 NUM_FEPS 81
-RUN-1001 :   No local congestion issue, and most congested 1% tile average routing util is 43.068966
+OPT-0007 :   SWNS -6643 STNS -301599 NUM_FEPS 114
+RUN-1001 :   No local congestion issue, and most congested 1% tile average routing util is 43.482759
 RUN-1001 :   Top critical paths
 RUN-1001 :       #1 path slack -6643ps with logic level 2 
 RUN-1001 :       #2 path slack -6643ps with logic level 2 
@@ -610,28 +614,28 @@ RUN-1001 :       #5 path slack -6593ps with logic level 2
 RUN-1001 :       #6 path slack -6593ps with logic level 2 
 RUN-1001 :       #7 path slack -6543ps with logic level 2 
 RUN-1001 :       #8 path slack -6543ps with logic level 2 
-RUN-1001 :   0 HFN exist on timing critical paths out of 8685 nets
-RUN-1001 :   0 long nets exist on timing critical paths out of 8685 nets
-OPT-1001 : End physical optimization;  4.122643s wall, 4.218750s user + 0.046875s system = 4.265625s CPU (103.5%)
+RUN-1001 :   0 HFN exist on timing critical paths out of 8622 nets
+RUN-1001 :   0 long nets exist on timing critical paths out of 8622 nets
+OPT-1001 : End physical optimization;  3.916939s wall, 3.906250s user + 0.031250s system = 3.937500s CPU (100.5%)
 
-PHY-1001 : End Stage 3.2 | Optimize Design; Time: 4.122701s wall, 4.218750s user + 0.046875s system = 4.265625s CPU (103.5%); Memory(MB): used = 396, reserved = 386, peak = 396;
+PHY-1001 : End Stage 3.2 | Optimize Design; Time: 3.916997s wall, 3.906250s user + 0.031250s system = 3.937500s CPU (100.5%); Memory(MB): used = 394, reserved = 385, peak = 394;
 
-PHY-1001 : End Stage 3 | Detailed Placement; Time: 4.610723s wall, 4.703125s user + 0.046875s system = 4.750000s CPU (103.0%); Memory(MB): used = 396, reserved = 386, peak = 396;
+PHY-1001 : End Stage 3 | Detailed Placement; Time: 4.377472s wall, 4.343750s user + 0.031250s system = 4.375000s CPU (99.9%); Memory(MB): used = 394, reserved = 385, peak = 394;
 
 PHY-1001 : Stage 4 | Optimize Design
 PHY-3001 : Start incremental legalization ...
 PHY-1001 : Populate physical database on model UDP_Example_Top.
 PHY-7002 CRITICAL-WARNING: Instance t3_sdram/sdram location (164, 288) is not honored. Cell's initial location is not legal at the beginning of ECO placement, and will be moved during placement. Please verify user location constraints through the adc file.
-PHY-3001 : Target density is 38%
+PHY-3001 : Target density is 37%
 PHY-3001 : Target density is 44%
-PHY-3001 : Initial: Len = 373053, Over = 0
+PHY-3001 : Initial: Len = 399149, Over = 0
 PHY-1001 : Stage 4.1 | Spreading
-PHY-3001 : End spreading;  0.012233s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (127.7%)
+PHY-3001 : End spreading;  0.012371s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (126.3%)
 
-PHY-1001 : End Stage 4.1 | Spreading; Time: 0.012320s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (126.8%); Memory(MB): used = 396, reserved = 386, peak = 396;
+PHY-1001 : End Stage 4.1 | Spreading; Time: 0.012455s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (125.4%); Memory(MB): used = 395, reserved = 385, peak = 395;
 
-PHY-3001 : Final: Len = 373053, Over = 0
-PHY-3001 : End incremental legalization;  0.079411s wall, 0.078125s user + 0.000000s system = 0.078125s CPU (98.4%)
+PHY-3001 : Final: Len = 399149, Over = 0
+PHY-3001 : End incremental legalization;  0.073987s wall, 0.062500s user + 0.000000s system = 0.062500s CPU (84.5%)
 
 RUN-1002 : start command "report_qor -step place -file place.qor"
 RUN-1002 : start command "start_timer"
@@ -641,8 +645,8 @@ RUN-1001 : Generating global routing grids ...
 -----------------------------------------------------------
 | Timing                    |                             |
 |     Setup WNS             |        -6643                |
-|     Setup TNS             |      -295431                |
-|     Num of violated S-EP  |           81                |
+|     Setup TNS             |      -301599                |
+|     Num of violated S-EP  |          114                |
 |     FMAX                  |    68.292MHz                |
 |     SWNS path clock period |       8000ps                |
 |     Hold WNS              |          -14                |
@@ -650,60 +654,60 @@ RUN-1001 : Generating global routing grids ...
 |     Num of violated H-EP  |            1                |
 -----------------------------------------------------------
 | Routing Resource          |                             |
-|     Wire length           |       371439                |
+|     Wire length           |       397548                |
 -----------------------------------------------------------
 | Utilization               |                             |
-|     #slices               |         3728                |
-|     slices percentage     |       38.04%                |
+|     #slices               |         3690                |
+|     slices percentage     |       37.65%                |
 |     #RAMs                 |           46                |
 |     #DSPs                 |            0                |
 |     #DRAMHARDCON          |            0                |
 -----------------------------------------------------------
 | Congestion                |                             |
-|     Top 1% tile util      |           40                |
-|     Top 1% tile avg util  |       43.07%                |
+|     Top 1% tile util      |           38                |
+|     Top 1% tile avg util  |       43.48%                |
 |     Over 100% util #tile  |            0                |
 -----------------------------------------------------------
 Report place stage QoR done.
 
-PHY-1001 : End Stage 4 | Optimize Design; Time: 1.073198s wall, 1.046875s user + 0.015625s system = 1.062500s CPU (99.0%); Memory(MB): used = 396, reserved = 386, peak = 396;
+PHY-1001 : End Stage 4 | Optimize Design; Time: 0.990467s wall, 1.015625s user + 0.015625s system = 1.031250s CPU (104.1%); Memory(MB): used = 395, reserved = 385, peak = 395;
 
 PHY-1001 : Stage 5 | DRC Check
 PHY-1001 : Stage 5.1 | Force Route Constraint Check
 PHY-1001 : Check Pass.
-PHY-1001 : End Stage 5.1 | Force Route Constraint Check; Time: 0.000452s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 396, reserved = 386, peak = 396;
+PHY-1001 : End Stage 5.1 | Force Route Constraint Check; Time: 0.000371s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 395, reserved = 385, peak = 395;
 
 PHY-1001 : Stage 5.2 | Duplicated SelfDriven Check
 PHY-1001 : Check pass.
-PHY-1001 : End Stage 5.2 | Duplicated SelfDriven Check; Time: 0.006866s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 396, reserved = 386, peak = 396;
+PHY-1001 : End Stage 5.2 | Duplicated SelfDriven Check; Time: 0.006354s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 395, reserved = 385, peak = 395;
 
 PHY-1001 : Stage 5.3 | Clock Rule Check
-PHY-1001 : End Stage 5.3 | Clock Rule Check; Time: 0.000230s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 396, reserved = 386, peak = 396;
+PHY-1001 : End Stage 5.3 | Clock Rule Check; Time: 0.000160s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 395, reserved = 385, peak = 395;
 
-PHY-1001 : End Stage 5 | DRC Check; Time: 0.019189s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (81.4%); Memory(MB): used = 396, reserved = 386, peak = 396;
+PHY-1001 : End Stage 5 | DRC Check; Time: 0.015963s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (97.9%); Memory(MB): used = 395, reserved = 385, peak = 395;
 
 OPT-1001 : QoR tracer report on placement steps:
     SWNS [   incr ]     STNS [    incr ]    FEPS [   incr ]    CRIT [   incr ]      CELL [     incr ]        WL [     incr ]    CONG [   incr ]    PDES [   incr ]   RT(s) [   incr ]   MEM(mb) [     incr ]
-       0 [      0 ]        0 [       0 ]       0 [      0 ]       0 [      0 ]     10023 [        0 ]         0 [        0 ]    0.00 [   0.00 ]       0 [      0 ]       0 [      0 ]       179 [        0 ] : preplace:simplify_lut
-       0 [      0 ]        0 [       0 ]       0 [      0 ]       0 [      0 ]     10023 [        0 ]         0 [        0 ]    0.00 [   0.00 ]       0 [      0 ]       0 [      0 ]       179 [        0 ] : preplace:sweep
-       0 [      0 ]        0 [       0 ]       0 [      0 ]       0 [      0 ]     10023 [        0 ]         0 [        0 ]    0.00 [   0.00 ]       0 [      0 ]       0 [      0 ]       179 [        0 ] : preplace:hfn_opt
-   -7493 [  -7493 ]  -306516 [ -306516 ]     144 [    144 ]    2627 [   2627 ]     10024 [        1 ]    239992 [   239992 ]    0.00 [   0.00 ]       0 [      0 ]       2 [      2 ]       334 [      155 ] : step1_gp
-   -7493 [      0 ]  -306516 [       0 ]     144 [      0 ]    2626 [     -1 ]     10024 [        0 ]    251217 [    11225 ]    0.00 [   0.00 ]       0 [      0 ]       2 [      0 ]       334 [        0 ] : step1_legal
-   -7493 [      0 ]  -309113 [   -2597 ]     141 [     -3 ]    2658 [     32 ]     10024 [        0 ]    326539 [    75322 ]   64.79 [  64.79 ]       0 [      0 ]       4 [      2 ]       373 [       39 ] : step2_gp
-   -7493 [      0 ]  -303197 [    5916 ]     126 [    -15 ]    2708 [     50 ]     10214 [      190 ]    325883 [     -656 ]   55.14 [  -9.66 ]       0 [      0 ]       7 [      3 ]       382 [        9 ] : prepack:hfn_opt
-   -7493 [      0 ]  -302959 [     238 ]     124 [     -2 ]    2708 [      0 ]     10214 [        0 ]    326286 [      403 ]   40.69 [ -14.45 ]       0 [      0 ]       8 [      1 ]       383 [        1 ] : prepack:global_opt
-   -7593 [   -100 ]  -300468 [    2491 ]     116 [     -8 ]    2675 [    -33 ]      3866 [    -6348 ]    326940 [      654 ]   40.69 [   0.00 ]       0 [      0 ]      10 [      2 ]       385 [        2 ] : pack
-   -7543 [     50 ]  -299344 [    1124 ]     109 [     -7 ]    2732 [     57 ]      3866 [        0 ]    354938 [    27998 ]   43.79 [   3.10 ]       0 [      0 ]      12 [      2 ]       392 [        7 ] : post_pack_place
-   -7543 [      0 ]  -299344 [       0 ]     109 [      0 ]    2731 [     -1 ]      3866 [        0 ]    356384 [     1446 ]   43.79 [   0.00 ]       0 [      0 ]      13 [      1 ]       392 [        0 ] : post_pack_spreading
-   -7543 [      0 ]  -299680 [    -336 ]     109 [      0 ]    2747 [     16 ]      3859 [       -7 ]    347989 [    -8395 ]   43.79 [   0.00 ]       0 [      0 ]      14 [      1 ]       392 [        0 ] : postpack:optimize_equivalent_quick
-   -7543 [      0 ]  -299680 [       0 ]     109 [      0 ]    2732 [    -15 ]      3895 [       36 ]    353229 [     5240 ]   43.79 [   0.00 ]       0 [      0 ]      14 [      0 ]       392 [        0 ] : postpack:hfn_opt
-   -6643 [    900 ]  -296330 [    3350 ]      82 [    -27 ]    2721 [    -11 ]      3895 [        0 ]    373867 [    20638 ]   42.21 [  -1.59 ]       0 [      0 ]      16 [      2 ]       396 [        4 ] : postpack:path_opt
-   -6643 [      0 ]  -295431 [     899 ]      81 [     -1 ]    2721 [      0 ]      3890 [       -5 ]    371439 [    -2428 ]   42.21 [   0.00 ]       0 [      0 ]      17 [      1 ]       396 [        0 ] : postpack:optimize_equivalent
-   -6643 [      0 ]  -295431 [       0 ]      81 [      0 ]    2721 [      0 ]      3890 [        0 ]    371439 [        0 ]   42.21 [   0.00 ]       0 [      0 ]      17 [      0 ]       396 [        0 ] : postpack:pin_opt
+       0 [      0 ]        0 [       0 ]       0 [      0 ]       0 [      0 ]      9968 [        0 ]         0 [        0 ]    0.00 [   0.00 ]       0 [      0 ]       0 [      0 ]       178 [        0 ] : preplace:simplify_lut
+       0 [      0 ]        0 [       0 ]       0 [      0 ]       0 [      0 ]      9968 [        0 ]         0 [        0 ]    0.00 [   0.00 ]       0 [      0 ]       0 [      0 ]       178 [        0 ] : preplace:sweep
+       0 [      0 ]        0 [       0 ]       0 [      0 ]       0 [      0 ]      9968 [        0 ]         0 [        0 ]    0.00 [   0.00 ]       0 [      0 ]       0 [      0 ]       178 [        0 ] : preplace:hfn_opt
+   -7593 [  -7593 ]  -324638 [ -324638 ]     162 [    162 ]    2776 [   2776 ]      9969 [        1 ]    249138 [   249138 ]    0.00 [   0.00 ]       0 [      0 ]       2 [      2 ]       332 [      154 ] : step1_gp
+   -7593 [      0 ]  -324638 [       0 ]     162 [      0 ]    2769 [     -7 ]      9969 [        0 ]    260531 [    11393 ]    0.00 [   0.00 ]       0 [      0 ]       3 [      1 ]       333 [        1 ] : step1_legal
+   -7543 [     50 ]  -322583 [    2055 ]     161 [     -1 ]    2708 [    -61 ]      9969 [        0 ]    319064 [    58533 ]   70.59 [  70.59 ]       0 [      0 ]       5 [      2 ]       371 [       38 ] : step2_gp
+   -7543 [      0 ]  -323865 [   -1282 ]     167 [      6 ]    2873 [    165 ]     10172 [      203 ]    316710 [    -2354 ]   52.14 [ -18.45 ]       0 [      0 ]       8 [      3 ]       381 [       10 ] : prepack:hfn_opt
+   -7543 [      0 ]  -322165 [    1700 ]     167 [      0 ]    2873 [      0 ]     10172 [        0 ]    317044 [      334 ]   43.34 [  -8.79 ]       0 [      0 ]       9 [      1 ]       381 [        0 ] : prepack:global_opt
+   -7493 [     50 ]  -315384 [    6781 ]     134 [    -33 ]    2737 [   -136 ]      3828 [    -6344 ]    318375 [     1331 ]   43.34 [   0.00 ]       0 [      0 ]      11 [      2 ]       382 [        1 ] : pack
+   -7543 [    -50 ]  -309165 [    6219 ]     128 [     -6 ]    2797 [     60 ]      3828 [        0 ]    378762 [    60387 ]   44.21 [   0.86 ]       0 [      0 ]      13 [      2 ]       389 [        7 ] : post_pack_place
+   -7543 [      0 ]  -309165 [       0 ]     128 [      0 ]    2797 [      0 ]      3828 [        0 ]    380030 [     1268 ]   44.21 [   0.00 ]       0 [      0 ]      14 [      1 ]       389 [        0 ] : post_pack_spreading
+   -7543 [      0 ]  -311249 [   -2084 ]     130 [      2 ]    2838 [     41 ]      3818 [      -10 ]    369270 [   -10760 ]   44.21 [   0.00 ]       0 [      0 ]      15 [      1 ]       390 [        1 ] : postpack:optimize_equivalent_quick
+   -7543 [      0 ]  -311249 [       0 ]     130 [      0 ]    2816 [    -22 ]      3859 [       41 ]    374686 [     5416 ]   44.21 [   0.00 ]       0 [      0 ]      15 [      0 ]       390 [        0 ] : postpack:hfn_opt
+   -6643 [    900 ]  -303694 [    7555 ]     115 [    -15 ]    2810 [     -6 ]      3859 [        0 ]    399568 [    24882 ]   43.03 [  -1.17 ]       0 [      0 ]      16 [      1 ]       394 [        4 ] : postpack:path_opt
+   -6643 [      0 ]  -301599 [    2095 ]     114 [     -1 ]    2816 [      6 ]      3852 [       -7 ]    397548 [    -2020 ]   43.03 [   0.00 ]       0 [      0 ]      17 [      1 ]       394 [        0 ] : postpack:optimize_equivalent
+   -6643 [      0 ]  -301599 [       0 ]     114 [      0 ]    2816 [      0 ]      3852 [        0 ]    397548 [        0 ]   43.03 [   0.00 ]       0 [      0 ]      17 [      0 ]       394 [        0 ] : postpack:pin_opt
 
-RUN-1003 : finish command "place" in  18.543796s wall, 25.718750s user + 2.687500s system = 28.406250s CPU (153.2%)
+RUN-1003 : finish command "place" in  19.141363s wall, 25.468750s user + 3.421875s system = 28.890625s CPU (150.9%)
 
-RUN-1004 : used memory is 396 MB, reserved memory is 386 MB, peak memory is 396 MB
+RUN-1004 : used memory is 395 MB, reserved memory is 385 MB, peak memory is 395 MB
 RUN-1002 : start command "update_timing -mode manhattan"
 RUN-1002 : start command "start_timer"
 RUN-1002 : start command "report_timing_summary -file test2_place.timing"
@@ -718,12 +722,12 @@ IO Statistics
   #inout                    0
 
 Utilization Statistics
-#lut                     5981   out of  19600   30.52%
-#reg                     4896   out of  19600   24.98%
-#le                      6801
-  #lut only              1905   out of   6801   28.01%
-  #reg only               820   out of   6801   12.06%
-  #lut&reg               4076   out of   6801   59.93%
+#lut                     5973   out of  19600   30.47%
+#reg                     4905   out of  19600   25.03%
+#le                      6775
+  #lut only              1870   out of   6775   27.60%
+  #reg only               802   out of   6775   11.84%
+  #lut&reg               4103   out of   6775   60.56%
 #bram                      46   out of     64   71.88%
   #bram9k                  46
   #fifo9k                   0
@@ -737,7 +741,7 @@ Utilization Statistics
 #gclk                       6   out of     16   37.50%
 
 RUN-1002 : start command "flow_status -file place_flow.status"
-Location         : D:\Anlogic\Project\test2\test2_Runs\phy_1
+Location         : D:\Anlogic\Project\anlogic_test2\test2_Runs\phy_1
 Running with     : Tang Dynasty v6.2.168116
                    Copyright (c) 2012-2025 Anlogic Inc.
 Top Model        : UDP_Example_Top
@@ -745,7 +749,7 @@ Device           : EG4S20BG256
 Speed            : NA
 
 Timing Mode      : manhattan
-Setup            : WNS -6643ps  TNS  -295431ps  NUM_FEPS    81
+Setup            : WNS -6643ps  TNS  -301599ps  NUM_FEPS   114
 Hold             : WNS   -14ps  TNS      -14ps  NUM_FEPS     1
 
 Flow Statistics  :
@@ -753,11 +757,11 @@ RUN-1001 : Flow Statistics:
 RUN-1001 : --------------------------------------------------------------------------------------------------
 RUN-1001 :      command     |  #calls  |  wall time  |  cpu time(s)  |  used memory(mb)  |  peak memory(mb)  
 RUN-1001 : --------------------------------------------------------------------------------------------------
-RUN-1001 :       place      |    1     |  18s(100%)  |   27(100%)    |        396        |        396        
+RUN-1001 :       place      |    1     |  19s(100%)  |   28(100%)    |        395        |        395        
 RUN-1001 :     import_db    |    1     |   0s(0%)    |     0(0%)     |        177        |        177        
 RUN-1001 :   import_device  |    1     |   0s(0%)    |     0(0%)     |        85         |        85         
 RUN-1001 : --------------------------------------------------------------------------------------------------
-RUN-1001 :       total      |    3     |     18s     |      27       |        396        |        396        
+RUN-1001 :       total      |    3     |     19s     |      28       |        395        |        395        
 RUN-1001 : --------------------------------------------------------------------------------------------------
 RUN-1002 : start command "report_clock_utilization -file place_clock_utilization.txt"
 RUN-1001 : Device not support command report_clock_utilization.
@@ -803,17 +807,17 @@ RUN-1001 : -------------------------------------------------------
 RUN-1002 : start command "route"
 RUN-1001 : Open license file D:/Anlogic/TD_6.2.1_Engineer/license/Anlogic.lic
 PHY-1001 : Route runs in 24 thread(s)
-RUN-1001 : There are total 3890 instances
-RUN-1001 : 1858 mslices, 1870 lslices, 101 pads, 46 brams, 0 dsps
-RUN-1001 : There are total 8685 nets
-RUN-1001 : 5395 nets have 2 pins
-RUN-1001 : 2280 nets have [3 - 5] pins
-RUN-1001 : 540 nets have [6 - 10] pins
-RUN-1001 : 277 nets have [11 - 20] pins
-RUN-1001 : 182 nets have [21 - 99] pins
-RUN-1001 : 11 nets have 100+ pins
+RUN-1001 : There are total 3852 instances
+RUN-1001 : 1836 mslices, 1854 lslices, 101 pads, 46 brams, 0 dsps
+RUN-1001 : There are total 8622 nets
+RUN-1001 : 5253 nets have 2 pins
+RUN-1001 : 2360 nets have [3 - 5] pins
+RUN-1001 : 542 nets have [6 - 10] pins
+RUN-1001 : 275 nets have [11 - 20] pins
+RUN-1001 : 179 nets have [21 - 99] pins
+RUN-1001 : 13 nets have 100+ pins
 RUN-1002 : start command "start_timer"
-PHY-1001 : 1858 mslices, 1870 lslices, 101 pads, 46 brams, 0 dsps
+PHY-1001 : 1836 mslices, 1854 lslices, 101 pads, 46 brams, 0 dsps
 
 PHY-1001 : Stage 1 | Global Routing
 PHY-1001 : Start global routing, caller is route ...
@@ -823,33 +827,33 @@ RUN-1001 : Generate nets statistics:
 RUN-1001 : ----------------------------
 RUN-1001 :        Type       |  Nets   
 RUN-1001 : ----------------------------
-RUN-1001 :   TotalRouteNets  |  8082   
-RUN-1001 :   DontRouteNets   |   484   
-RUN-1001 :     RouteNets     |  7598   
-RUN-1001 :     RouteSinks    |  18441  
+RUN-1001 :   TotalRouteNets  |  8018   
+RUN-1001 :   DontRouteNets   |   472   
+RUN-1001 :     RouteNets     |  7546   
+RUN-1001 :     RouteSinks    |  18390  
 RUN-1001 : ----------------------------
 PHY-1001 : Global iterations in 24 thread ...
-PHY-1002 : len = 435016, over cnt = 910(2%), over = 1650, worst = 8
-PHY-1002 : len = 445208, over cnt = 518(1%), over = 792, worst = 6
-PHY-1002 : len = 452048, over cnt = 237(0%), over = 353, worst = 5
-PHY-1002 : len = 457008, over cnt = 0(0%), over = 0, worst = 0
-PHY-1001 : End global iterations;  0.544829s wall, 0.593750s user + 0.000000s system = 0.593750s CPU (109.0%)
+PHY-1002 : len = 462480, over cnt = 903(2%), over = 1719, worst = 9
+PHY-1002 : len = 475720, over cnt = 403(1%), over = 625, worst = 9
+PHY-1002 : len = 480152, over cnt = 190(0%), over = 283, worst = 7
+PHY-1002 : len = 484424, over cnt = 0(0%), over = 0, worst = 0
+PHY-1001 : End global iterations;  0.493505s wall, 0.546875s user + 0.046875s system = 0.593750s CPU (120.3%)
 
 PHY-1001 : Congestion index:
-PHY-1001 : top1  = 43.99(S 55.69, N 74.31, E 50.07, W 50.26, I 0.00, O 0.00)
-PHY-1001 : top5  = 36.77(S 42.86, N 62.99, E 40.58, W 40.23, I 0.00, O 0.00)
-PHY-1001 : top10 = 33.07(S 36.80, N 55.87, E 35.54, W 34.95, I 0.00, O 0.00)
-PHY-1001 : top15 = 30.71(S 33.06, N 50.62, E 32.44, W 31.68, I 0.00, O 0.00)
-PHY-1001 : End global routing;  0.660494s wall, 0.703125s user + 0.000000s system = 0.703125s CPU (106.5%)
+PHY-1001 : top1  = 42.94(S 54.66, N 71.64, E 49.44, W 53.36, I 0.00, O 0.00)
+PHY-1001 : top5  = 35.77(S 43.89, N 59.68, E 39.68, W 43.07, I 0.00, O 0.00)
+PHY-1001 : top10 = 32.50(S 37.88, N 51.85, E 34.48, W 37.55, I 0.00, O 0.00)
+PHY-1001 : top15 = 30.36(S 34.22, N 47.05, E 31.45, W 34.31, I 0.00, O 0.00)
+PHY-1001 : End global routing;  0.590083s wall, 0.656250s user + 0.046875s system = 0.703125s CPU (119.2%)
 
-PHY-1001 : End Stage 1 | Global Routing; Time: 0.660606s wall, 0.703125s user + 0.000000s system = 0.703125s CPU (106.4%); Memory(MB): used = 414, reserved = 506, peak = 414;
+PHY-1001 : End Stage 1 | Global Routing; Time: 0.590128s wall, 0.656250s user + 0.046875s system = 0.703125s CPU (119.1%); Memory(MB): used = 413, reserved = 505, peak = 413;
 
 PHY-1001 : Stage 2 | Detail Routing
 PHY-1001 : Stage 2.1 | Build Routing Design
 PHY-1001 : Routing in high effort: false
 PHY-1001 : Routing Mode: normal
 PHY-1001 : Generate detailed routing grids ...
-PHY-1001 : End build routing graph; 1.728323s wall, 1.671875s user + 0.031250s system = 1.703125s CPU (98.5%)
+PHY-1001 : End build routing graph; 1.606055s wall, 1.546875s user + 0.015625s system = 1.562500s CPU (97.3%)
 
 PHY-1001 : Processed IO instance sd_miso_syn_4 with INV attribute.
 PHY-1001 : Generate nets ...
@@ -870,9 +874,9 @@ RUN-1001 : Generate nets statistics:
 RUN-1001 : ------------------------------
 RUN-1001 :         Type        |  Nets   
 RUN-1001 : ------------------------------
-RUN-1001 :        Route        |  8082   
-RUN-1001 :      DontRoute      |   603   
-RUN-1001 :      RouteSinks     |  28458  
+RUN-1001 :        Route        |  8018   
+RUN-1001 :      DontRoute      |   604   
+RUN-1001 :      RouteSinks     |  28156  
 RUN-1001 :   RouteEntitySinks  |    0    
 RUN-1001 :       Lut2Dff       |    0    
 RUN-1001 :       Ram2Dff       |    0    
@@ -901,34 +905,34 @@ RUN-1001 : ----------------
 RUN-1001 :   Idx  |  Name  
 RUN-1001 : ----------------
 RUN-1001 : ----------------
-PHY-1001 : End Stage 2.1 | Build Routing Design; Time: 1.875171s wall, 1.812500s user + 0.031250s system = 1.843750s CPU (98.3%); Memory(MB): used = 681, reserved = 671, peak = 681;
+PHY-1001 : End Stage 2.1 | Build Routing Design; Time: 1.735954s wall, 1.671875s user + 0.015625s system = 1.687500s CPU (97.2%); Memory(MB): used = 681, reserved = 670, peak = 681;
 
 RUN-1001 : Top Percentage Crit. Net Stat.
 RUN-1001 : -------------------------------------------------------
 RUN-1001 :   Top %  |  Net Count  |  Avg. Fanout  |  Avg. Slack   
 RUN-1001 : -------------------------------------------------------
-RUN-1001 :     1    |     86      |   7.127907    |  1542.209302  
-RUN-1001 :     2    |     173     |   5.572254    |  1835.358382  
-RUN-1001 :     3    |     260     |   4.942308    |  2029.226923  
-RUN-1001 :     4    |     347     |   4.423631    |  2161.351585  
-RUN-1001 :     5    |     434     |   4.509217    |  2264.096774  
-RUN-1001 :     6    |     521     |   4.627639    |  2346.270633  
-RUN-1001 :     7    |     607     |   4.387150    |  2418.286656  
-RUN-1001 :     8    |     694     |   4.291066    |  2483.191643  
-RUN-1001 :     9    |     781     |   4.413572    |  2545.266325  
-RUN-1001 :    10    |     868     |   4.399770    |  2605.422811  
+RUN-1001 :     1    |     86      |   8.116279    |  1715.209302  
+RUN-1001 :     2    |     172     |   6.534884    |  2029.377907  
+RUN-1001 :     3    |     258     |   5.655039    |  2190.461240  
+RUN-1001 :     4    |     344     |   5.377907    |  2302.549419  
+RUN-1001 :     5    |     431     |   5.185615    |  2391.735499  
+RUN-1001 :     6    |     517     |   4.965184    |  2469.340426  
+RUN-1001 :     7    |     603     |   4.915423    |  2535.359867  
+RUN-1001 :     8    |     689     |   4.885341    |  2596.621190  
+RUN-1001 :     9    |     775     |   4.747097    |  2654.036129  
+RUN-1001 :    10    |     862     |   4.675174    |  2707.041763  
 RUN-1001 : -------------------------------------------------------
 PHY-1001 : Stage 2.2 | Clock Nets Routing
 PHY-1001 : Routed 0% nets.
-PHY-1001 : len = 183056, over cnt = 0(0%), over = 0, worst = 0, crit = 0
-PHY-1001 : End Stage 2.2 | Clock Nets Routing; Time: 4.110774s wall, 4.046875s user + 0.046875s system = 4.093750s CPU (99.6%); Memory(MB): used = 714, reserved = 702, peak = 714;
+PHY-1001 : len = 184296, over cnt = 0(0%), over = 0, worst = 0, crit = 0
+PHY-1001 : End Stage 2.2 | Clock Nets Routing; Time: 3.813658s wall, 3.734375s user + 0.015625s system = 3.750000s CPU (98.3%); Memory(MB): used = 712, reserved = 701, peak = 712;
 
 PHY-1001 : Stage 2.3 | Routing Initialization
-PHY-1001 : Mark 1% net(place mode slack < 1959ps) as critical nets.
+PHY-1001 : Mark 1% net(place mode slack < 2160ps) as critical nets.
 PHY-1001 : Stage 2.3.1 | Normal Nets Routing
 PHY-1001 : Routed 92% nets.
-PHY-1001 : len = 828928, over cnt = 739(0%), over = 744, worst = 2, crit = 0
-PHY-1001 : End Stage 2.3.1 | Normal Nets Routing; Time: 5.617299s wall, 11.671875s user + 0.343750s system = 12.015625s CPU (213.9%); Memory(MB): used = 720, reserved = 708, peak = 720;
+PHY-1001 : len = 863928, over cnt = 676(0%), over = 682, worst = 2, crit = 0
+PHY-1001 : End Stage 2.3.1 | Normal Nets Routing; Time: 6.516098s wall, 11.343750s user + 0.187500s system = 11.531250s CPU (177.0%); Memory(MB): used = 718, reserved = 707, peak = 718;
 
 PHY-1001 : Stage 2.3.2 | Update Timing
 RUN-1002 : start command "start_timer"
@@ -946,78 +950,84 @@ USR-1002 : Derived clock:  create_generated_clock -name {t3_sdram/u0_clk/pll_ins
 8.000000
 USR-8130 CRITICAL-WARNING: No clock match the pattern: u_clk_gen/u_pll_0/pll_inst.clkc\[3\].
 USR-8124 CRITICAL-WARNING: Rename_clock: please specify object list.
-USR-8159 CRITICAL-WARNING: Command rename_clock -name {pll_inst_25M} [get_clocks {u_clk_gen/u_pll_0/pll_inst.clkc[3]}] in D:/Anlogic/Project/test2/constraints/UDP.sdc(8) fails.
+USR-8159 CRITICAL-WARNING: Command rename_clock -name {pll_inst_25M} [get_clocks {u_clk_gen/u_pll_0/pll_inst.clkc[3]}] in D:/Anlogic/Project/anlogic_test2/constraints/UDP.sdc(8) fails.
 TMR-2502 : Net delay update with mode: Routed
-PHY-1001 : 563/8082(6%) critical/total net(s).
-PHY-1001 : Setup: WNS(ns) = -6.699, TNS(ns) = -934.038, FEP = 717 | Hold: WNS(ns) = -1.528, TNS(ns) = -20.035, FEP = 21.
-PHY-1001 : End Stage 2.3.2 | Update Timing; Time: 1.387495s wall, 1.343750s user + 0.000000s system = 1.343750s CPU (96.8%); Memory(MB): used = 723, reserved = 711, peak = 723;
+PHY-1001 : 616/8018(7%) critical/total net(s).
+PHY-1001 : Setup: WNS(ns) = -6.699, TNS(ns) = -1055.909, FEP = 762 | Hold: WNS(ns) = -1.540, TNS(ns) = -19.805, FEP = 21.
+PHY-1001 : End Stage 2.3.2 | Update Timing; Time: 1.202110s wall, 1.187500s user + 0.015625s system = 1.203125s CPU (100.1%); Memory(MB): used = 721, reserved = 710, peak = 721;
 
-PHY-1001 : End Stage 2.3 | Routing Initialization; Time: 7.026608s wall, 13.031250s user + 0.343750s system = 13.375000s CPU (190.3%); Memory(MB): used = 723, reserved = 712, peak = 723;
+PHY-1001 : End Stage 2.3 | Routing Initialization; Time: 7.737455s wall, 12.562500s user + 0.203125s system = 12.765625s CPU (165.0%); Memory(MB): used = 721, reserved = 710, peak = 721;
 
 PHY-1001 : Stage 2.4 | Routing Optimization
-PHY-1001 : Build lut bridge;  0.052439s wall, 0.046875s user + 0.000000s system = 0.046875s CPU (89.4%)
+PHY-1001 : Build lut bridge;  0.048257s wall, 0.046875s user + 0.000000s system = 0.046875s CPU (97.1%)
 
 PHY-1001 : Stage 2.4.1 | Phase 1
 PHY-1001 : Stage 2.4.1.1 | Setup TimeOptimization
 PHY-1001 : Start to optimize setup violation with net base ...
-PHY-1001 : Iter 1; Processed 237 pins with SWNS -6.699ns STNS -437.977ns FEP 182 took 3.63523 seconds.
-PHY-1001 : len = 838200, over cnt = 887(0%), over = 899, worst = 3, crit = 0
-PHY-1001 : End Stage 2.4.1.1 | Setup TimeOptimization; Time: 3.691430s wall, 3.593750s user + 0.000000s system = 3.593750s CPU (97.4%); Memory(MB): used = 725, reserved = 714, peak = 725;
+PHY-1001 : Iter 1; Processed 341 pins with SWNS -6.699ns STNS -449.517ns FEP 173 took 12.9184 seconds.
+PHY-1001 : len = 879024, over cnt = 864(0%), over = 877, worst = 2, crit = 1
+PHY-1001 : End Stage 2.4.1.1 | Setup TimeOptimization; Time: 12.971174s wall, 12.046875s user + 0.046875s system = 12.093750s CPU (93.2%); Memory(MB): used = 724, reserved = 712, peak = 724;
 
 PHY-1001 : Stage 2.4.1.2 | Rip-up And ReRoute
-PHY-1001 : Iter 1: len = 839848, over cnt = 256(0%), over = 256, worst = 1, crit = 0, time(s) = 0.66
-PHY-1001 : Iter 2: len = 839808, over cnt = 178(0%), over = 178, worst = 1, crit = 0, time(s) = 0.22
-PHY-1001 : Iter 3: len = 839696, over cnt = 160(0%), over = 160, worst = 1, crit = 0, time(s) = 0.11
-PHY-1001 : Iter 4: len = 841448, over cnt = 50(0%), over = 50, worst = 1, crit = 0, time(s) = 0.14
-PHY-1001 : Iter 5: len = 841408, over cnt = 40(0%), over = 40, worst = 1, crit = 0, time(s) = 0.06
-PHY-1001 : Iter 6: len = 841456, over cnt = 39(0%), over = 39, worst = 1, crit = 0, time(s) = 0.06
-PHY-1001 : Switch mode......
-PHY-1001 : Iter 7: len = 842248, over cnt = 4(0%), over = 4, worst = 1, crit = 0, time(s) = 0.03
-PHY-1001 : Iter 8: len = 842312, over cnt = 0(0%), over = 0, worst = 0, crit = 0, time(s) = 0.01
-PHY-1001 : End Stage 2.4.1.2 | Rip-up And ReRoute; Time: 1.301250s wall, 2.500000s user + 0.000000s system = 2.500000s CPU (192.1%); Memory(MB): used = 726, reserved = 715, peak = 726;
+PHY-1001 : Iter 1: len = 879976, over cnt = 301(0%), over = 302, worst = 2, crit = 0, time(s) = 0.62
+PHY-1001 : Iter 2: len = 879840, over cnt = 179(0%), over = 179, worst = 1, crit = 0, time(s) = 1.41
+PHY-1001 : Iter 3: len = 879784, over cnt = 158(0%), over = 158, worst = 1, crit = 0, time(s) = 1.17
+PHY-1001 : Iter 4: len = 881264, over cnt = 47(0%), over = 47, worst = 1, crit = 0, time(s) = 0.69
+PHY-1001 : Iter 5: len = 881320, over cnt = 32(0%), over = 32, worst = 1, crit = 0, time(s) = 0.25
+PHY-1001 : Iter 6: len = 881376, over cnt = 27(0%), over = 27, worst = 1, crit = 0, time(s) = 0.24
+PHY-1001 : Iter 7: len = 881376, over cnt = 25(0%), over = 25, worst = 1, crit = 0, time(s) = 0.28
+PHY-1001 : Iter 8: len = 881904, over cnt = 4(0%), over = 4, worst = 1, crit = 0, time(s) = 0.32
+PHY-1001 : Iter 9: len = 881904, over cnt = 4(0%), over = 4, worst = 1, crit = 0, time(s) = 0.04
+PHY-1001 : Iter 10: len = 881904, over cnt = 4(0%), over = 4, worst = 1, crit = 0, time(s) = 0.04
+PHY-1001 : Iter 11: len = 881904, over cnt = 4(0%), over = 4, worst = 1, crit = 0, time(s) = 0.04
+PHY-1001 : Iter 12: len = 881928, over cnt = 0(0%), over = 0, worst = 0, crit = 0, time(s) = 0.06
+PHY-1001 : End Stage 2.4.1.2 | Rip-up And ReRoute; Time: 5.189596s wall, 6.578125s user + 0.046875s system = 6.625000s CPU (127.7%); Memory(MB): used = 725, reserved = 713, peak = 725;
 
 PHY-1001 : Stage 2.4.1.3 | Update Timing
 RUN-1002 : start command "start_timer"
-PHY-1001 : 450/8082(5%) critical/total net(s).
-PHY-1001 : Setup: WNS(ns) = -6.699, TNS(ns) = -777.900, FEP = 653 | Hold: WNS(ns) = -1.528, TNS(ns) = -20.035, FEP = 21.
-PHY-1001 : End Stage 2.4.1.3 | Update Timing; Time: 1.086205s wall, 1.078125s user + 0.000000s system = 1.078125s CPU (99.3%); Memory(MB): used = 727, reserved = 716, peak = 727;
+RUN-1003 : finish command "start_timer" in  1.465836s wall, 1.171875s user + 0.000000s system = 1.171875s CPU (79.9%)
+
+RUN-1004 : used memory is 725 MB, reserved memory is 713 MB, peak memory is 725 MB
+PHY-1001 : 425/8018(5%) critical/total net(s).
+PHY-1001 : Setup: WNS(ns) = -6.699, TNS(ns) = -814.869, FEP = 576 | Hold: WNS(ns) = -1.540, TNS(ns) = -19.805, FEP = 21.
+PHY-1001 : End Stage 2.4.1.3 | Update Timing; Time: 4.494297s wall, 3.609375s user + 0.000000s system = 3.609375s CPU (80.3%); Memory(MB): used = 726, reserved = 714, peak = 726;
 
 PHY-1001 : Stage 2.4.1.4 | Commit Data
 PHY-1001 : Commit better result to database ...
-PHY-1001 : 188 feed throughs used by 160 nets
-PHY-1001 : End Stage 2.4.1.4 | Commit Data; Time: 0.448449s wall, 0.406250s user + 0.000000s system = 0.406250s CPU (90.6%); Memory(MB): used = 760, reserved = 748, peak = 760;
+PHY-1001 : 166 feed throughs used by 140 nets
+PHY-1001 : End Stage 2.4.1.4 | Commit Data; Time: 1.834940s wall, 1.656250s user + 0.015625s system = 1.671875s CPU (91.1%); Memory(MB): used = 758, reserved = 747, peak = 758;
 
-PHY-1001 : End Stage 2.4.1 | Phase 1; Time: 6.607015s wall, 7.671875s user + 0.000000s system = 7.671875s CPU (116.1%); Memory(MB): used = 760, reserved = 748, peak = 760;
+PHY-1001 : End Stage 2.4.1 | Phase 1; Time: 24.630798s wall, 24.015625s user + 0.109375s system = 24.125000s CPU (97.9%); Memory(MB): used = 758, reserved = 747, peak = 758;
 
 PHY-1001 : Stage 2.4.2 | Phase 2
 PHY-1001 : Stage 2.4.2.1 | Setup TimeOptimization
 PHY-1001 : Start to optimize setup violation with net base ...
-PHY-1001 : Iter 1; Processed 119 pins with SWNS -6.699ns STNS -438.277ns FEP 187 took 1.94396 seconds.
-PHY-1001 : len = 846568, over cnt = 106(0%), over = 106, worst = 1, crit = 0
-PHY-1001 : End Stage 2.4.2.1 | Setup TimeOptimization; Time: 1.999578s wall, 1.937500s user + 0.031250s system = 1.968750s CPU (98.5%); Memory(MB): used = 760, reserved = 749, peak = 760;
+PHY-1001 : Iter 1; Processed 76 pins with SWNS -6.699ns STNS -449.517ns FEP 173 took 3.89875 seconds.
+PHY-1001 : len = 884480, over cnt = 59(0%), over = 59, worst = 1, crit = 0
+PHY-1001 : End Stage 2.4.2.1 | Setup TimeOptimization; Time: 3.970937s wall, 3.625000s user + 0.031250s system = 3.656250s CPU (92.1%); Memory(MB): used = 758, reserved = 747, peak = 758;
 
 PHY-1001 : Stage 2.4.2.2 | Rip-up And ReRoute
-PHY-0007 : Congestion: {46.42, 40.11, 36.75, 34.66}; Timing: {-6.699ns, -438.277ns, 187}
-PHY-1001 : Iter 1: len = 845056, over cnt = 7(0%), over = 7, worst = 1, crit = 0, time(s) = 0.06
-PHY-1001 : Iter 2: len = 844904, over cnt = 0(0%), over = 0, worst = 0, crit = 0, time(s) = 0.06
-PHY-1001 : End Stage 2.4.2.2 | Rip-up And ReRoute; Time: 0.139782s wall, 0.125000s user + 0.000000s system = 0.125000s CPU (89.4%); Memory(MB): used = 760, reserved = 749, peak = 760;
+PHY-0007 : Congestion: {45.84, 38.87, 35.75, 33.89}; Timing: {-6.699ns, -449.517ns, 173}
+PHY-1001 : Iter 1: len = 883512, over cnt = 6(0%), over = 6, worst = 1, crit = 0, time(s) = 0.03
+PHY-1001 : Iter 2: len = 883512, over cnt = 0(0%), over = 0, worst = 0, crit = 0, time(s) = 0.02
+PHY-1001 : End Stage 2.4.2.2 | Rip-up And ReRoute; Time: 0.061598s wall, 0.078125s user + 0.000000s system = 0.078125s CPU (126.8%); Memory(MB): used = 758, reserved = 747, peak = 758;
 
 PHY-1001 : Stage 2.4.2.3 | Update Timing
 RUN-1002 : start command "start_timer"
-PHY-1001 : 311/8082(3%) critical/total net(s).
-PHY-1001 : Setup: WNS(ns) = -6.699, TNS(ns) = -566.777, FEP = 516 | Hold: WNS(ns) = -1.528, TNS(ns) = -20.035, FEP = 21.
-PHY-1001 : End Stage 2.4.2.3 | Update Timing; Time: 1.051325s wall, 1.000000s user + 0.015625s system = 1.015625s CPU (96.6%); Memory(MB): used = 761, reserved = 750, peak = 761;
+PHY-1001 : 262/8018(3%) critical/total net(s).
+PHY-1001 : Setup: WNS(ns) = -6.699, TNS(ns) = -760.212, FEP = 564 | Hold: WNS(ns) = -1.540, TNS(ns) = -19.805, FEP = 21.
+PHY-1001 : End Stage 2.4.2.3 | Update Timing; Time: 2.720976s wall, 2.421875s user + 0.000000s system = 2.421875s CPU (89.0%); Memory(MB): used = 759, reserved = 748, peak = 759;
 
 PHY-1001 : Stage 2.4.2.4 | Commit Data
 PHY-1001 : Commit better result to database ...
-PHY-1001 : 189 feed throughs used by 164 nets
-PHY-1001 : End Stage 2.4.2.4 | Commit Data; Time: 0.426998s wall, 0.421875s user + 0.000000s system = 0.421875s CPU (98.8%); Memory(MB): used = 761, reserved = 750, peak = 761;
+PHY-1001 : 168 feed throughs used by 144 nets
+PHY-1001 : End Stage 2.4.2.4 | Commit Data; Time: 2.120264s wall, 1.828125s user + 0.000000s system = 1.828125s CPU (86.2%); Memory(MB): used = 759, reserved = 748, peak = 759;
 
-PHY-1001 : End Stage 2.4.2 | Phase 2; Time: 3.685892s wall, 3.546875s user + 0.046875s system = 3.593750s CPU (97.5%); Memory(MB): used = 761, reserved = 750, peak = 761;
+PHY-1001 : End Stage 2.4.2 | Phase 2; Time: 9.032457s wall, 8.093750s user + 0.031250s system = 8.125000s CPU (90.0%); Memory(MB): used = 759, reserved = 748, peak = 759;
 
-PHY-1001 : End Stage 2.4 | Routing Optimization; Time: 11.070598s wall, 11.968750s user + 0.046875s system = 12.015625s CPU (108.5%); Memory(MB): used = 761, reserved = 750, peak = 761;
+PHY-1001 : End Stage 2.4 | Routing Optimization; Time: 34.368634s wall, 32.812500s user + 0.140625s system = 32.953125s CPU (95.9%); Memory(MB): used = 759, reserved = 748, peak = 759;
 
-PHY-1003 : Routed, final wirelength = 844904
+PHY-1003 : Routed, final wirelength = 883512
 RUN-1002 : start command "export_db test2_pr.db"
 RUN-1001 : Exported flow parameters
 RUN-1001 : Exported /
@@ -1038,54 +1048,54 @@ RUN-1001 : Exported timing constraints
 RUN-1001 : Exported IO constraints
 RUN-1001 : Exported Inst constraints
 RUN-1001 : Exported ChipWatcher
-PHY-1001 : Current memory(MB): used = 791, reserved = 899, peak = 791.
-PHY-1001 : End export database. 0.229638s wall, 0.218750s user + 0.031250s system = 0.250000s CPU (108.9%)
+PHY-1001 : Current memory(MB): used = 788, reserved = 897, peak = 788.
+PHY-1001 : End export database. 0.782315s wall, 0.984375s user + 0.046875s system = 1.031250s CPU (131.8%)
 
-PHY-1001 : End detail routing;  24.974815s wall, 31.718750s user + 0.500000s system = 32.218750s CPU (129.0%)
+PHY-1001 : End detail routing;  49.191778s wall, 52.484375s user + 0.421875s system = 52.906250s CPU (107.6%)
 
-PHY-1001 : End Stage 2 | Detail Routing; Time: 24.974896s wall, 31.718750s user + 0.500000s system = 32.218750s CPU (129.0%); Memory(MB): used = 791, reserved = 899, peak = 791;
+PHY-1001 : End Stage 2 | Detail Routing; Time: 49.191855s wall, 52.484375s user + 0.421875s system = 52.906250s CPU (107.6%); Memory(MB): used = 788, reserved = 897, peak = 788;
 
 PHY-1001 : Stage 3 | Hold Fix
 RUN-1002 : start command "start_timer"
-RUN-1001 : fix hold violation on net u1_app/u_addr_crt/ram_data[0] endpin u1_app/u_ram/inst_syn_61.dia[0] slack -11ps
+RUN-1001 : fix hold violation on net u2_udp_loopback/len_toggle_w endpin t3_sdram/u1_app_wrrd/rd_done_reg_syn_17.mi[0] slack -1330ps
+RUN-1001 : 3 hold-buffer to be created.
+RUN-1001 : fix hold violation on net u1_app/u_addr_crt/wr_addr[7] endpin u1_app/u_ram/inst_syn_167.addra[7] slack -20ps
 RUN-1001 : 1 hold-buffer to be created.
-RUN-1001 : fix hold violation on net u1_app/u_addr_crt/ram_data[3] endpin u1_app/u_ram/inst_syn_61.dia[3] slack -12ps
+RUN-1001 : fix hold violation on net u2_udp_loopback/app_rx_len_w[0] endpin u2_udp_loopback/udp_data_length_reg_ff1_reg[0]_syn_7.c[0] slack -1143ps
+RUN-1001 : 3 hold-buffer to be created.
+RUN-1001 : fix hold violation on net u2_udp_loopback/mux23_syn_66 endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_rdaddress_reg[1]_syn_4.c[0] slack -196ps
 RUN-1001 : 1 hold-buffer to be created.
-RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[10] endpin u2_udp_loopback/lt1_syn_44.mi[0] slack -1048ps
-RUN-1001 : 3 hold-buffer to be created.
-RUN-1001 : fix hold violation on net u2_udp_loopback/app_rx_len_w[0] endpin u2_udp_loopback/udp_data_length_reg_ff1_reg[0]_syn_7.c[1] slack -999ps
+RUN-1001 : fix hold violation on net u2_udp_loopback/mux23_syn_66 endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/rdaddress_reg[0]_syn_3.b[0] slack -263ps
+RUN-1001 : 1 hold-buffer to be created.
+RUN-1001 : fix hold violation on net u2_udp_loopback/mux23_syn_66 endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/rdaddress_reg[0]_syn_3.b[1] slack -263ps
+RUN-1001 : 1 hold-buffer to be created.
+RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[6] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/shifter_rd_afull_W[6]_syn_4.mi[0] slack -923ps
 RUN-1001 : 2 hold-buffer to be created.
-RUN-1001 : fix hold violation on net u2_udp_loopback/len_toggle_w endpin u2_udp_loopback/udp_data_length_reg_ff1_reg[0]_syn_7.mi[0] slack -1528ps
+RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[11] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/sync_w2r_r1_reg[10]_syn_3.mi[0] slack -1299ps
 RUN-1001 : 3 hold-buffer to be created.
-RUN-1001 : fix hold violation on net Sdr_rd_en endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_rdaddress_reg[11]_syn_4.c[0] slack -740ps
-RUN-1001 : 2 hold-buffer to be created.
-RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[5] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress_next[10]_syn_25.mi[0] slack -1299ps
+RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[10] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/sync_w2r_r1_reg[10]_syn_3.mi[1] slack -1405ps
 RUN-1001 : 3 hold-buffer to be created.
-RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[2] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/rd_data_full_W[0]_syn_9.mi[0] slack -822ps
-RUN-1001 : 2 hold-buffer to be created.
-RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[11] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/sub0_syn_65.mi[0] slack -1036ps
+RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[12] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/sync_w2r_r1_reg[12]_syn_4.mi[1] slack -1132ps
 RUN-1001 : 3 hold-buffer to be created.
-RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[1] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/sync_w2r_r1_reg[0]_syn_3.mi[0] slack -1300ps
+RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[9] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/sync_w2r_r1_reg[1]_syn_4.mi[0] slack -1244ps
 RUN-1001 : 3 hold-buffer to be created.
-RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[0] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/sync_w2r_r1_reg[0]_syn_3.mi[1] slack -1406ps
+RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[1] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/sync_w2r_r1_reg[1]_syn_4.mi[1] slack -1353ps
 RUN-1001 : 3 hold-buffer to be created.
-RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[12] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/sync_w2r_r1_reg[12]_syn_4.mi[0] slack -1353ps
+RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[8] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/sync_w2r_r1_reg[2]_syn_3.mi[0] slack -1540ps
 RUN-1001 : 3 hold-buffer to be created.
-RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[4] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/sync_w2r_r1_reg[3]_syn_4.mi[0] slack -1330ps
+RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[2] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/sync_w2r_r1_reg[2]_syn_3.mi[1] slack -1406ps
 RUN-1001 : 3 hold-buffer to be created.
-RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[3] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/sync_w2r_r1_reg[3]_syn_4.mi[1] slack -1528ps
+RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[7] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/sync_w2r_r1_reg[3]_syn_3.mi[0] slack -1330ps
 RUN-1001 : 3 hold-buffer to be created.
-RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[7] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/sync_w2r_r1_reg[6]_syn_4.mi[0] slack -992ps
-RUN-1001 : 2 hold-buffer to be created.
-RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[6] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/sync_w2r_r1_reg[6]_syn_4.mi[1] slack -1240ps
+RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[3] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/sync_w2r_r1_reg[3]_syn_3.mi[1] slack -1330ps
 RUN-1001 : 3 hold-buffer to be created.
-RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[8] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/sync_w2r_r1_reg[9]_syn_4.mi[0] slack -1101ps
+RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[4] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/sync_w2r_r1_reg[5]_syn_4.mi[0] slack -1353ps
 RUN-1001 : 3 hold-buffer to be created.
-RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[9] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/sync_w2r_r1_reg[9]_syn_4.mi[1] slack -1284ps
+RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[5] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/sync_w2r_r1_reg[5]_syn_4.mi[1] slack -1256ps
 RUN-1001 : 3 hold-buffer to be created.
-RUN-1001 : fix hold violation on net Sdr_rd_en endpin u3_udp_ip_protocol_stack/udp_layer/udp_send_module/udp_shfit_register/datain_reg[0]_b[1]_syn_33.c[0] slack -983ps
-RUN-1001 : 2 hold-buffer to be created.
-RUN-1001 : fix hold violation on net u6_tx_fifo/wr_addr[2] endpin u6_tx_fifo/ramgen_l/inst_syn_1.addra[5] slack -11ps
+RUN-1001 : fix hold violation on net u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/gray_wraddress[0] endpin u2_udp_loopback/udp_packet_fifo_sd2pc/u_anlogic_soft_async_fifo/wr_data_empty_R[2]_syn_6.mi[0] slack -1240ps
+RUN-1001 : 3 hold-buffer to be created.
+RUN-1001 : fix hold violation on net u6_tx_fifo/wr_data_bram[5] endpin u6_tx_fifo/ramgen_u/inst_syn_11.dia[5] slack -11ps
 RUN-1001 : 1 hold-buffer to be created.
 PHY-1001 : Populate physical database on model UDP_Example_Top.
 20.000000
@@ -1095,8 +1105,8 @@ PHY-1001 : Populate physical database on model UDP_Example_Top.
 -----------------------------------------------------------
 | Timing                    |                             |
 |     Setup WNS             |        -6643                |
-|     Setup TNS             |      -295431                |
-|     Num of violated S-EP  |           81                |
+|     Setup TNS             |      -301599                |
+|     Num of violated S-EP  |          114                |
 |     FMAX                  |    68.292MHz                |
 |     SWNS path clock period |       8000ps                |
 |     Hold WNS              |          -14                |
@@ -1104,18 +1114,18 @@ PHY-1001 : Populate physical database on model UDP_Example_Top.
 |     Num of violated H-EP  |            1                |
 -----------------------------------------------------------
 | Routing Resource          |                             |
-|     Wire length           |       372649                |
+|     Wire length           |       398633                |
 -----------------------------------------------------------
 | Utilization               |                             |
-|     #slices               |         3777                |
-|     slices percentage     |       38.54%                |
+|     #slices               |         3739                |
+|     slices percentage     |       38.15%                |
 |     #RAMs                 |           46                |
 |     #DSPs                 |            0                |
 |     #DRAMHARDCON          |            0                |
 -----------------------------------------------------------
 | Congestion                |                             |
-|     Top 1% tile util      |           40                |
-|     Top 1% tile avg util  |       43.59%                |
+|     Top 1% tile util      |           38                |
+|     Top 1% tile avg util  |       42.45%                |
 |     Over 100% util #tile  |            0                |
 -----------------------------------------------------------
 Report place stage QoR done.
@@ -1123,87 +1133,24 @@ Report place stage QoR done.
 
 20.000000
 8.000000
-20.000000
-8.000000
------------------------------------------------------------
-| QoR metrics               |         value               |
------------------------------------------------------------
-| Timing                    |                             |
-|     Setup WNS             |        -6643                |
-|     Setup TNS             |      -295431                |
-|     Num of violated S-EP  |           81                |
-|     FMAX                  |    68.292MHz                |
-|     SWNS path clock period |       8000ps                |
-|     Hold WNS              |          -14                |
-|     Hold TNS              |          -14                |
-|     Num of violated H-EP  |            1                |
------------------------------------------------------------
-| Routing Resource          |                             |
-|     Wire length           |       372845                |
------------------------------------------------------------
-| Utilization               |                             |
-|     #slices               |         3778                |
-|     slices percentage     |       38.55%                |
-|     #RAMs                 |           46                |
-|     #DSPs                 |            0                |
-|     #DRAMHARDCON          |            0                |
------------------------------------------------------------
-| Congestion                |                             |
-|     Top 1% tile util      |           40                |
-|     Top 1% tile avg util  |       43.59%                |
-|     Over 100% util #tile  |            0                |
------------------------------------------------------------
-Report place stage QoR done.
-
-
-20.000000
-8.000000
-    SWNS [   incr ]     STNS [    incr ]  S-FEPS [   incr ]    HWNS [   incr ]      HTNS [     incr ]    H-FEPS [     incr ]    CELL [   incr ]      WL [   incr ]   RT(s) [   incr ]   MEM(mb) [     incr ]
-   -6699 [      0 ]  -934038 [       0 ]     717 [      0 ]   -1528 [      0 ]    -20035 [        0 ]        21 [        0 ]    3890 [      0 ]  828928 [      0 ]      15 [      0 ]       723 [        0 ] : dr_initialization
-   -6699 [      0 ]  -437977 [  496061 ]     182 [   -535 ]   -1528 [      0 ]    -20035 [        0 ]        21 [        0 ]    3890 [      0 ]  838200 [   9272 ]      19 [      4 ]       725 [        2 ] : dr_timing_opt_phase1
-   -6699 [      0 ]  -777900 [ -339923 ]     653 [    471 ]   -1528 [      0 ]    -20035 [        0 ]        21 [        0 ]    3890 [      0 ]  842312 [   4112 ]      22 [      3 ]       760 [       35 ] : dr_opt_phase1
-   -6699 [      0 ]  -438277 [  339623 ]     187 [   -466 ]   -1528 [      0 ]    -20035 [        0 ]        21 [        0 ]    3890 [      0 ]  846568 [   4256 ]      24 [      2 ]       760 [        0 ] : dr_timing_opt_phase2
-   -6699 [      0 ]  -566777 [ -128500 ]     516 [    329 ]   -1528 [      0 ]    -20035 [        0 ]        21 [        0 ]    3890 [      0 ]  844904 [  -1664 ]      26 [      2 ]       761 [        1 ] : dr_opt_phase2
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]   -1528 [      0 ]    -20035 [        0 ]        21 [        0 ]    3890 [      0 ]  844904 [      0 ]      26 [      0 ]       761 [        0 ] : multi_try_opt
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]     -89 [   1439 ]       -89 [    19946 ]         1 [      -20 ]    3939 [     49 ]  845992 [   1088 ]       3 [    -23 ]       793 [       32 ] : ECO: dr_initialization
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]     -89 [      0 ]       -89 [        0 ]         1 [        0 ]    3939 [      0 ]  845992 [      0 ]       4 [      1 ]       793 [        0 ] : ECO: dr_timing_opt_phase1
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]     -89 [      0 ]       -89 [        0 ]         1 [        0 ]    3939 [      0 ]  846072 [     80 ]       5 [      1 ]       793 [        0 ] : ECO: dr_opt_phase1
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]     -89 [      0 ]       -89 [        0 ]         1 [        0 ]    3939 [      0 ]  846072 [      0 ]       5 [      0 ]       793 [        0 ] : ECO: dr_timing_opt_phase2
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]     -89 [      0 ]       -89 [        0 ]         1 [        0 ]    3939 [      0 ]  846072 [      0 ]       7 [      2 ]       793 [        0 ] : ECO: dr_opt_phase2
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]     -89 [      0 ]       -89 [        0 ]         1 [        0 ]    3939 [      0 ]  846072 [      0 ]       7 [      0 ]       793 [        0 ] : ECO: multi_try_opt
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [     93 ]         0 [       89 ]         0 [       -1 ]    3940 [      1 ]  846264 [    192 ]       3 [     -4 ]       793 [        0 ] : ECO: dr_initialization
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [      0 ]         0 [        0 ]         0 [        0 ]    3940 [      0 ]  846264 [      0 ]       4 [      1 ]       793 [        0 ] : ECO: dr_timing_opt_phase1
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [      0 ]         0 [        0 ]         0 [        0 ]    3940 [      0 ]  846264 [      0 ]       5 [      1 ]       793 [        0 ] : ECO: dr_opt_phase1
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [      0 ]         0 [        0 ]         0 [        0 ]    3940 [      0 ]  846264 [      0 ]       5 [      0 ]       793 [        0 ] : ECO: dr_timing_opt_phase2
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [      0 ]         0 [        0 ]         0 [        0 ]    3940 [      0 ]  846264 [      0 ]       7 [      2 ]       793 [        0 ] : ECO: dr_opt_phase2
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [      0 ]         0 [        0 ]         0 [        0 ]    3940 [      0 ]  846264 [      0 ]       7 [      0 ]       793 [        0 ] : ECO: multi_try_opt
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [      0 ]         0 [        0 ]         0 [        0 ]    3940 [      0 ]  846264 [      0 ]       8 [      1 ]       793 [        0 ] : ECO: fix_hold_opt
-
-    SWNS [   incr ]     STNS [    incr ]  S-FEPS [   incr ]    HWNS [   incr ]      HTNS [     incr ]    H-FEPS [     incr ]    CELL [   incr ]      WL [   incr ]   RT(s) [   incr ]   MEM(mb) [     incr ]
-   -6699 [      0 ]  -934038 [       0 ]     717 [      0 ]   -1528 [      0 ]    -20035 [        0 ]        21 [        0 ]    3890 [      0 ]  828928 [      0 ]      15 [      0 ]       723 [        0 ] : dr_initialization
-   -6699 [      0 ]  -437977 [  496061 ]     182 [   -535 ]   -1528 [      0 ]    -20035 [        0 ]        21 [        0 ]    3890 [      0 ]  838200 [   9272 ]      19 [      4 ]       725 [        2 ] : dr_timing_opt_phase1
-   -6699 [      0 ]  -777900 [ -339923 ]     653 [    471 ]   -1528 [      0 ]    -20035 [        0 ]        21 [        0 ]    3890 [      0 ]  842312 [   4112 ]      22 [      3 ]       760 [       35 ] : dr_opt_phase1
-   -6699 [      0 ]  -438277 [  339623 ]     187 [   -466 ]   -1528 [      0 ]    -20035 [        0 ]        21 [        0 ]    3890 [      0 ]  846568 [   4256 ]      24 [      2 ]       760 [        0 ] : dr_timing_opt_phase2
-   -6699 [      0 ]  -566777 [ -128500 ]     516 [    329 ]   -1528 [      0 ]    -20035 [        0 ]        21 [        0 ]    3890 [      0 ]  844904 [  -1664 ]      26 [      2 ]       761 [        1 ] : dr_opt_phase2
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]   -1528 [      0 ]    -20035 [        0 ]        21 [        0 ]    3890 [      0 ]  844904 [      0 ]      26 [      0 ]       761 [        0 ] : multi_try_opt
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]     -89 [   1439 ]       -89 [    19946 ]         1 [      -20 ]    3939 [     49 ]  845992 [   1088 ]       3 [    -23 ]       793 [       32 ] : ECO: dr_initialization
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]     -89 [      0 ]       -89 [        0 ]         1 [        0 ]    3939 [      0 ]  845992 [      0 ]       4 [      1 ]       793 [        0 ] : ECO: dr_timing_opt_phase1
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]     -89 [      0 ]       -89 [        0 ]         1 [        0 ]    3939 [      0 ]  846072 [     80 ]       5 [      1 ]       793 [        0 ] : ECO: dr_opt_phase1
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]     -89 [      0 ]       -89 [        0 ]         1 [        0 ]    3939 [      0 ]  846072 [      0 ]       5 [      0 ]       793 [        0 ] : ECO: dr_timing_opt_phase2
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]     -89 [      0 ]       -89 [        0 ]         1 [        0 ]    3939 [      0 ]  846072 [      0 ]       7 [      2 ]       793 [        0 ] : ECO: dr_opt_phase2
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]     -89 [      0 ]       -89 [        0 ]         1 [        0 ]    3939 [      0 ]  846072 [      0 ]       7 [      0 ]       793 [        0 ] : ECO: multi_try_opt
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [     93 ]         0 [       89 ]         0 [       -1 ]    3940 [      1 ]  846264 [    192 ]       3 [     -4 ]       793 [        0 ] : ECO: dr_initialization
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [      0 ]         0 [        0 ]         0 [        0 ]    3940 [      0 ]  846264 [      0 ]       4 [      1 ]       793 [        0 ] : ECO: dr_timing_opt_phase1
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [      0 ]         0 [        0 ]         0 [        0 ]    3940 [      0 ]  846264 [      0 ]       5 [      1 ]       793 [        0 ] : ECO: dr_opt_phase1
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [      0 ]         0 [        0 ]         0 [        0 ]    3940 [      0 ]  846264 [      0 ]       5 [      0 ]       793 [        0 ] : ECO: dr_timing_opt_phase2
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [      0 ]         0 [        0 ]         0 [        0 ]    3940 [      0 ]  846264 [      0 ]       7 [      2 ]       793 [        0 ] : ECO: dr_opt_phase2
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [      0 ]         0 [        0 ]         0 [        0 ]    3940 [      0 ]  846264 [      0 ]       7 [      0 ]       793 [        0 ] : ECO: multi_try_opt
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [      0 ]         0 [        0 ]         0 [        0 ]    3940 [      0 ]  846264 [      0 ]       8 [      1 ]       793 [        0 ] : ECO: fix_hold_opt
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [      0 ]         0 [        0 ]         0 [        0 ]    3940 [      0 ]  846264 [      0 ]      23 [     15 ]       793 [        0 ] : ECO: fix_hold_opt
+    SWNS [   incr ]      STNS [     incr ]  S-FEPS [   incr ]    HWNS [   incr ]      HTNS [     incr ]    H-FEPS [     incr ]    CELL [   incr ]      WL [   incr ]   RT(s) [   incr ]   MEM(mb) [     incr ]
+   -6699 [      0 ]  -1055909 [        0 ]     762 [      0 ]   -1540 [      0 ]    -19805 [        0 ]        21 [        0 ]    3852 [      0 ]  863928 [      0 ]      15 [      0 ]       721 [        0 ] : dr_initialization
+   -6699 [      0 ]   -449517 [   606392 ]     173 [   -589 ]   -1540 [      0 ]    -19805 [        0 ]        21 [        0 ]    3852 [      0 ]  879024 [  15096 ]      28 [     13 ]       724 [        3 ] : dr_timing_opt_phase1
+   -6699 [      0 ]   -814869 [  -365352 ]     576 [    403 ]   -1540 [      0 ]    -19805 [        0 ]        21 [        0 ]    3852 [      0 ]  881928 [   2904 ]      40 [     12 ]       758 [       34 ] : dr_opt_phase1
+   -6699 [      0 ]   -449517 [   365352 ]     173 [   -403 ]   -1540 [      0 ]    -19805 [        0 ]        21 [        0 ]    3852 [      0 ]  884480 [   2552 ]      44 [      4 ]       758 [        0 ] : dr_timing_opt_phase2
+   -6699 [      0 ]   -760212 [  -310695 ]     564 [    391 ]   -1540 [      0 ]    -19805 [        0 ]        21 [        0 ]    3852 [      0 ]  883512 [   -968 ]      49 [      5 ]       759 [        1 ] : dr_opt_phase2
+   -6699 [      0 ]   -760212 [        0 ]     564 [      0 ]   -1540 [      0 ]    -19805 [        0 ]        21 [        0 ]    3852 [      0 ]  883512 [      0 ]      49 [      0 ]       759 [        0 ] : multi_try_opt
+   -6699 [      0 ]   -760223 [      -11 ]     565 [      1 ]      12 [   1552 ]         0 [    19805 ]         0 [      -21 ]    3901 [     49 ]  884600 [   1088 ]       3 [    -46 ]       789 [       30 ] : ECO: dr_initialization
+   -6699 [      0 ]   -760223 [        0 ]     565 [      0 ]      12 [      0 ]         0 [        0 ]         0 [        0 ]    3901 [      0 ]  884600 [      0 ]       3 [      0 ]       789 [        0 ] : ECO: dr_timing_opt_phase1
+   -6699 [      0 ]   -760212 [       11 ]     564 [     -1 ]      12 [      0 ]         0 [        0 ]         0 [        0 ]    3901 [      0 ]  884680 [     80 ]       5 [      2 ]       789 [        0 ] : ECO: dr_opt_phase1
+   -6699 [      0 ]   -760212 [        0 ]     564 [      0 ]      12 [      0 ]         0 [        0 ]         0 [        0 ]    3901 [      0 ]  884680 [      0 ]       5 [      0 ]       789 [        0 ] : ECO: dr_timing_opt_phase2
+   -6699 [      0 ]   -760212 [        0 ]     564 [      0 ]      12 [      0 ]         0 [        0 ]         0 [        0 ]    3901 [      0 ]  884680 [      0 ]       6 [      1 ]       789 [        0 ] : ECO: dr_opt_phase2
+   -6699 [      0 ]   -760212 [        0 ]     564 [      0 ]      12 [      0 ]         0 [        0 ]         0 [        0 ]    3901 [      0 ]  884680 [      0 ]       6 [      0 ]       789 [        0 ] : ECO: multi_try_opt
+   -6699 [      0 ]   -760212 [        0 ]     564 [      0 ]      12 [      0 ]         0 [        0 ]         0 [        0 ]    3901 [      0 ]  884680 [      0 ]       8 [      2 ]       791 [        2 ] : ECO: fix_hold_opt
 
 RUN-1002 : start command "start_timer"
 RUN-1001 : All hold violations are fixed.
-PHY-1001 : Stage 8 | Report Route Qor
+PHY-1001 : Stage 6 | Report Route Qor
 RUN-1002 : start command "report_qor -step route -file route.qor"
 RUN-1002 : start command "start_timer"
 -----------------------------------------------------------
@@ -1211,80 +1158,79 @@ RUN-1002 : start command "start_timer"
 -----------------------------------------------------------
 | Timing                    |                             |
 |     Setup WNS             |        -6699                |
-|     Setup TNS             |      -566777                |
-|     Num of violated S-EP  |          516                |
-|     Hold WNS              |            4                |
+|     Setup TNS             |      -760212                |
+|     Num of violated S-EP  |          564                |
+|     Hold WNS              |           12                |
 |     Hold TNS              |            0                |
 |     Num of violated H-EP  |            0                |
 -----------------------------------------------------------
 | Routing Resource          |                             |
-|     Wire length           |       846264                |
+|     Wire length           |       884680                |
 -----------------------------------------------------------
 | Utilization               |                             |
-|     #slices               |         3778                |
-|     slices percentage     |       38.55%                |
+|     #slices               |         3739                |
+|     slices percentage     |       38.15%                |
 |     #RAMs                 |           46                |
 |     #DSPs                 |            0                |
 |     #DRAMHARDCON          |            0                |
 -----------------------------------------------------------
 Report route stage QoR done.
 
-RUN-1003 : finish command "report_qor -step route -file route.qor" in  1.056138s wall, 1.062500s user + 0.000000s system = 1.062500s CPU (100.6%)
+RUN-1003 : finish command "report_qor -step route -file route.qor" in  3.485096s wall, 3.015625s user + 0.015625s system = 3.031250s CPU (87.0%)
 
-RUN-1004 : used memory is 793 MB, reserved memory is 899 MB, peak memory is 793 MB
+RUN-1004 : used memory is 789 MB, reserved memory is 896 MB, peak memory is 791 MB
 RUN-1002 : start command "update_timing -mode final"
 RUN-1002 : start command "start_timer"
+RUN-1003 : finish command "start_timer" in  1.563482s wall, 1.250000s user + 0.031250s system = 1.281250s CPU (81.9%)
+
+RUN-1004 : used memory is 789 MB, reserved memory is 896 MB, peak memory is 791 MB
+RUN-1003 : finish command "update_timing -mode final" in  4.474252s wall, 3.609375s user + 0.046875s system = 3.656250s CPU (81.7%)
+
+RUN-1004 : used memory is 789 MB, reserved memory is 896 MB, peak memory is 791 MB
 RUN-1002 : start command "report_timing_summary -file final_timing.rpt"
 OPT-1001 : QoR tracer report on route step:
-    SWNS [   incr ]     STNS [    incr ]  S-FEPS [   incr ]    HWNS [   incr ]      HTNS [     incr ]    H-FEPS [     incr ]    CELL [   incr ]      WL [   incr ]   RT(s) [   incr ]   MEM(mb) [     incr ]
-   -6699 [      0 ]  -934038 [       0 ]     717 [      0 ]   -1528 [      0 ]    -20035 [        0 ]        21 [        0 ]    3890 [      0 ]  828928 [      0 ]      15 [      0 ]       723 [        0 ] : dr_initialization
-   -6699 [      0 ]  -437977 [  496061 ]     182 [   -535 ]   -1528 [      0 ]    -20035 [        0 ]        21 [        0 ]    3890 [      0 ]  838200 [   9272 ]      19 [      4 ]       725 [        2 ] : dr_timing_opt_phase1
-   -6699 [      0 ]  -777900 [ -339923 ]     653 [    471 ]   -1528 [      0 ]    -20035 [        0 ]        21 [        0 ]    3890 [      0 ]  842312 [   4112 ]      22 [      3 ]       760 [       35 ] : dr_opt_phase1
-   -6699 [      0 ]  -438277 [  339623 ]     187 [   -466 ]   -1528 [      0 ]    -20035 [        0 ]        21 [        0 ]    3890 [      0 ]  846568 [   4256 ]      24 [      2 ]       760 [        0 ] : dr_timing_opt_phase2
-   -6699 [      0 ]  -566777 [ -128500 ]     516 [    329 ]   -1528 [      0 ]    -20035 [        0 ]        21 [        0 ]    3890 [      0 ]  844904 [  -1664 ]      26 [      2 ]       761 [        1 ] : dr_opt_phase2
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]   -1528 [      0 ]    -20035 [        0 ]        21 [        0 ]    3890 [      0 ]  844904 [      0 ]      26 [      0 ]       761 [        0 ] : multi_try_opt
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]     -89 [   1439 ]       -89 [    19946 ]         1 [      -20 ]    3939 [     49 ]  845992 [   1088 ]       3 [    -23 ]       793 [       32 ] : ECO: dr_initialization
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]     -89 [      0 ]       -89 [        0 ]         1 [        0 ]    3939 [      0 ]  845992 [      0 ]       4 [      1 ]       793 [        0 ] : ECO: dr_timing_opt_phase1
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]     -89 [      0 ]       -89 [        0 ]         1 [        0 ]    3939 [      0 ]  846072 [     80 ]       5 [      1 ]       793 [        0 ] : ECO: dr_opt_phase1
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]     -89 [      0 ]       -89 [        0 ]         1 [        0 ]    3939 [      0 ]  846072 [      0 ]       5 [      0 ]       793 [        0 ] : ECO: dr_timing_opt_phase2
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]     -89 [      0 ]       -89 [        0 ]         1 [        0 ]    3939 [      0 ]  846072 [      0 ]       7 [      2 ]       793 [        0 ] : ECO: dr_opt_phase2
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]     -89 [      0 ]       -89 [        0 ]         1 [        0 ]    3939 [      0 ]  846072 [      0 ]       7 [      0 ]       793 [        0 ] : ECO: multi_try_opt
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [     93 ]         0 [       89 ]         0 [       -1 ]    3940 [      1 ]  846264 [    192 ]       3 [     -4 ]       793 [        0 ] : ECO: dr_initialization
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [      0 ]         0 [        0 ]         0 [        0 ]    3940 [      0 ]  846264 [      0 ]       4 [      1 ]       793 [        0 ] : ECO: dr_timing_opt_phase1
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [      0 ]         0 [        0 ]         0 [        0 ]    3940 [      0 ]  846264 [      0 ]       5 [      1 ]       793 [        0 ] : ECO: dr_opt_phase1
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [      0 ]         0 [        0 ]         0 [        0 ]    3940 [      0 ]  846264 [      0 ]       5 [      0 ]       793 [        0 ] : ECO: dr_timing_opt_phase2
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [      0 ]         0 [        0 ]         0 [        0 ]    3940 [      0 ]  846264 [      0 ]       7 [      2 ]       793 [        0 ] : ECO: dr_opt_phase2
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [      0 ]         0 [        0 ]         0 [        0 ]    3940 [      0 ]  846264 [      0 ]       7 [      0 ]       793 [        0 ] : ECO: multi_try_opt
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [      0 ]         0 [        0 ]         0 [        0 ]    3940 [      0 ]  846264 [      0 ]       8 [      1 ]       793 [        0 ] : ECO: fix_hold_opt
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [      0 ]         0 [        0 ]         0 [        0 ]    3940 [      0 ]  846264 [      0 ]      23 [     15 ]       793 [        0 ] : ECO: fix_hold_opt
-   -6699 [      0 ]  -566777 [       0 ]     516 [      0 ]       4 [      0 ]         0 [        0 ]         0 [        0 ]    3940 [      0 ]  846264 [      0 ]      57 [     34 ]       793 [        0 ] : ECO: fix_hold_opt
+    SWNS [   incr ]      STNS [     incr ]  S-FEPS [   incr ]    HWNS [   incr ]      HTNS [     incr ]    H-FEPS [     incr ]    CELL [   incr ]      WL [   incr ]   RT(s) [   incr ]   MEM(mb) [     incr ]
+   -6699 [      0 ]  -1055909 [        0 ]     762 [      0 ]   -1540 [      0 ]    -19805 [        0 ]        21 [        0 ]    3852 [      0 ]  863928 [      0 ]      15 [      0 ]       721 [        0 ] : dr_initialization
+   -6699 [      0 ]   -449517 [   606392 ]     173 [   -589 ]   -1540 [      0 ]    -19805 [        0 ]        21 [        0 ]    3852 [      0 ]  879024 [  15096 ]      28 [     13 ]       724 [        3 ] : dr_timing_opt_phase1
+   -6699 [      0 ]   -814869 [  -365352 ]     576 [    403 ]   -1540 [      0 ]    -19805 [        0 ]        21 [        0 ]    3852 [      0 ]  881928 [   2904 ]      40 [     12 ]       758 [       34 ] : dr_opt_phase1
+   -6699 [      0 ]   -449517 [   365352 ]     173 [   -403 ]   -1540 [      0 ]    -19805 [        0 ]        21 [        0 ]    3852 [      0 ]  884480 [   2552 ]      44 [      4 ]       758 [        0 ] : dr_timing_opt_phase2
+   -6699 [      0 ]   -760212 [  -310695 ]     564 [    391 ]   -1540 [      0 ]    -19805 [        0 ]        21 [        0 ]    3852 [      0 ]  883512 [   -968 ]      49 [      5 ]       759 [        1 ] : dr_opt_phase2
+   -6699 [      0 ]   -760212 [        0 ]     564 [      0 ]   -1540 [      0 ]    -19805 [        0 ]        21 [        0 ]    3852 [      0 ]  883512 [      0 ]      49 [      0 ]       759 [        0 ] : multi_try_opt
+   -6699 [      0 ]   -760223 [      -11 ]     565 [      1 ]      12 [   1552 ]         0 [    19805 ]         0 [      -21 ]    3901 [     49 ]  884600 [   1088 ]       3 [    -46 ]       789 [       30 ] : ECO: dr_initialization
+   -6699 [      0 ]   -760223 [        0 ]     565 [      0 ]      12 [      0 ]         0 [        0 ]         0 [        0 ]    3901 [      0 ]  884600 [      0 ]       3 [      0 ]       789 [        0 ] : ECO: dr_timing_opt_phase1
+   -6699 [      0 ]   -760212 [       11 ]     564 [     -1 ]      12 [      0 ]         0 [        0 ]         0 [        0 ]    3901 [      0 ]  884680 [     80 ]       5 [      2 ]       789 [        0 ] : ECO: dr_opt_phase1
+   -6699 [      0 ]   -760212 [        0 ]     564 [      0 ]      12 [      0 ]         0 [        0 ]         0 [        0 ]    3901 [      0 ]  884680 [      0 ]       5 [      0 ]       789 [        0 ] : ECO: dr_timing_opt_phase2
+   -6699 [      0 ]   -760212 [        0 ]     564 [      0 ]      12 [      0 ]         0 [        0 ]         0 [        0 ]    3901 [      0 ]  884680 [      0 ]       6 [      1 ]       789 [        0 ] : ECO: dr_opt_phase2
+   -6699 [      0 ]   -760212 [        0 ]     564 [      0 ]      12 [      0 ]         0 [        0 ]         0 [        0 ]    3901 [      0 ]  884680 [      0 ]       6 [      0 ]       789 [        0 ] : ECO: multi_try_opt
+   -6699 [      0 ]   -760212 [        0 ]     564 [      0 ]      12 [      0 ]         0 [        0 ]         0 [        0 ]    3901 [      0 ]  884680 [      0 ]       8 [      2 ]       791 [        2 ] : ECO: fix_hold_opt
+   -6699 [      0 ]   -760212 [        0 ]     564 [      0 ]      12 [      0 ]         0 [        0 ]         0 [        0 ]    3901 [      0 ]  884680 [      0 ]      65 [     57 ]       791 [        0 ] : ECO: fix_hold_opt
 
-PHY-1001 : End Stage 8 | Report Route Qor; Time: 2.116363s wall, 2.046875s user + 0.000000s system = 2.046875s CPU (96.7%); Memory(MB): used = 793, reserved = 899, peak = 793;
+PHY-1001 : End Stage 6 | Report Route Qor; Time: 8.221639s wall, 6.843750s user + 0.078125s system = 6.921875s CPU (84.2%); Memory(MB): used = 789, reserved = 896, peak = 791;
 
-PHY-1001 : Stage 9 | Routing DRC
+PHY-1001 : Stage 7 | Routing DRC
 PHY-1001 : Start multi-drive drc check......
 PHY-1001 : No multi-drive.
-PHY-1001 : Stage 9.1 | Clock Net Status Check
+PHY-1001 : Stage 7.1 | Clock Net Status Check
 PHY-1001 : 2 clock net(s) utilize local routing resource.
 PHY-5079 CRITICAL-WARNING: Marked 2 clock net(s) utilize the local routing resources. Please check log message and the sinks of clock nets.
 RUN-1001 : CTS Local Wire Summary
 RUN-1001 : -------------------------------------------------------------------------------------------------------------------------------
 RUN-1001 :               ClockName              |  DriverType  |  Clock/Fanout  |  LocalWireNum  |           NetName           |  Marked  
 RUN-1001 : -------------------------------------------------------------------------------------------------------------------------------
-RUN-1001 :      u_pll_50/pll_inst.clkc[1]       |  AL_PHY_PLL  |     26/27      |       2        |       clk_50m_180deg        |   true   
+RUN-1001 :      u_pll_50/pll_inst.clkc[1]       |  AL_PHY_PLL  |     25/26      |       1        |       clk_50m_180deg        |   true   
 RUN-1001 :   t3_sdram/u0_clk/pll_inst.clkc[2]   |  AL_PHY_PLL  |      0/1       |       1        |  t3_sdram/u2_ram/SDRAM_CLK  |   true   
 RUN-1001 : -------------------------------------------------------------------------------------------------------------------------------
-PHY-1001 : End Stage 9.1 | Clock Net Status Check; Time: 0.001007s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 793, reserved = 899, peak = 793;
+PHY-1001 : End Stage 7.1 | Clock Net Status Check; Time: 0.009868s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%); Memory(MB): used = 789, reserved = 896, peak = 791;
 
-PHY-1001 : Stage 9.2 | Abnormal Timing Path check
+PHY-1001 : Stage 7.2 | Abnormal Timing Path check
 PHY-1001 : No abnormal timing path.
-PHY-1001 : End Stage 9.2 | Abnormal Timing Path check; Time: 0.065256s wall, 0.062500s user + 0.000000s system = 0.062500s CPU (95.8%); Memory(MB): used = 793, reserved = 899, peak = 793;
+PHY-1001 : End Stage 7.2 | Abnormal Timing Path check; Time: 0.252541s wall, 0.203125s user + 0.000000s system = 0.203125s CPU (80.4%); Memory(MB): used = 789, reserved = 896, peak = 791;
 
-PHY-1001 : End Stage 9 | Routing DRC; Time: 0.098117s wall, 0.078125s user + 0.015625s system = 0.093750s CPU (95.5%); Memory(MB): used = 793, reserved = 899, peak = 793;
+PHY-1001 : End Stage 7 | Routing DRC; Time: 0.407756s wall, 0.343750s user + 0.000000s system = 0.343750s CPU (84.3%); Memory(MB): used = 789, reserved = 896, peak = 791;
 
-RUN-1003 : finish command "route" in  59.537490s wall, 65.562500s user + 0.828125s system = 66.390625s CPU (111.5%)
+RUN-1003 : finish command "route" in  74.154024s wall, 76.234375s user + 0.671875s system = 76.906250s CPU (103.7%)
 
-RUN-1004 : used memory is 793 MB, reserved memory is 899 MB, peak memory is 793 MB
+RUN-1004 : used memory is 789 MB, reserved memory is 896 MB, peak memory is 791 MB
 RUN-1002 : start command "report_area -io_info -file test2_phy.area"
 RUN-1001 : standard
 ***Report Model: UDP_Example_Top Device: EG4S20BG256***
@@ -1296,12 +1242,12 @@ IO Statistics
   #inout                    0
 
 Utilization Statistics
-#lut                     6081   out of  19600   31.03%
-#reg                     4896   out of  19600   24.98%
-#le                      6901
-  #lut only              2005   out of   6901   29.05%
-  #reg only               820   out of   6901   11.88%
-  #lut&reg               4076   out of   6901   59.06%
+#lut                     6071   out of  19600   30.97%
+#reg                     4905   out of  19600   25.03%
+#le                      6873
+  #lut only              1968   out of   6873   28.63%
+  #reg only               802   out of   6873   11.67%
+  #lut&reg               4103   out of   6873   59.70%
 #bram                      46   out of     64   71.88%
   #bram9k                  46
   #fifo9k                   0
@@ -1318,26 +1264,29 @@ Utilization Statistics
 DataNet Average Fanout:
 
    Index     Fanout     Nets  
-    #1          1       5345  
-    #2          2       1285  
-    #3          3       603   
-    #4          4       392   
-    #5        5-10      583   
-    #6        11-50     381   
-    #7       51-100      31   
-    #8       101-500     3    
-  Average     2.99            
+    #1          1       5202  
+    #2          2       1369  
+    #3          3       598   
+    #4          4       393   
+    #5        5-10      596   
+    #6        11-50     370   
+    #7       51-100      26   
+    #8       101-500     5    
+  Average     2.98            
 
 RUN-1002 : start command "update_timing -mode final"
 RUN-1002 : start command "start_timer"
-RUN-1003 : finish command "update_timing -mode final" in  1.032095s wall, 1.031250s user + 0.000000s system = 1.031250s CPU (99.9%)
+RUN-1003 : finish command "start_timer" in  1.543038s wall, 1.250000s user + 0.000000s system = 1.250000s CPU (81.0%)
 
-RUN-1004 : used memory is 793 MB, reserved memory is 899 MB, peak memory is 793 MB
+RUN-1004 : used memory is 789 MB, reserved memory is 896 MB, peak memory is 791 MB
+RUN-1003 : finish command "update_timing -mode final" in  4.495197s wall, 3.593750s user + 0.015625s system = 3.609375s CPU (80.3%)
+
+RUN-1004 : used memory is 789 MB, reserved memory is 896 MB, peak memory is 791 MB
 RUN-1002 : start command "report_timing_status -file test2_phy.ts"
 RUN-1002 : start command "report_timing_summary -file test2_pr.timing"
 RUN-1002 : start command "report_timing_exception -file test2_exception.timing"
 RUN-1002 : start command "flow_status -file route_flow.status"
-Location         : D:\Anlogic\Project\test2\test2_Runs\phy_1
+Location         : D:\Anlogic\Project\anlogic_test2\test2_Runs\phy_1
 Running with     : Tang Dynasty v6.2.168116
                    Copyright (c) 2012-2025 Anlogic Inc.
 Top Model        : UDP_Example_Top
@@ -1345,20 +1294,20 @@ Device           : EG4S20BG256
 Speed            : NA
 
 Timing Mode      : final
-Setup            : WNS -6699ps  TNS  -566777ps  NUM_FEPS   516
-Hold             : WNS     4ps  TNS        0ps  NUM_FEPS     0
+Setup            : WNS -6699ps  TNS  -760212ps  NUM_FEPS   564
+Hold             : WNS    12ps  TNS        0ps  NUM_FEPS     0
 
 Flow Statistics  :
 RUN-1001 : Flow Statistics:
 RUN-1001 : ---------------------------------------------------------------------------------------------------
 RUN-1001 :      command     |  #calls  |  wall time   |  cpu time(s)  |  used memory(mb)  |  peak memory(mb)  
 RUN-1001 : ---------------------------------------------------------------------------------------------------
-RUN-1001 :       route      |    3     |  1m33s(79%)  |    98(74%)    |        793        |        793        
-RUN-1001 :       place      |    3     |   24s(20%)   |    33(25%)    |        793        |        793        
+RUN-1001 :       route      |    2     |  1m23s(79%)  |    85(73%)    |        791        |        791        
+RUN-1001 :       place      |    2     |   22s(20%)   |    31(26%)    |        789        |        789        
 RUN-1001 :     import_db    |    1     |    0s(0%)    |     0(0%)     |        177        |        177        
 RUN-1001 :   import_device  |    1     |    0s(0%)    |     0(0%)     |        85         |        85         
 RUN-1001 : ---------------------------------------------------------------------------------------------------
-RUN-1001 :       total      |    8     |    1m57s     |      131      |        793        |        793        
+RUN-1001 :       total      |    6     |    1m45s     |      116      |        791        |        791        
 RUN-1001 : ---------------------------------------------------------------------------------------------------
 RUN-1002 : start command "report_clock_utilization -file route_clock_utilization.txt"
 RUN-1001 : Device not support command report_clock_utilization.
@@ -1407,24 +1356,24 @@ RUN-1002 : start command "bitgen -bit test2.bit"
 RUN-1002 : start command "export_bid test2_inst.bid"
 BIT-1003 : Start to generate bitstream. 
 BIT-1002 : Init instances with 24 threads.
-BIT-1002 : Init instances completely, inst num: 3938
+BIT-1002 : Init instances completely, inst num: 3899
 BIT-1002 : Init pips with 24 threads.
-BIT-1002 : Init pips completely, net num: 8127, pip num: 81039
+BIT-1002 : Init pips completely, net num: 8062, pip num: 81375
 BIT-1002 : Init feedthrough with 24 threads.
-BIT-1002 : Init feedthrough completely, num: 192
+BIT-1002 : Init feedthrough completely, num: 171
 BIT-1003 : Multithreading accelaration with 24 threads.
-BIT-1003 : Generate bitstream completely, there are 226746 bits set as '1'.
+BIT-1003 : Generate bitstream completely, there are 227013 bits set as '1'.
 BIT-1004 : PLL setting string = 1111
 BIT-1004 : Generate bits file test2.bit.
-RUN-1003 : finish command "bitgen -bit test2.bit" in  1.677392s wall, 30.578125s user + 1.203125s system = 31.781250s CPU (1894.7%)
+RUN-1003 : finish command "bitgen -bit test2.bit" in  8.438797s wall, 53.093750s user + 1.312500s system = 54.406250s CPU (644.7%)
 
-RUN-1004 : used memory is 795 MB, reserved memory is 899 MB, peak memory is 795 MB
+RUN-1004 : used memory is 793 MB, reserved memory is 898 MB, peak memory is 793 MB
 RUN-1002 : start command "setup_debugger"
 RUN-1002 : start command "export_bitgen_param -file .bitgen_param.f"
 RUN-1002 : start command "export_flow_status -s opt_place -e bitgen"
 RUN-1002 : start command "flow_status"
 
-Location         : D:\Anlogic\Project\test2\test2_Runs\phy_1
+Location         : D:\Anlogic\Project\anlogic_test2\test2_Runs\phy_1
 Running with     : Tang Dynasty v6.2.168116
                    Copyright (c) 2012-2025 Anlogic Inc.
 Top Model        : UDP_Example_Top
@@ -1432,18 +1381,18 @@ Device           : EG4S20BG256
 Speed            : NA
 
 Timing Mode      : final
-Setup            : WNS -6699ps  TNS  -566777ps  NUM_FEPS   516
-Hold             : WNS     4ps  TNS        0ps  NUM_FEPS     0
+Setup            : WNS -6699ps  TNS  -760212ps  NUM_FEPS   564
+Hold             : WNS    12ps  TNS        0ps  NUM_FEPS     0
 
 RUN-1001 : Flow Statistics:
 RUN-1001 : ---------------------------------------------------------------------------------------------------
 RUN-1001 :      command     |  #calls  |  wall time   |  cpu time(s)  |  used memory(mb)  |  peak memory(mb)  
 RUN-1001 : ---------------------------------------------------------------------------------------------------
-RUN-1001 :       route      |    3     |  1m33s(78%)  |    98(60%)    |        793        |        793        
-RUN-1001 :       place      |    3     |   24s(20%)   |    33(20%)    |        793        |        793        
-RUN-1001 :      bitgen      |    1     |    1s(0%)    |    31(19%)    |        795        |        795        
+RUN-1001 :       route      |    2     |  1m23s(73%)  |    85(50%)    |        791        |        791        
+RUN-1001 :       place      |    2     |   22s(19%)   |    31(18%)    |        789        |        789        
+RUN-1001 :      bitgen      |    1     |    8s(7%)    |    54(31%)    |        793        |        793        
 RUN-1001 :     import_db    |    1     |    0s(0%)    |     0(0%)     |        177        |        177        
 RUN-1001 :   import_device  |    1     |    0s(0%)    |     0(0%)     |        85         |        85         
 RUN-1001 : ---------------------------------------------------------------------------------------------------
-RUN-1001 :       total      |    9     |    1m58s     |      162      |        795        |        795        
+RUN-1001 :       total      |    7     |    1m53s     |      170      |        793        |        793        
 RUN-1001 : ---------------------------------------------------------------------------------------------------

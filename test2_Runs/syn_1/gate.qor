@@ -3,24 +3,24 @@
 -----------------------------------------------------------
 | Timing                    |                             |
 |     Setup WNS             |        -5291                |
-|     Setup TNS             |      -315312                |
-|     Num of violated S-EP  |          343                |
+|     Setup TNS             |      -277486                |
+|     Num of violated S-EP  |          100                |
 |     Hold WNS              |          471                |
 |     Hold TNS              |            0                |
 |     Num of violated H-EP  |            0                |
 -----------------------------------------------------------
 | Utilization               |                             |
-|     #registers            |         4853                |
-|     #luts                 |         4515                |
+|     #registers            |         4855                |
+|     #luts                 |         4457                |
 |     #lut1                 |           43                |
 |     #lut1(~A)             |           43                |
-|     #slices               |          651                |
-|     slices percentage     |        6.64%                |
+|     #slices               |          652                |
+|     slices percentage     |        6.65%                |
 |     #RAMs                 |           46                |
 |     #DSPs                 |            0                |
 |     #f7mux                |        0.00%                |
 |     #MACROs               |          124                |
-|     #insts in MACRO       |          651                |
+|     #insts in MACRO       |          652                |
 -----------------------------------------------------------
 | kept_net                  |                             |
 |     #syn_keep             |          457                |
@@ -30,7 +30,7 @@
 |     #max_fanout_keep      |            0                |
 |     #async_reg            |            0                |
 -----------------------------------------------------------
-| Top 10% datanet fanout#   |        36.56                |
+| Top 10% datanet fanout#   |        35.10                |
 | dff(single fanout)->dff   |          584                |
 | dff(single fanout)->dram  |            0                |
 -----------------------------------------------------------
@@ -50,28 +50,28 @@ Logic Level Distribution
   Clock                               |  Period            |  0     |  1     |  2     |  3     |  4    |  5    |  6    |  7   |  8  |  9  |  10  |  11
 --------------------------------------------------------------------------------------------------------------------------------------------------------
   clk_in                              |  20.000ns (50MHz)  |  4     |  0     |  0     |  0     |  0    |  0    |  0    |  0   |  0  |  0  |  0   |  0
-  phy1_rgmii_rx_clk                   |  8.000ns (125MHz)  |  518   |  132   |  120   |  50    |  15   |  10   |  0    |  0   |  0  |  0  |  0   |  0
-  pll_inst_125M_0                     |  8.000ns (125MHz)  |  323   |  104   |  113   |  117   |  15   |  4    |  0    |  0   |  0  |  0  |  0   |  0
-  pll_inst_125M_1                     |  8.000ns (125MHz)  |  1099  |  1194  |  876   |  3216  |  656  |  537  |  270  |  36  |  2  |  0  |  0   |  0
+  phy1_rgmii_rx_clk                   |  8.000ns (125MHz)  |  518   |  129   |  108   |  58    |  22   |  10   |  0    |  0   |  0  |  0  |  0   |  0
+  pll_inst_125M_0                     |  8.000ns (125MHz)  |  323   |  99    |  66    |  146   |  37   |  5    |  0    |  0   |  0  |  0  |  0   |  0
+  pll_inst_125M_1                     |  8.000ns (125MHz)  |  1099  |  1166  |  796   |  3250  |  262  |  839  |  455  |  17  |  2  |  0  |  0   |  0
   t3_sdram/u0_clk/pll_inst.clkc[0]    |  80.000ns (12MHz)  |  0     |  0     |  0     |  0     |  0    |  0    |  0    |  0   |  0  |  0  |  0   |  0
-  t3_sdram/u0_clk/pll_inst.clkc[1]    |  8.000ns (125MHz)  |  559   |  316   |  148   |  146   |  54   |  22   |  13   |  21  |  0  |  0  |  0   |  0
+  t3_sdram/u0_clk/pll_inst.clkc[1]    |  8.000ns (125MHz)  |  559   |  316   |  147   |  103   |  76   |  13   |  65   |  0   |  0  |  0  |  0   |  0
   t3_sdram/u0_clk/pll_inst.clkc[2]    |  8.000ns (125MHz)  |  16    |  32    |  0     |  0     |  0    |  0    |  0    |  0   |  0  |  0  |  0   |  0
   u0_clk_wize/pll_inst.clkc[0]        |  8.000ns (125MHz)  |  39    |  27    |  0     |  0     |  0    |  0    |  0    |  0   |  0  |  0  |  0   |  0
-  u0_clk_wize/pll_inst.clkc[1]        |  40.000ns (25MHz)  |  65    |  5     |  17    |  41    |  37   |  49   |  18   |  3   |  6  |  0  |  0   |  0
+  u0_clk_wize/pll_inst.clkc[1]        |  40.000ns (25MHz)  |  65    |  8     |  14    |  47    |  31   |  55   |  12   |  3   |  6  |  0  |  0   |  0
   u_clk_gen/u_pll_0/pll_inst.clkc[4]  |  8.000ns (125MHz)  |  2     |  0     |  0     |  0     |  0    |  0    |  0    |  0   |  0  |  0  |  0   |  0
-  u_pll_50/pll_inst.clkc[0]           |  20.000ns (50MHz)  |  263   |  261   |  141   |  97    |  15   |  43   |  1    |  2   |  1  |  1  |  1   |  1
-  u_pll_50/pll_inst.clkc[1]           |  20.000ns (50MHz)  |  38    |  37    |  15    |  11    |  0    |  0    |  0    |  0   |  0  |  0  |  0   |  0
+  u_pll_50/pll_inst.clkc[0]           |  20.000ns (50MHz)  |  263   |  271   |  142   |  100   |  14   |  42   |  1    |  2   |  1  |  1  |  1   |  1
+  u_pll_50/pll_inst.clkc[1]           |  20.000ns (50MHz)  |  38    |  36    |  16    |  10    |  1    |  0    |  0    |  0   |  0  |  0  |  0   |  0
   u_pll_50/pll_inst.clkc[2]           |  4.000ns (250MHz)  |  0     |  0     |  0     |  0     |  0    |  0    |  0    |  0   |  0  |  0  |  0   |  0
   udp_clk_125m                        |  8.000ns (125MHz)  |  0     |  0     |  0     |  0     |  0    |  0    |  0    |  0   |  0  |  0  |  0   |  0
-  Total                               |  NA                |  2926  |  2108  |  1430  |  3678  |  792  |  665  |  302  |  62  |  9  |  1  |  1   |  1
+  Total                               |  NA                |  2926  |  2084  |  1289  |  3714  |  443  |  964  |  533  |  22  |  9  |  1  |  1   |  1
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 Hierarchical Rent Exponent Report
 +--------------------------------------------------------------------------------------------+
 |Inst                       |Model                    |Rent     |Cell     |Pin     |Term     |
 +--------------------------------------------------------------------------------------------+
-|top                        |UDP_Example_Top          |0.16     |11151    |43923   |18       |
-|  u3_udp_ip_protocol_stack |udp_ip_protocol_stack_10 |0.41     |5323     |22022   |145      |
-|  t3_sdram                 |sdram_top_3              |0.41     |1944     |5909    |68       |
+|top                        |UDP_Example_Top          |0.16     |11096    |43494   |18       |
+|  u3_udp_ip_protocol_stack |udp_ip_protocol_stack_10 |0.42     |5272     |21616   |145      |
+|  t3_sdram                 |sdram_top_3              |0.41     |1948     |5933    |68       |
 +--------------------------------------------------------------------------------------------+
 Note: Cell represents total number of cells inside module; Pin represents total number of pins
       which have net connection inside module; Term represents total number of PIs and POs of module.

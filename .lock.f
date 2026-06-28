@@ -1,4 +1,4 @@
 DESKTOPnnnaaawww
 nnnaaawww
-1748
-D:\Anlogic\Project\test2\.lock.f
+6408
+D:\Anlogic\Project\anlogic_test2\.lock.f

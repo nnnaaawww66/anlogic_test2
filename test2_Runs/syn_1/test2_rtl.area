@@ -8,7 +8,7 @@ IO Statistics
   #inout                    0
 
 Gate Statistics
-#Basic gates            14452
+#Basic gates            14456
   #and                   3898
   #nand                     0
   #or                    3537
@@ -16,11 +16,11 @@ Gate Statistics
   #xor                    530
   #xnor                    21
   #buf                      0
-  #not                    655
+  #not                    654
   #bufif1                  32
-  #MX21                   773
+  #MX21                   776
   #FADD                     0
-  #DFF                   5006
+  #DFF                   5008
   #LATCH                    0
 #MACRO_ADD                217
 #MACRO_EQ                 130
@@ -31,11 +31,11 @@ Report Hierarchy Area:
 +-----------------------------------------------------------------------------------------------------------------------------------------+
 |Instance                                                      |Module                                            |gates  |seq    |macros |
 +-----------------------------------------------------------------------------------------------------------------------------------------+
-|top                                                           |UDP_Example_Top                                   |9446   |5006   |375    |
+|top                                                           |UDP_Example_Top                                   |9448   |5008   |375    |
 |  t1_sd_ctrl_top                                              |sd_ctrl_top                                       |155    |217    |35     |
 |    u_sd_init                                                 |sd_init                                           |117    |111    |23     |
 |    u_sd_read                                                 |sd_read                                           |31     |106    |12     |
-|  t2_sd_read_photo                                            |sd_read_photo                                     |128    |157    |12     |
+|  t2_sd_read_photo                                            |sd_read_photo                                     |130    |159    |12     |
 |  t3_sdram                                                    |sdram_top                                         |202    |758    |40     |
 |    u0_clk                                                    |clk_pll                                           |0      |0      |1      |
 |    u1_app_wrrd                                               |app_wrrd                                          |101    |239    |33     |

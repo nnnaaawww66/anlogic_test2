@@ -1,4 +1,4 @@
-Location         : D:\Anlogic\Project\test2\test2_Runs\syn_1
+Location         : D:\Anlogic\Project\anlogic_test2\test2_Runs\syn_1
 Running with     : Tang Dynasty v6.2.168116
                    Copyright (c) 2012-2025 Anlogic Inc.
 Top Model        : UDP_Example_Top
@@ -6,18 +6,18 @@ Device           : EG4S20BG256
 Speed            : NA
 
 Timing Mode      : basic
-Setup            : WNS -5291ps  TNS  -314188ps  NUM_FEPS   343
+Setup            : WNS -5291ps  TNS  -276362ps  NUM_FEPS   100
 Hold             : WNS   471ps  TNS        0ps  NUM_FEPS     0
 
 Flow Statistics  :
 --------------------------------------------------------------------------------------------------
      command     |  #calls  |  wall time  |  cpu time(s)  |  used memory(mb)  |  peak memory(mb)  
 --------------------------------------------------------------------------------------------------
-  optimize_gate  |    1     |  12s(50%)   |    11(50%)    |        444        |        469        
-  optimize_rtl   |    1     |  12s(50%)   |    11(50%)    |        395        |        469        
+  optimize_gate  |    1     |  11s(50%)   |    10(47%)    |        441        |        469        
+  optimize_rtl   |    1     |  11s(50%)   |    11(52%)    |        394        |        469        
   import_device  |    1     |   0s(0%)    |     0(0%)     |        85         |        85         
     read_adc     |    1     |   0s(0%)    |     0(0%)     |        217        |        217        
-    read_sdc     |    3     |   0s(0%)    |     0(0%)     |        217        |        217        
+    read_sdc     |    3     |   0s(0%)    |     0(0%)     |        218        |        218        
 --------------------------------------------------------------------------------------------------
-      total      |    7     |     24s     |      22       |        444        |        469        
+      total      |    7     |     22s     |      21       |        441        |        469        
 --------------------------------------------------------------------------------------------------
